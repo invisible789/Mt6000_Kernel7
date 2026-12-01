@@ -1,0 +1,74 @@
+# GL-MT6000: OpenWrt with Linux 7.3 + L2 bridge offload - experimental
+
+GL-MT6000 (mediatek/filogic, MT7986) sysupgrade image on **Linux 7.3.7**, built the same way as the HP Z240 7.3 image
+(`invisible789/Z240_Kernel7`): a pinned OpenWrt commit plus vendored patches, 7.3 as the testing kernel
+(`CONFIG_TESTING_KERNEL=y`). It carries the same package set and the same L2 bridge offload (OpenWrt PR #24038) as
+`invisible789/mt6000-main-bridge-offload-build` (6.18).
+
+**Nothing here is supported by OpenWrt, and the MediaTek part is a self-made port.** OpenWrt and every fork I checked have no
+MediaTek support for Linux 7.3 or 7.4, so patches-7.3 for mediatek was derived from patches-6.18 and checked by applying it to the real
+7.3.7 source. It has **not been run on hardware**, and the CI result tells you whether it builds, not whether it boots. Keep the
+working 6.18 image and a config backup; recovery is the MT6000 U-Boot web UI.
+
+## Source
+| Part | Pin |
+|---|---|
+| OpenWrt | `openwrt/openwrt` main `899e928421cf1f6c729db32fc10816720cc98f16` (2026-11-29), same base as the Z240 7.3 build |
+| Kernel | 7.3.7 (`target/linux/generic/kernel-7.3`, added by patch 01, hash verified on download) |
+| luci-app-temp-status | `gSpotx2f/luci-app-temp-status` `6d127817d92d758e35617620f9567a1336f5f8a5` |
+
+`patches/` is applied in order by the workflow (`git apply` / `git am --3way` / `git apply`); applying all three to a fresh checkout of
+the pin gives the tree that was tested locally.
+
+1. `01-openwrt-899e928-linux-7.3.7.patch` - the Z240 patch: Linux 7.3 support for OpenWrt (from
+   `JuliusBairaktaris/openwrt-ppe-nss`, branch `kernel-7.3-generic-next`, moved to 7.3.7; see the Z240 repo for details). It has no
+   MediaTek support.
+2. `02-bridge-offload-on-z240-base.mbox` - the 10 commits of OpenWrt PR #24038 (firewall4 bridge flowtable, kernel bridge
+   offload, `kmod-nft-bridge`), rebased onto 1. They are still **6.18** patches (`pending-6.18`, `hack-6.18`).
+3. `03-mediatek-filogic-linux-7.3.7.patch` - the port:
+   - `KERNEL_TESTING_PATCHVER:=7.3` for mediatek; `filogic/config-7.3`; `files-7.3`; `patches-7.3`.
+   - the bridge offload patches ported to 7.3 as `generic/pending-7.3/675-*` and `hack-7.3/651-*` (see below).
+   - `include/kernel-build.mk`: `FAIL_ON_UNCONFIGURED` is no longer exported for the module build, so a kernel symbol that is new in
+     7.3 and not set by OpenWrt's config takes its Kconfig default instead of aborting. The workflow lists those symbols in
+     `new-kernel-symbols.txt`.
+   - mac80211 backports: `linux/hex.h` for `mac_pton`, and the net namespace argument of `wireless_nlevent_flush()`
+     (from `OpenWRT-fanboy/OpenW1700k` `kernel73`).
+
+### What the mediatek 7.3 port changes relative to 6.18
+`patches-7.3` is `patches-6.18` minus:
+- 12 patches that 7.3.7 already contains (dosilicon spinand, pinctrl `ies_present`, DRM dma-device series, BPI-R4-Pro dts fixes, ...);
+- patches that did not apply to 7.3.7 and are not needed for the MT6000: BPI-R4-Pro dts/overlays, DRM/HDMI, MT7981 dtsi completion,
+  MT7988 dtsi completion and "enable WED" (`186`, `198`), AS21xx / EN8801SC / AN8855 PHY and DSA drivers, thermal LVTS irq/MT7987,
+  panel, touchscreen binding, audio overlay, msdos OF partitions (`920`);
+- `001`/`189`, which applied cleanly but duplicated code that 7.3.7 has.
+
+One piece of `186` is kept: patch `841` defines the `cpufreq_calibration` efuse cell that patch `842` references
+(otherwise every MT7988 board dtb would fail). The AN8855 / EN8801SC drivers and their config symbols are removed from
+`files-7.3` and `config-7.3`.
+
+Bridge offload on 7.3: the PR's patches expect the 6.18 netfilter forward-path API, which changed in 7.3, so they were adapted
+(`dev_fwd_path` no longer counts the path entry, `nft_forward_info` has a single `dev`, flow tuple `out` has no `hw_ifidx`, DSA
+and bridge VLAN handling changed). Patch `675-13` (`hw_ifidx`) is dropped and `675-15` and `hack-7.3/651` are new. A mistake in
+this part would not show up in the build, only in forwarding behaviour; `check.sh` verifies the code shape, not the behaviour.
+
+## Kernel modules
+Official feeds have no kmods for this kernel; `apk add kmod-...` will not work on the flashed router. Add modules to
+`mt6000.diffconfig` and rebuild.
+
+## Run it
+Actions -> "Build GL-MT6000 (OpenWrt + Linux 7.3 + L2 bridge offload)" -> Run workflow.
+
+- **dry_run** (default on): sources, the three patches, feeds, `make defconfig`, pre-checks, host tools, download of all sources
+  with hash verification, firewall4 and kernel `prepare` (every patch applied), kernel source checks, then a **real compile** of
+  `Image`, all mediatek dtbs and the modules with the Debian aarch64 cross compiler, and a compile of the GL-MT6000 dts. No
+  toolchain build, no image.
+- **dry_run off**: full build; the kernel is compiled first so a kernel failure shows up early; post-build checks; image uploaded as an
+  artifact.
+- **openwrt_ref**: change only together with new patches.
+
+Logs of every run are published to the `ci-logs-dry` / `ci-logs-build` branch (including `new-kernel-symbols.txt`,
+`kernel-smoke-errors.log` / `kernel-compile-errors.log`, `src-check.log`).
+
+## Files
+`mt6000.diffconfig` (device, packages, testing kernel), `check.sh` (pre/src/post checks), `patches/`,
+`.github/workflows/build-mt6000-kernel7.yml`.

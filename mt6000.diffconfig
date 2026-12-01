@@ -1,0 +1,15 @@
+# GL-MT6000 on Linux 7.3 (experimental): same package set as the 6.18 build, plus the testing kernel.
+# OpenWrt keeps KERNEL_PATCHVER 6.18 for mediatek and gets KERNEL_TESTING_PATCHVER 7.3 from patches/; this selects 7.3.
+CONFIG_TESTING_KERNEL=y
+CONFIG_TARGET_mediatek=y
+CONFIG_TARGET_mediatek_filogic=y
+CONFIG_TARGET_mediatek_filogic_DEVICE_glinet_gl-mt6000=y
+CONFIG_PACKAGE_luci=y
+CONFIG_PACKAGE_chrony=y
+CONFIG_PACKAGE_iperf3=y
+CONFIG_PACKAGE_ethtool=y
+CONFIG_PACKAGE_kmod-nft-bridge=y
+CONFIG_PACKAGE_kmod-nft-offload=y
+CONFIG_PACKAGE_nftables-json=y
+CONFIG_PACKAGE_vsftpd=y
+CONFIG_PACKAGE_luci-app-temp-status=y
