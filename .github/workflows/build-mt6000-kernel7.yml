@@ -163,9 +163,9 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          # OpenWrt's kernel configure with the Debian cross compiler (the real toolchain is not built in a dry run).
+          # OpenWrt kernel configure (via the dtb target, which depends on it) with the Debian cross compiler (the real toolchain is not built in a dry run).
           # stdin is fed with empty lines: a symbol that is new in 7.3 and not in OpenWrt's config takes its Kconfig default.
-          (yes '' || true) | make target/linux/configure TARGET_CROSS=aarch64-linux-gnu- V=s 2>&1 | tee ../kernel-configure.log | tail -n 20
+          (yes '' || true) | make target/linux/dtb TARGET_CROSS=aarch64-linux-gnu- V=s 2>&1 | tee ../kernel-configure.log | tail -n 20
           KD=$(ls -d build_dir/target-*/linux-mediatek_filogic/linux-7.3.* | head -1)
           echo "KD=$KD" | tee -a ../sources.txt
           test -f "$KD/.config" || { echo "kernel .config was not generated"; exit 1; }
@@ -218,7 +218,7 @@ jobs:
         run: |
           set -o pipefail
           # stdin is fed with empty lines: a symbol that is new in 7.3 and not in OpenWrt's config takes its Kconfig default.
-          (yes '' || true) | make target/linux/configure V=s 2>&1 | tee ../kernel-configure.log | tail -n 20
+          (yes '' || true) | make target/linux/dtb V=s 2>&1 | tee ../kernel-configure.log | tail -n 20
           KD=$(ls -d build_dir/target-*/linux-mediatek_filogic/linux-7.3.* | head -1)
           test -f "$KD/.config" || { echo "kernel .config was not generated"; exit 1; }
           CROSS=$(ls -d "$PWD"/staging_dir/toolchain-*/bin/aarch64-openwrt-linux-musl- 2>/dev/null | head -1)
