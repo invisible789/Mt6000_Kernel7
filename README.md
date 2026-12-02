@@ -59,7 +59,7 @@ Official feeds have no kmods for this kernel; `apk add kmod-...` will not work o
 Actions -> "Build GL-MT6000 (OpenWrt + Linux 7.3 + L2 bridge offload)" -> Run workflow.
 
 - **dry_run** (default on): sources, the three patches, feeds, `make defconfig`, pre-checks, host tools, download of all sources
-  with hash verification, firewall4 and kernel `prepare` (every patch applied), kernel source checks, then a **real compile** of
+  with hash verification, firewall4 and kernel `prepare` (every patch applied), kernel source checks, then a **real compile** (keep-going, so all compile errors are listed in one run) of
   `Image`, all mediatek dtbs and the modules with the Debian aarch64 cross compiler, and a compile of the GL-MT6000 dts. No
   toolchain build, no image.
 - **dry_run off**: full build; the kernel is compiled first so a kernel failure shows up early; post-build checks; image uploaded as an

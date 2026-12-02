@@ -11055,10 +11055,10 @@ index 0000000000..4b71590d70
 + 		return PTR_ERR(info);
 diff --git a/target/linux/mediatek/patches-7.3/450-nvmem-add-layout-for-Adtran-devices.patch b/target/linux/mediatek/patches-7.3/450-nvmem-add-layout-for-Adtran-devices.patch
 new file mode 100644
-index 0000000000..e2591cbeb5
+index 0000000000..dce74001fc
 --- /dev/null
 +++ b/target/linux/mediatek/patches-7.3/450-nvmem-add-layout-for-Adtran-devices.patch
-@@ -0,0 +1,192 @@
+@@ -0,0 +1,193 @@
 +From c22bc82183c2dea64919f975473ec518738baa3e Mon Sep 17 00:00:00 2001
 +From: Daniel Golle <daniel@makrotopia.org>
 +Date: Wed, 12 Jul 2023 13:38:35 +0100
@@ -11115,10 +11115,11 @@ index 0000000000..e2591cbeb5
 + obj-$(CONFIG_NVMEM_LAYOUT_ASCII_ENV) += ascii-env.o
 +--- /dev/null
 ++++ b/drivers/nvmem/layouts/adtran.c
-+@@ -0,0 +1,135 @@
++@@ -0,0 +1,136 @@
 ++// SPDX-License-Identifier: GPL-2.0
 ++#include <linux/ctype.h>
 ++#include <linux/etherdevice.h>
+++#include <linux/hex.h>
 ++#include <linux/nvmem-consumer.h>
 ++#include <linux/nvmem-provider.h>
 ++#include <linux/of.h>

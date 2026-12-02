@@ -182,7 +182,7 @@ jobs:
           set -o pipefail
           KD=$(ls -d build_dir/target-*/linux-mediatek_filogic/linux-7.3.* | head -1)
           (yes '' || true) | make -C "$KD" ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- oldconfig > ../kernel-oldconfig.log 2>&1 || { tail -n 30 ../kernel-oldconfig.log; exit 1; }
-          make -C "$KD" ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j"$(nproc)" Image dtbs modules 2>&1 | tee ../kernel-smoke.log | tail -n 25
+          make -k -C "$KD" ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j"$(nproc)" Image dtbs modules 2>&1 | tee ../kernel-smoke.log | tail -n 25
           echo "--- warnings from files touched by the port (informational):"
           grep -E 'warning:' ../kernel-smoke.log | grep -E 'nf_flow_table|nft_flow_offload|xt_FLOWOFFLOAD|net/core/dev.c|net/bridge|mtk_|mt7986|mt7988' | sort | uniq -c | head -n 30 || true
 
