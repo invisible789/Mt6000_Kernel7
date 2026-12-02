@@ -198,6 +198,22 @@ jobs:
             | "$KD/scripts/dtc/dtc" -I dts -O dtb -@ -b 0 -i "$KD/arch/arm64/boot/dts/mediatek" -o ../mt7986a-glinet-gl-mt6000.dtb - 2>&1 | tee ../dts-check.log
           ls -l ../mt7986a-glinet-gl-mt6000.dtb
 
+      - name: Wi-Fi stack (mac80211 backports, mt76) prepare and compile against the kernel (dry run)
+        if: ${{ inputs.dry_run }}
+        working-directory: openwrt
+        shell: bash
+        run: |
+          set -o pipefail
+          # Applies the mac80211/mt76 patch series (where a 7.3 kernel needs fixes) and compiles both with the Debian cross compiler.
+          make package/kernel/mac80211/download package/kernel/mt76/download package/kernel/mac80211/prepare package/kernel/mt76/prepare V=s 2>&1 | tee ../wifi-prepare.log | tail -n 15
+          if grep -E 'Hunk #[0-9]+ FAILED|Patch failed|can.t find file to patch|saving rejects' ../wifi-prepare.log; then
+            echo "WI-FI PATCH FAILURES - do not build"; exit 1
+          fi
+          make -k package/kernel/mac80211/compile package/kernel/mt76/compile TARGET_CROSS=aarch64-linux-gnu- V=s 2>&1 | tee ../wifi-compile.log | tail -n 25
+          if grep -E 'ERROR: package/kernel/.* failed to build|error:' ../wifi-compile.log | head -n 20; then
+            echo "WI-FI COMPILE FAILURES"; exit 1
+          fi
+
       # ---------------------------------------------------------------- full build
       - name: Download sources
         if: ${{ !inputs.dry_run }}
@@ -300,12 +316,12 @@ jobs:
           for f in sources.txt selected-packages.txt resolved.diffconfig new-kernel-symbols.txt; do
             if [ -f "$f" ]; then cp "$f" "/tmp/ci-logs/$f"; fi
           done
-          for f in pre-check.log tools-install.log toolchain-install.log download.log fw4-prepare.log kernel-prepare.log src-check.log \
+          for f in pre-check.log tools-install.log toolchain-install.log download.log fw4-prepare.log kernel-prepare.log src-check.log wifi-prepare.log \
                    kernel-configure.log kernel-oldconfig.log dts-check.log post-check.log; do
             if [ -f "$f" ]; then tail -n 2000 "$f" > "/tmp/ci-logs/$f"; fi
           done
           # compile logs: tail plus the error/warning lines, so a failure can be read without the full log
-          for f in kernel-smoke.log kernel-compile.log build.log; do
+          for f in kernel-smoke.log kernel-compile.log wifi-compile.log build.log; do
             if [ -f "$f" ]; then
               tail -n 1500 "$f" > "/tmp/ci-logs/${f%.log}-tail.log"
               grep -nE 'error:|Error [0-9]+|\*\*\*|undefined reference|No rule to make target|implicit declaration|incompatible pointer' "$f" | tail -n 150 > "/tmp/ci-logs/${f%.log}-errors.log" || true
