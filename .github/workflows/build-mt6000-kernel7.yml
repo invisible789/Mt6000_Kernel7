@@ -221,8 +221,8 @@ jobs:
           (yes '' || true) | make target/linux/dtb V=s 2>&1 | tee ../kernel-configure.log | tail -n 20
           KD=$(ls -d build_dir/target-*/linux-mediatek_filogic/linux-7.3.* | head -1)
           test -f "$KD/.config" || { echo "kernel .config was not generated"; exit 1; }
-          CROSS=$(ls -d "$PWD"/staging_dir/toolchain-*/bin/aarch64-openwrt-linux-musl- 2>/dev/null | head -1)
-          [ -n "$CROSS" ] || CROSS=$(ls "$PWD"/staging_dir/toolchain-*/bin/*-gcc | head -1 | sed 's/gcc$//')
+          GCC=$(ls "$PWD"/staging_dir/toolchain-*/bin/aarch64-openwrt-linux-musl-gcc | head -n 1)
+          CROSS=${GCC%gcc}
           echo "cross prefix: $CROSS"
           cp "$KD/.config.set" "$KD/.config.newcheck"
           make -C "$KD" ARCH=arm64 CROSS_COMPILE="$CROSS" KCONFIG_CONFIG=.config.newcheck listnewconfig 2>&1 | grep -E '^CONFIG_' | sort > ../new-kernel-symbols.txt || true
