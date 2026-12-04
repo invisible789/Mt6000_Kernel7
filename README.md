@@ -58,9 +58,10 @@ this part would not show up in the build, only in forwarding behaviour; `check.s
 - MediaTek Ethernet/WED fixes from MediaTek's SDK, as carried by `pesa1234/openwrt` (`next-r4.14.1.rss.mtk`), unchanged file
   names in `patches-7.3`:
   `999-9925` TX DMA fragments < 16 bytes on every netsys version, `999-9921` spurious MDIO timeout,
-  `999-9923` memory leak on page pool creation failure, `999-9916` WED busy poll 15 ms -> 1 ms,
+  `999-9923` memory leak on page pool creation failure, `999-9920` per-MAC SGMII bit in the shared
+  `ETHSYS_SYSCFG0` (reconfiguring one SGMII MAC no longer disturbs the other's link), `999-9916` WED busy poll 15 ms -> 1 ms,
   `999-9918` disable the WDMA port during a WED reset. The last two only act during Wi-Fi error recovery (L1 SER).
-- Not taken from that tree: RSS/LRO/jumbo/NAPI tuning, the MediaTek SDK mt76/mac80211/hostapd patch sets, `999-9912` and
+- Not taken from that tree: RSS/LRO/jumbo/NAPI/RX-buffer/SRAM-descriptor tuning (CPU path only; forwarding is in PPE/WED), the MediaTek SDK mt76/mac80211/hostapd patch sets, `999-9912` and
   `999-9914` (no description/author; 9914 changes the normal WED ring setup), the FDB roaming flowtable patch (`709`, to be
   ported separately) and the "newer" WO firmware (byte-identical to the current one apart from its build timestamp and CRC).
 
