@@ -336,6 +336,8 @@ jobs:
           echo "run ${{ github.run_id }} openwrt_ref=${{ inputs.openwrt_ref }} dry_run=${{ inputs.dry_run }} job_status=${{ job.status }}" >> /tmp/ci-logs/RUN.txt
           cd /tmp/ci-logs
           BR=ci-logs-$([ "${{ inputs.dry_run }}" = "true" ] && echo dry || echo build)
+          # runs from another branch keep their own log branch (ci-logs-dry-<branch>), so parallel builds don't overwrite each other
+          if [ "${GITHUB_REF_NAME}" != "main" ]; then BR="$BR-${GITHUB_REF_NAME//\//-}"; fi
           git init -q -b "$BR"
           git config user.email ci@example.com
           git config user.name ci

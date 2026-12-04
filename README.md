@@ -65,6 +65,16 @@ this part would not show up in the build, only in forwarding behaviour; `check.s
   `999-9914` (no description/author; 9914 changes the normal WED ring setup), the FDB roaming flowtable patch (`709`, to be
   ported separately) and the "newer" WO firmware (byte-identical to the current one apart from its build timestamp and CRC).
 
+### Build 3 additions (branch `build3`, on top of build 2)
+- mac80211 `subsys/515`: accept a repeated ADDBA request when the driver reorders. mt76 sets
+  `SUPPORTS_REORDERING_BUFFER`, so mac80211 has no `tid_rx` and declined every repeated request with the same dialog token
+  (`__ieee80211_start_rx_ba_session()`); the client then stopped aggregating on that TID. From OddBlueDog/openwrt
+  (milkflint-25.12), carried by pesa1234 as `mtk/9999-05`.
+- Not taken: pesa's `709` (flowtable teardown on bridge FDB roaming). PR #24038 already checks bridge flows against the FDB in the
+  flowtable GC every second (`nf_br_fdb_valid_dst()`: a flow whose MAC moved to another port is torn down), and it deliberately
+  keeps a flow whose FDB entry aged out, because offloaded packets do not refresh the FDB. 709 tears down on every FDB delete,
+  including that ageing, so it would bounce active offloaded flows back to software every ageing period.
+
 ## Kernel modules
 Official feeds have no kmods for this kernel; `apk add kmod-...` will not work on the flashed router. Add modules to
 `mt6000.diffconfig` and rebuild.
