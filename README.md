@@ -51,6 +51,19 @@ Bridge offload on 7.3: the PR's patches expect the 6.18 netfilter forward-path A
 and bridge VLAN handling changed). Patch `675-13` (`hw_ifidx`) is dropped and `675-15` and `hack-7.3/651` are new. A mistake in
 this part would not show up in the build, only in forwarding behaviour; `check.sh` verifies the code shape, not the behaviour.
 
+### Build 2 additions (on top of the first, verified 7.3.7 image)
+- **mt76** updated from 2026-10-28 (`0936617`) to 2026-11-27 (`10be182`) of `openwrt/mt76`: 248 commits, 32 in mt7915
+  (power-save sync state of mt7986/mt7981, rate updates of a sleeping station, SM power save mode, group-frame PN check,
+  MCU retry/reset robustness, locking). Local patches `100`/`101` dropped (upstream in that version); `001` (hex.h) kept.
+- MediaTek Ethernet/WED fixes from MediaTek's SDK, as carried by `pesa1234/openwrt` (`next-r4.14.1.rss.mtk`), unchanged file
+  names in `patches-7.3`:
+  `999-9925` TX DMA fragments < 16 bytes on every netsys version, `999-9921` spurious MDIO timeout,
+  `999-9923` memory leak on page pool creation failure, `999-9916` WED busy poll 15 ms -> 1 ms,
+  `999-9918` disable the WDMA port during a WED reset. The last two only act during Wi-Fi error recovery (L1 SER).
+- Not taken from that tree: RSS/LRO/jumbo/NAPI tuning, the MediaTek SDK mt76/mac80211/hostapd patch sets, `999-9912` and
+  `999-9914` (no description/author; 9914 changes the normal WED ring setup), the FDB roaming flowtable patch (`709`, to be
+  ported separately) and the "newer" WO firmware (byte-identical to the current one apart from its build timestamp and CRC).
+
 ## Kernel modules
 Official feeds have no kmods for this kernel; `apk add kmod-...` will not work on the flashed router. Add modules to
 `mt6000.diffconfig` and rebuild.

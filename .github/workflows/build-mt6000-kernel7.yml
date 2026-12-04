@@ -198,21 +198,19 @@ jobs:
             | "$KD/scripts/dtc/dtc" -I dts -O dtb -@ -b 0 -i "$KD/arch/arm64/boot/dts/mediatek" -o ../mt7986a-glinet-gl-mt6000.dtb - 2>&1 | tee ../dts-check.log
           ls -l ../mt7986a-glinet-gl-mt6000.dtb
 
-      - name: Wi-Fi stack (mac80211 backports, mt76) prepare and compile against the kernel (dry run)
+      - name: Wi-Fi stack (mac80211 backports, mt76) download and patch validation (dry run)
         if: ${{ inputs.dry_run }}
         working-directory: openwrt
         shell: bash
         run: |
           set -o pipefail
-          # Applies the mac80211/mt76 patch series (where a 7.3 kernel needs fixes) and compiles both with the Debian cross compiler.
+          # Downloads (hash-checked) and applies the mac80211 and mt76 patch series. Compiling them needs the OpenWrt
+          # toolchain (package/libs/toolchain), which a dry run does not build, so the compile is left to the full build.
           make package/kernel/mac80211/download package/kernel/mt76/download package/kernel/mac80211/prepare package/kernel/mt76/prepare V=s 2>&1 | tee ../wifi-prepare.log | tail -n 15
-          if grep -E 'Hunk #[0-9]+ FAILED|Patch failed|can.t find file to patch|saving rejects' ../wifi-prepare.log; then
-            echo "WI-FI PATCH FAILURES - do not build"; exit 1
+          if grep -E 'Hunk #[0-9]+ FAILED|Patch failed|can.t find file to patch|saving rejects|Reversed \(or previously applied\)' ../wifi-prepare.log; then
+            echo "WI-FI DOWNLOAD/PATCH FAILURES - do not build"; exit 1
           fi
-          make -k package/kernel/mac80211/compile package/kernel/mt76/compile TARGET_CROSS=aarch64-linux-gnu- V=s 2>&1 | tee ../wifi-compile.log | tail -n 25
-          if grep -E 'ERROR: package/kernel/.* failed to build|error:' ../wifi-compile.log | head -n 20; then
-            echo "WI-FI COMPILE FAILURES"; exit 1
-          fi
+          grep -h 'PKG_SOURCE_VERSION\|PKG_SOURCE_DATE' package/kernel/mt76/Makefile | tee -a ../sources.txt
 
       # ---------------------------------------------------------------- full build
       - name: Download sources

@@ -37,6 +37,9 @@ kernel_src_checks() {
   chk "port: xt_FLOWOFFLOAD handles DEV_PATH_BR_VLAN_KEEP_HW" grep -q 'case DEV_PATH_BR_VLAN_KEEP_HW' "$ksrc/net/netfilter/xt_FLOWOFFLOAD.c"
   chk "port: mt7988 cpufreq calibration efuse cell is defined where patch 842 uses it" grep -q 'cpufreq_calibration: calib@278' "$ksrc/arch/arm64/boot/dts/mediatek/mt7988a.dtsi"
   chk "port: kernel not carrying the AN8855 drivers that were left out" bash -c '! test -e "$1/drivers/net/dsa/an8855.c"' _ "$ksrc"
+  chk "fix 9916: WED busy poll interval is 1 ms" grep -q 'int sleep = 1000;' "$ksrc/drivers/net/ethernet/mediatek/mtk_wed.c"
+  chk "fix 9918: WDMA port disabled during WED reset" grep -q 'mtk_pse_wdma_enable(dev->hw->eth, dev->wdma_idx, false)' "$ksrc/drivers/net/ethernet/mediatek/mtk_wed.c"
+  chk "fix 9921: MDIO busy wait uses read_poll_timeout" bash -c 'sed -n "/^static int mtk_mdio_busy_wait/,/^}/p" "$1" | grep -q read_poll_timeout' _ "$ksrc/drivers/net/ethernet/mediatek/mtk_eth_soc.c"
 }
 
 case "$STAGE" in
@@ -65,6 +68,9 @@ pre)
   chk "mtk_wed: dma_unmap_single size fix" has_glob 'target/linux/generic/backport-7.3/*mtk_wed-Fix-dma_unmap_single-size*'
   chk "mtk_eth_soc: PPE queries wireless driver for flow TID" has_glob 'target/linux/generic/pending-7.3/797-01-*query-the-wireless-driver*'
   chk "GL-MT6000 device tree present (built in the image stage from target/linux/mediatek/dts)" test -f target/linux/mediatek/dts/mt7986a-glinet-gl-mt6000.dts
+  chk "mt76 is openwrt/mt76 2026-11-27 (10be182)" grep -q 'PKG_SOURCE_VERSION:=10be1829783cff271f5e81111258387a72b5192b' package/kernel/mt76/Makefile
+  chk "mt76 local patches: only 001 left (100/101 are upstream in 2026-11-27)" bash -c '[ "$(ls package/kernel/mt76/patches/*.patch | wc -l)" = 1 ]'
+  chk "MediaTek eth/WED fixes 9916 9918 9921 9923 9925 present" bash -c '[ "$(ls target/linux/mediatek/patches-7.3/999-99{16,18,21,23,25}-*.patch 2>/dev/null | wc -l)" = 5 ]'
   chk "device profile glinet_gl-mt6000 exists" grep -q 'Device/glinet_gl-mt6000' target/linux/mediatek/image/filogic.mk
   chk "mt7986 WED offload firmware is a device package" grep -q 'mt7986-wo-firmware' target/linux/mediatek/image/filogic.mk
   if [ -d feeds ]; then
@@ -106,6 +112,7 @@ post)
     done
     chk "manifest has no bridger" bash -c '! grep -q "^bridger - " "'"$man"'"'
     chk "kernel in manifest is 7.3" grep -q '^kernel - 7\.3' "$man"
+    chk "kmod-mt7915e built from mt76 2026-11-27" grep -qE '^kmod-mt7915e - .*2026\.11\.27' "$man"
   else
     bad "no manifest file found"
   fi
