@@ -78,8 +78,9 @@ this part would not show up in the build, only in forwarding behaviour; `check.s
 ### Build 4 additions (branch `build4`, on top of build 3)
 - Linux **7.3.8** (`target/linux/generic/kernel-7.3`). `backport-7.3/791` (tg3 31-bit DMA mask) dropped: it is in 7.3.8.
   All other generic and mediatek 7.3 patches apply unchanged. Julius's branches have moved to 7.4, so 7.3.x bumps are done here.
-  The tarball hash is resolved in CI from kernel.org's PGP-signed `sha256sums.asc` (signature checked with the kernel.org
-  autosigner key) and written to `sources.txt`; OpenWrt's download verifies the tarball against it.
+  The tarball hash `92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec` was taken in CI (run 47736043364) from
+  kernel.org's PGP-signed `sha256sums.asc` (signature checked with the kernel.org autosigner key) and is now pinned in patch 03.
+  The workflow still resolves a `@KERNEL_HASH_x_y_z@` placeholder the same way for future 7.3.x bumps.
 - netifd updated to 2026-11-23 (from OpenWrt main): bridge takeover/restart, port VLAN sync on hotplug del, hotplug member cleanup.
 - busybox security backports (from OpenWrt main): udhcpc short-packet crash (CVE-2026-88833), udhcp option 119 decode, nslookup
   overreads, tar symlink/hardlink escape (CVE-2026-108119), tar -v control characters, awk overread.

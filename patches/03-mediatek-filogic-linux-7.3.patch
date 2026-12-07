@@ -1287,14 +1287,14 @@ index 00000000000..097a20140a9
 + 				if (info->num_encaps >= NF_FLOW_TABLE_ENCAP_MAX)
 + 					return -1;
 diff --git a/target/linux/generic/kernel-7.3 b/target/linux/generic/kernel-7.3
-index d4bac4e7d12..0b223583a39 100644
+index d4bac4e7d12..debfb3e7393 100644
 --- a/target/linux/generic/kernel-7.3
 +++ b/target/linux/generic/kernel-7.3
 @@ -1,2 +1,2 @@
 -LINUX_VERSION-7.3 = .7
 -LINUX_KERNEL_HASH-7.3.7 = c4cbb90c12f90d59e49320b9ab0b5e7b7de0c15dd56ede5bc0c81ba16b30e59d
 +LINUX_VERSION-7.3 = .8
-+LINUX_KERNEL_HASH-7.3.8 = @KERNEL_HASH_7_3_8@
++LINUX_KERNEL_HASH-7.3.8 = 92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec
 diff --git a/target/linux/generic/pending-7.3/675-01-netfilter-utils-nf_ip-6-_checksum-_partial-correct-d.patch b/target/linux/generic/pending-7.3/675-01-netfilter-utils-nf_ip-6-_checksum-_partial-correct-d.patch
 new file mode 100644
 index 00000000000..a49840a3a93
