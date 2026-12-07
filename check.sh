@@ -10,7 +10,7 @@ DIR="${2:?usage: check.sh pre|post <openwrt-dir>}"
 cd "$DIR" || { echo "no such dir: $DIR"; exit 2; }
 
 KSERIES=7.3
-KVER=7.3.7   # must match target/linux/generic/kernel-7.3 from patches/
+KVER=7.3.8   # must match target/linux/generic/kernel-7.3 from patches/
 
 fail=0
 ok()   { echo "  ok    $*"; }
@@ -47,7 +47,11 @@ case "$STAGE" in
 pre)
   echo "[pre] patch set is present in the source tree"
   chk "mediatek has the 7.3 testing kernel" grep -q 'KERNEL_TESTING_PATCHVER:=7.3' target/linux/mediatek/Makefile
-  chk "kernel-7.3 is $KVER" grep -q "LINUX_VERSION-7.3 = .7" target/linux/generic/kernel-7.3
+  chk "kernel-7.3 is $KVER" grep -q "LINUX_VERSION-7.3 = .${KVER##*.}$" target/linux/generic/kernel-7.3
+  chk "kernel-7.3 has a real tarball hash (placeholder resolved)" bash -c 'grep -qE "^LINUX_KERNEL_HASH-$1 = [0-9a-f]{64}$" target/linux/generic/kernel-7.3' _ "$KVER"
+  chk "tg3 backport 791 dropped (upstream in 7.3.8)" bash -c '! ls target/linux/generic/backport-7.3/791-*tg3* >/dev/null 2>&1'
+  chk "netifd 2026-11-23" grep -q 'PKG_SOURCE_DATE:=2026-11-23' package/network/config/netifd/Makefile
+  chk "busybox udhcpc/tar security backports (010-017, 101)" bash -c '[ "$(ls package/utils/busybox/patches/01[0-7]-*.patch package/utils/busybox/patches/101-*.patch 2>/dev/null | wc -l)" = 9 ]'
   chk "filogic has a 7.3 kernel config" test -f target/linux/mediatek/filogic/config-7.3
   chk "mediatek has patches-7.3 and files-7.3" bash -c 'test -d target/linux/mediatek/patches-7.3 && test -d target/linux/mediatek/files-7.3'
   chk "testing kernel selected in .config" bash -c '[ ! -f .config ] || grep -q "^CONFIG_TESTING_KERNEL=y" .config'
@@ -64,7 +68,7 @@ pre)
   chk "kernel patch: bridge conntrack double-vlan/pppoe" has_glob 'target/linux/generic/pending-7.3/*bridge-Add-conntrack-double-vlan-and-pppoe*'
   chk "xt_FLOWOFFLOAD handles DEV_PATH_BR_VLAN_KEEP_HW" grep -q 'case DEV_PATH_BR_VLAN_KEEP_HW' target/linux/generic/hack-7.3/651-netfilter-xt_FLOWOFFLOAD-handle-DEV_PATH_BR_VLAN_KEEP_HW.patch
   echo "[pre] current-main fixes are in the tree"
-  # 7.3.7 already contains the 6.18-era mtk_wed fixes (793-0x, RESV_BUFF); the "src" stage verifies the kernel source itself.
+  # 7.3 already contains the 6.18-era mtk_wed fixes (793-0x, RESV_BUFF); the "src" stage verifies the kernel source itself.
   chk "mtk_wed: failed rx reset frees buffers once (799-01..03)" bash -c '[ "$(ls target/linux/generic/pending-7.3/799-0[123]-*mtk_wed* 2>/dev/null | wc -l)" = 3 ]'
   chk "mtk_wed: dma_unmap_single size fix" has_glob 'target/linux/generic/backport-7.3/*mtk_wed-Fix-dma_unmap_single-size*'
   chk "mtk_eth_soc: PPE queries wireless driver for flow TID" has_glob 'target/linux/generic/pending-7.3/797-01-*query-the-wireless-driver*'

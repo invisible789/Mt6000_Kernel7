@@ -25,7 +25,7 @@ the pin gives the tree that was tested locally.
    MediaTek support.
 2. `02-bridge-offload-on-z240-base.mbox` - the 10 commits of OpenWrt PR #24038 (firewall4 bridge flowtable, kernel bridge
    offload, `kmod-nft-bridge`), rebased onto 1. They are still **6.18** patches (`pending-6.18`, `hack-6.18`).
-3. `03-mediatek-filogic-linux-7.3.7.patch` - the port:
+3. `03-mediatek-filogic-linux-7.3.patch` - the port:
    - `KERNEL_TESTING_PATCHVER:=7.3` for mediatek; `filogic/config-7.3`; `files-7.3`; `patches-7.3`.
    - the bridge offload patches ported to 7.3 as `generic/pending-7.3/675-*` and `hack-7.3/651-*` (see below).
    - `include/kernel-build.mk`: `FAIL_ON_UNCONFIGURED` is no longer exported for the module build, so a kernel symbol that is new in
@@ -74,6 +74,16 @@ this part would not show up in the build, only in forwarding behaviour; `check.s
   flowtable GC every second (`nf_br_fdb_valid_dst()`: a flow whose MAC moved to another port is torn down), and it deliberately
   keeps a flow whose FDB entry aged out, because offloaded packets do not refresh the FDB. 709 tears down on every FDB delete,
   including that ageing, so it would bounce active offloaded flows back to software every ageing period.
+
+### Build 4 additions (branch `build4`, on top of build 3)
+- Linux **7.3.8** (`target/linux/generic/kernel-7.3`). `backport-7.3/791` (tg3 31-bit DMA mask) dropped: it is in 7.3.8.
+  All other generic and mediatek 7.3 patches apply unchanged. Julius's branches have moved to 7.4, so 7.3.x bumps are done here.
+  The tarball hash is resolved in CI from kernel.org's PGP-signed `sha256sums.asc` (signature checked with the kernel.org
+  autosigner key) and written to `sources.txt`; OpenWrt's download verifies the tarball against it.
+- netifd updated to 2026-11-23 (from OpenWrt main): bridge takeover/restart, port VLAN sync on hotplug del, hotplug member cleanup.
+- busybox security backports (from OpenWrt main): udhcpc short-packet crash (CVE-2026-88833), udhcp option 119 decode, nslookup
+  overreads, tar symlink/hardlink escape (CVE-2026-108119), tar -v control characters, awk overread.
+- The vendored patch 03 is renamed `03-mediatek-filogic-linux-7.3.patch` (it now carries the 7.3.x version too).
 
 ## Kernel modules
 Official feeds have no kmods for this kernel; `apk add kmod-...` will not work on the flashed router. Add modules to

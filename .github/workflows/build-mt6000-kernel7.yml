@@ -1,6 +1,6 @@
 name: Build GL-MT6000 (OpenWrt + Linux 7.3 + L2 bridge offload)
 
-# EXPERIMENTAL GL-MT6000 (mediatek/filogic, MT7986) sysupgrade image on Linux 7.3.7. OpenWrt has no MediaTek 7.3 support;
+# EXPERIMENTAL GL-MT6000 (mediatek/filogic, MT7986) sysupgrade image on Linux 7.3 (7.3.8). OpenWrt has no MediaTek 7.3 support;
 # it is applied from patches/ on top of a pinned OpenWrt commit (see README.md):
 #   01  Linux 7.3 testing kernel for OpenWrt (the vendored patch used for the HP Z240 build)
 #   02  OpenWrt PR #24038 (L2 bridge offload: kernel patches, firewall4, kmod-nft-bridge)
@@ -76,7 +76,21 @@ jobs:
           git commit -q -m "Linux 7.3 testing kernel for OpenWrt (vendored patch)"
           git am --3way ../bundle/patches/02-*.mbox
           git apply --index --whitespace=nowarn ../bundle/patches/03-*.patch
-          git commit -q -m "mediatek: filogic: Linux 7.3.7 port with L2 bridge offload (vendored patch)"
+          # Kernel tarball hash: patches/ carries a placeholder for a stable release nobody upstream packages. It is taken from
+          # kernel.org's PGP-signed sha256sums.asc, after checking the signature with the kernel.org checksum autosigner key (WKD).
+          # OpenWrt's download then verifies the tarball against it.
+          if grep -q '@KERNEL_HASH_' target/linux/generic/kernel-7.3; then
+            KV=7.3$(sed -n 's/^LINUX_VERSION-7.3 = //p' target/linux/generic/kernel-7.3)
+            curl -fsSL -o ../sha256sums.asc https://cdn.kernel.org/pub/linux/kernel/v7.x/sha256sums.asc
+            gpg --batch --auto-key-locate clear,wkd --locate-keys autosigner@kernel.org
+            gpg --batch --verify ../sha256sums.asc
+            H=$(awk -v f="linux-$KV.tar.xz" '$2==f{print $1}' ../sha256sums.asc)
+            if ! printf '%s' "$H" | grep -qE '^[0-9a-f]{64}$'; then echo "no sha256 for linux-$KV.tar.xz"; exit 1; fi
+            sed -i "s/@KERNEL_HASH_[0-9_]*@/$H/" target/linux/generic/kernel-7.3
+            git add target/linux/generic/kernel-7.3
+            echo "linux-$KV.tar.xz sha256 $H (kernel.org signed sha256sums.asc)" | tee -a ../sources.txt
+          fi
+          git commit -q -m "mediatek: filogic: Linux 7.3 port with L2 bridge offload (vendored patch)"
           git log -1 --format='source commit: %H %s' | tee -a ../sources.txt
           cat target/linux/generic/kernel-7.3 | tee -a ../sources.txt
 
