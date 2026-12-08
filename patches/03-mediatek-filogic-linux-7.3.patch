@@ -485,7 +485,7 @@ index 00000000000..e2eeea629e7
 + 	    ieee80211_tx_h_rate_ctrl(tx) != TX_CONTINUE)
 + 		return TX_DROP;
 diff --git a/package/kernel/mt76/Makefile b/package/kernel/mt76/Makefile
-index dc69493a7fb..e3d19c69796 100644
+index dc69493a7fb..7e7e8525711 100644
 --- a/package/kernel/mt76/Makefile
 +++ b/package/kernel/mt76/Makefile
 @@ -1,16 +1,16 @@
@@ -505,7 +505,7 @@ index dc69493a7fb..e3d19c69796 100644
 -PKG_MIRROR_HASH:=3a3844097e66021f21f0ec8508cb740ef6536a2243f74c47fd5a898edb26839f
 +PKG_SOURCE_DATE:=2026-12-06
 +PKG_SOURCE_VERSION:=ddead0a725dee429bfd4a07be0402c880325ae27
-+PKG_MIRROR_HASH:=skip
++PKG_MIRROR_HASH:=aab3c62d21269788605a21b6834996a3616137c907a8e8c8143e5e5db2075246
  
  PKG_MAINTAINER:=Felix Fietkau <nbd@nbd.name>
  PKG_USE_NINJA:=0

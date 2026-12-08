@@ -90,8 +90,9 @@ this part would not show up in the build, only in forwarding behaviour; `check.s
 - **mt76** to `openwrt/mt76` master 2026-12-06 (`ddead0a`), 46 commits. For mt7915/MT7986: RX frames whose header gap lies past
   the linear data are dropped (was `BUG()` in `__skb_pull()` or a write before `skb->head`), a first fragment without an Ethernet
   header is dropped (was `skb_under_panic()`), out-of-bounds read in `mt7915_mac_add_txs`, NULL check in `mt76_tx`.
-  `PKG_MIRROR_HASH:=skip`: nobody upstream packages this commit; the workflow compares the tarball with the git tree of the commit
-  and logs its sha256, which is then pinned.
+  Nobody upstream packages this commit: build 5 ran it with `PKG_MIRROR_HASH:=skip`, the workflow found the tarball identical to
+  the git tree of the commit, and its sha256 `aab3c62d21269788605a21b6834996a3616137c907a8e8c8143e5e5db2075246` is now pinned.
+  The integrity step stays for a future `skip`.
 - **mac80211** `subsys/520`-`525`, from OpenWrt main (Felix Fietkau): decap offload off, and 802.3 / fast-xmit frames dropped,
   while a key is not in hardware (failed key upload: unprotected frames were accepted and forwarded, or sent in plaintext); key
   upload flag cleared on restart; queues woken when the device starts again after a failed reconfig; AP_VLAN tailroom counter.
