@@ -1,0 +1,46 @@
+[post] build output
+  ok    sysupgrade image: bin/targets/mediatek/filogic/openwrt-mediatek-filogic-glinet_gl-mt6000-squashfs-sysupgrade.bin
+  ok    image is larger than 8 MB
+  info  96527fbf58ff7d3ac48321a8c00782f434a6cf72ea149c830f17899a770fdc91  openwrt-mediatek-filogic-glinet_gl-mt6000-squashfs-sysupgrade.bin
+[post] package manifest (bin/targets/mediatek/filogic/openwrt-mediatek-filogic-glinet_gl-mt6000.manifest)
+  ok    manifest has firewall4
+  ok    manifest has kmod-nft-bridge
+  ok    manifest has kmod-nft-offload
+  ok    manifest has nftables-json
+  ok    manifest has kmod-mt7915e
+  ok    manifest has kmod-mt7986-firmware
+  ok    manifest has mt7986-wo-firmware
+  ok    manifest has chrony
+  ok    manifest has luci
+  ok    manifest has vsftpd
+  ok    manifest has luci-app-temp-status
+  ok    manifest has no bridger
+  ok    kernel in manifest is 7.3
+  ok    kmod-mt7915e built from mt76 2026-12-06
+[src] prepared kernel source (build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.3.8)
+  ok    mtk_wed: WED v2 WDMA RESV_BUFF is 0x80
+  ok    mt7986: arch timer clock-frequency is 12986200
+  ok    bridge offload patch applied (dev_fill_bridge_path in net/core/dev.c)
+  ok    kernel source is 7.3.8
+  ok    mtk_wed: rings are freed during detach (upstream in 7.3)
+  ok    port: dev_fill_bridge_path counts the bridge path entry (675-15)
+  ok    port: bridge flow offload uses the 7.3 forward-path API (no indev/outdev/hw_ifidx in nft_flow_offload.c, nf_flow_table_path.c, nf_flow_table_offload.c)
+  ok    port: WDMA path type ends the forward path walk
+  ok    port: xt_FLOWOFFLOAD handles DEV_PATH_BR_VLAN_KEEP_HW
+  ok    port: mt7988 cpufreq calibration efuse cell is defined where patch 842 uses it
+  ok    port: kernel not carrying the AN8855 drivers that were left out
+  ok    fix 9916: WED busy poll interval is 1 ms
+  ok    fix 9918: WDMA port disabled during WED reset
+  ok    fix 9920: per-MAC SGMII syscfg0 mask
+  ok    fix 9921: MDIO busy wait uses read_poll_timeout
+[post] rootfs contents (build_dir/target-aarch64_cortex-a53_musl/root-mediatek)
+  ok    hotplug script installed (from firewall4)
+  ok    installed hotplug script is the queued version
+  ok    fw4 has bridge flowtable support
+  ok    fw4 has the lifecycle hardening (hw probe + fallback)
+  ok    vsftpd binary installed
+  ok    temp-status rpcd script installed
+  ok    nf_conntrack_bridge.ko present
+  ok    kernel modules are 7.3.8
+
+ALL CHECKS PASSED (post)

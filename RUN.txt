@@ -1,0 +1,3 @@
+kernel-compile.log lines: 3120
+build.log lines: 136
+run 48138764061 openwrt_ref=899e928421cf1f6c729db32fc10816720cc98f16 dry_run=false job_status=success
