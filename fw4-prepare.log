@@ -1,0 +1,35 @@
+make[2]: Entering directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/scripts/config'
+make[2]: 'conf' is up to date.
+make[2]: Leaving directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/scripts/config'
+make[1]: Entering directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt'
+make[2]: Entering directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/package/network/config/firewall4'
+make[2]: Nothing to be done for 'download'.
+make[2]: Leaving directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/package/network/config/firewall4'
+time: package/network/config/firewall4/download#0.02#0.01#0.04
+make[1]: Leaving directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt'
+make[2]: Entering directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/scripts/config'
+make[2]: 'conf' is up to date.
+make[2]: Leaving directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/scripts/config'
+make[1]: Entering directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt'
+make[2]: Entering directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/package/network/config/firewall4'
+touch /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/firewall4-2026.11.08~3722eadc/.prepared_bc87c426056ec1f0bb893b97912e71f2_6664517399ebbbc92a37c5bb081b5c53_check
+. /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/include/shell.sh; zstdcat /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/dl/firewall4-2026.11.08~3722eadc.tar.zst | tar -C /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/firewall4-2026.11.08~3722eadc/.. -xf -
+find /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/firewall4-2026.11.08~3722eadc -mindepth 1 -type f -not -name '.*' -not -name 'version.date' -printf '%T@\n' 2>/dev/null | cut -d. -f1 | sort -n | tail -n1 > /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/firewall4-2026.11.08~3722eadc/version.date
+[ ! -d ./src/ ] || cp -fpR ./src/. /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/firewall4-2026.11.08~3722eadc
+
+Applying /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/package/network/config/firewall4/patches/001-add-bridge-flowtable-support.patch using plaintext: 
+patching file root/usr/share/ucode/fw4.uc
+Hunk #1 succeeded at 622 (offset 33 lines).
+patching file root/usr/share/firewall4/templates/ruleset.uc
+
+Applying /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/package/network/config/firewall4/patches/002-harden-bridge-offload-lifecycle.patch using plaintext: 
+patching file root/usr/share/ucode/fw4.uc
+Hunk #1 succeeded at 527 (offset 39 lines).
+Hunk #2 succeeded at 631 (offset 33 lines).
+patching file root/usr/share/firewall4/templates/ruleset.uc
+patching file root/sbin/fw4
+patching file root/etc/hotplug.d/net/50-fw4-bridge-reload
+touch /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/firewall4-2026.11.08~3722eadc/.prepared_bc87c426056ec1f0bb893b97912e71f2_6664517399ebbbc92a37c5bb081b5c53
+make[2]: Leaving directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/package/network/config/firewall4'
+time: package/network/config/firewall4/prepare#0.04#0.04#0.07
+make[1]: Leaving directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt'
