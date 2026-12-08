@@ -151,6 +151,26 @@ jobs:
           grep -E 'Hash mismatch|Download failed' ../download.log | sort | uniq -c | head -n 20 || true
           echo "All sources downloaded and verified."
 
+      - name: mt76 source integrity (tarball == git commit)
+        if: ${{ inputs.dry_run }}
+        working-directory: openwrt
+        shell: bash
+        run: |
+          set -eo pipefail
+          # patches/ may carry PKG_MIRROR_HASH:=skip for an mt76 commit nobody upstream packages. The tarball is then not
+          # hash-checked, so compare its contents with the git tree of that exact commit, and log its sha256 for pinning.
+          V=$(sed -n 's/^PKG_SOURCE_VERSION:=//p' package/kernel/mt76/Makefile)
+          H=$(sed -n 's/^PKG_MIRROR_HASH:=//p' package/kernel/mt76/Makefile)
+          if [ "$H" != skip ]; then echo "mt76 mirror hash is pinned ($H); OpenWrt verified it"; exit 0; fi
+          F=$(ls dl/mt76-*"${V:0:8}"*.tar.* | head -n 1)
+          rm -rf /tmp/mt76a /tmp/mt76g && mkdir -p /tmp/mt76a
+          case "$F" in *.zst) zstd -dc "$F" | tar -x -C /tmp/mt76a ;; *) tar -xf "$F" -C /tmp/mt76a ;; esac
+          git clone -q https://github.com/openwrt/mt76 /tmp/mt76g
+          git -C /tmp/mt76g checkout -q "$V"
+          rm -rf /tmp/mt76g/.git
+          diff -r /tmp/mt76a/*/ /tmp/mt76g/
+          echo "mt76 $V: $(basename "$F") sha256 $(sha256sum "$F" | cut -d' ' -f1) (contents identical to the git commit)" | tee -a ../sources.txt
+
       - name: Validate patches apply (firewall4, kernel) (dry run)
         if: ${{ inputs.dry_run }}
         working-directory: openwrt
@@ -231,6 +251,26 @@ jobs:
         if: ${{ !inputs.dry_run }}
         working-directory: openwrt
         run: make download -j8
+
+      - name: mt76 source integrity (tarball == git commit)
+        if: ${{ !inputs.dry_run }}
+        working-directory: openwrt
+        shell: bash
+        run: |
+          set -eo pipefail
+          # patches/ may carry PKG_MIRROR_HASH:=skip for an mt76 commit nobody upstream packages. The tarball is then not
+          # hash-checked, so compare its contents with the git tree of that exact commit, and log its sha256 for pinning.
+          V=$(sed -n 's/^PKG_SOURCE_VERSION:=//p' package/kernel/mt76/Makefile)
+          H=$(sed -n 's/^PKG_MIRROR_HASH:=//p' package/kernel/mt76/Makefile)
+          if [ "$H" != skip ]; then echo "mt76 mirror hash is pinned ($H); OpenWrt verified it"; exit 0; fi
+          F=$(ls dl/mt76-*"${V:0:8}"*.tar.* | head -n 1)
+          rm -rf /tmp/mt76a /tmp/mt76g && mkdir -p /tmp/mt76a
+          case "$F" in *.zst) zstd -dc "$F" | tar -x -C /tmp/mt76a ;; *) tar -xf "$F" -C /tmp/mt76a ;; esac
+          git clone -q https://github.com/openwrt/mt76 /tmp/mt76g
+          git -C /tmp/mt76g checkout -q "$V"
+          rm -rf /tmp/mt76g/.git
+          diff -r /tmp/mt76a/*/ /tmp/mt76g/
+          echo "mt76 $V: $(basename "$F") sha256 $(sha256sum "$F" | cut -d' ' -f1) (contents identical to the git commit)" | tee -a ../sources.txt
 
       - name: Host tools and toolchain
         if: ${{ !inputs.dry_run }}

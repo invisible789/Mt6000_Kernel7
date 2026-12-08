@@ -86,6 +86,16 @@ this part would not show up in the build, only in forwarding behaviour; `check.s
   overreads, tar symlink/hardlink escape (CVE-2026-108119), tar -v control characters, awk overread.
 - The vendored patch 03 is renamed `03-mediatek-filogic-linux-7.3.patch` (it now carries the 7.3.x version too).
 
+### Build 5 additions (branch `build5`, on top of build 4)
+- **mt76** to `openwrt/mt76` master 2026-12-06 (`ddead0a`), 46 commits. For mt7915/MT7986: RX frames whose header gap lies past
+  the linear data are dropped (was `BUG()` in `__skb_pull()` or a write before `skb->head`), a first fragment without an Ethernet
+  header is dropped (was `skb_under_panic()`), out-of-bounds read in `mt7915_mac_add_txs`, NULL check in `mt76_tx`.
+  `PKG_MIRROR_HASH:=skip`: nobody upstream packages this commit; the workflow compares the tarball with the git tree of the commit
+  and logs its sha256, which is then pinned.
+- **mac80211** `subsys/520`-`525`, from OpenWrt main (Felix Fietkau): decap offload off, and 802.3 / fast-xmit frames dropped,
+  while a key is not in hardware (failed key upload: unprotected frames were accepted and forwarded, or sent in plaintext); key
+  upload flag cleared on restart; queues woken when the device starts again after a failed reconfig; AP_VLAN tailroom counter.
+
 ## Kernel modules
 Official feeds have no kmods for this kernel; `apk add kmod-...` will not work on the flashed router. Add modules to
 `mt6000.diffconfig` and rebuild.
