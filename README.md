@@ -97,6 +97,26 @@ this part would not show up in the build, only in forwarding behaviour; `check.s
   while a key is not in hardware (failed key upload: unprotected frames were accepted and forwarded, or sent in plaintext); key
   upload flag cleared on restart; queues woken when the device starts again after a failed reconfig; AP_VLAN tailroom counter.
 
+### Build 6 additions (branch `build6`, on top of build 5)
+- **mt76** to `openwrt/mt76` tag `pending-2026-12-08` (`e64dbfa`), the version OpenWrt main ships (a09ffc456d, same
+  `PKG_MIRROR_HASH`): 159 commits over `ddead0a`, about 58 of them in mt7915 or the mt76 core. For MT7986:
+  - stations in power save: Deauth/Disassoc held until the station wakes; 8 frames in flight for a dozing station instead of
+    one per TXQ; TWT stations held at the WA frame limit (WA dropped the excess); TXQ scheduling on the station's own hw
+  - RX search: a client moving between AP interfaces of the device (2.4 <-> 5 GHz) no longer has its EAPOL 2/4 matched to the
+    old entry (4-way handshake stalled until hostapd removed the old station)
+  - RX PN: protected Action frames forwarded by WM no longer dropped as replays; pairwise PN setup under `rx_lock`; group frames
+    checked against their own key; BIP decided without reading a possibly freed key
+  - VoW/ATF: firmware default DWRR levels (VO/VI had been given lower levels than BE/BK), VoW band of new interfaces sent again,
+    settings and airtime weights kept over a full reset
+  - resets: WED reset joins a pending MCU reset; state commands wait for their answer; device mutex in the 4-address and airtime
+    ops; scan/ROC under the wiphy lock
+  - CSA/BCC countdown continued after a template drop; CAC after an in-service state; RX channel from the RX descriptor; survey
+    TX time negative step; TX status fields cleared; TWT teardown flow field
+- Reverted (`package/kernel/mt76/patches/010`-`012`), as they need OpenWrt main parts this build does not carry:
+  `14f7882a` (32 MiB TXQ memory limit left to main's wifi-scripts `txq.uc`; without it mac80211's 4 MiB default would apply),
+  `5f64235a` (`NL80211_EXT_FEATURE_CSA_BEACON_UPDATE`), `7c9daa3c` (`ieee80211_rx_status.no_flow_learn`, mt7996 only).
+- mt76 package: `CONFIG_MAC80211_DEBUGFS` defined with `PACKAGE_MAC80211_DEBUGFS` (main 789ea1cbe4), per-station debugfs files.
+
 ## Kernel modules
 Official feeds have no kmods for this kernel; `apk add kmod-...` will not work on the flashed router. Add modules to
 `mt6000.diffconfig` and rebuild.

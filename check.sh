@@ -73,9 +73,11 @@ pre)
   chk "mtk_wed: dma_unmap_single size fix" has_glob 'target/linux/generic/backport-7.3/*mtk_wed-Fix-dma_unmap_single-size*'
   chk "mtk_eth_soc: PPE queries wireless driver for flow TID" has_glob 'target/linux/generic/pending-7.3/797-01-*query-the-wireless-driver*'
   chk "GL-MT6000 device tree present (built in the image stage from target/linux/mediatek/dts)" test -f target/linux/mediatek/dts/mt7986a-glinet-gl-mt6000.dts
-  chk "mt76 is openwrt/mt76 2026-12-06 (ddead0a)" grep -q 'PKG_SOURCE_VERSION:=ddead0a725dee429bfd4a07be0402c880325ae27' package/kernel/mt76/Makefile
+  chk "mt76 is openwrt/mt76 pending 2026-12-08 (e64dbfa)" grep -q 'PKG_SOURCE_VERSION:=e64dbfa64ab35b700e0ebe27f94bcf8392fa0d97' package/kernel/mt76/Makefile
+  chk "mt76 mirror hash pinned (same as OpenWrt main a09ffc456d)" grep -q 'PKG_MIRROR_HASH:=3d5fc3419776b31be6b85db83ad4114d7607d49806617e709b6ad55464e2b60a' package/kernel/mt76/Makefile
+  chk "mt76 per-station debugfs define (main 789ea1cbe4)" grep -q 'NOSTDINC_FLAGS += -DCONFIG_MAC80211_DEBUGFS' package/kernel/mt76/Makefile
   chk "mac80211 key/restart fixes from OpenWrt main (subsys/520-525)" bash -c '[ "$(ls package/kernel/mac80211/patches/subsys/52[0-5]-*.patch 2>/dev/null | wc -l)" = 6 ]'
-  chk "mt76 local patches: only 001 left" bash -c '[ "$(ls package/kernel/mt76/patches/*.patch | wc -l)" = 1 ]'
+  chk "mt76 local patches: 001 hex.h + reverts 010 011 012" bash -c '[ "$(cd package/kernel/mt76/patches && ls *.patch | tr "\n" " ")" = "001-mt7615-include-linux-hex.h-for-mac_pton.patch 010-revert-mt7915-drop-32MiB-txq-memory-limit.patch 011-revert-mt7915-csa-beacon-update.patch 012-revert-mt7996-mscs-no-flow-learn.patch " ]'
   chk "mac80211: repeated ADDBA request accepted when the driver reorders (subsys/515)" test -f package/kernel/mac80211/patches/subsys/515-wifi-mac80211-accept-a-repeated-ADDBA-request-when-the-driver-reorders.patch
   chk "MediaTek eth/WED fixes 9916 9918 9920 9921 9923 9925 present" bash -c '[ "$(ls target/linux/mediatek/patches-7.3/999-99{16,18,20,21,23,25}-*.patch 2>/dev/null | wc -l)" = 6 ]'
   chk "device profile glinet_gl-mt6000 exists" grep -q 'Device/glinet_gl-mt6000' target/linux/mediatek/image/filogic.mk
@@ -119,7 +121,7 @@ post)
     done
     chk "manifest has no bridger" bash -c '! grep -q "^bridger - " "'"$man"'"'
     chk "kernel in manifest is 7.3" grep -q '^kernel - 7\.3' "$man"
-    chk "kmod-mt7915e built from mt76 2026-12-06" grep -qE '^kmod-mt7915e - .*2026\.12\.06' "$man"
+    chk "kmod-mt7915e built from mt76 2026-12-08" grep -qE '^kmod-mt7915e - .*2026\.12\.08' "$man"
   else
     bad "no manifest file found"
   fi
