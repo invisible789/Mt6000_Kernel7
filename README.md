@@ -17,7 +17,9 @@ base forward. Logs go to `ci-logs-dry-7.4-rc` / `ci-logs-build-7.4-rc`, the arti
   - generic MediaTek-side patches the x86 patch leaves out, restored from the 7.3 build: the phylink PCS series `737-01..13`
     (`737-03` and `737-08` ported to 7.4's `phylink_destroy()`), `738-01`, the MxL862xx 802.1Q tagger `760-10..15` and
     `795-08` (tag value 37: 7.4 took 36 for KS8995; `795-09` needs it to compile). Left out on 7.4 as not MT6000:
-    RTL8261 `721-01/02` `742` `743`, jffs2 `140/141`, `203-kallsyms_uncompressed`, SPI-NOR `485`, LED netdev `835-*`.
+    RTL8261 `721-01/02` `742` `743`, jffs2 `140/141`, `203-kallsyms_uncompressed`, SPI-NOR `485`, LED netdev `835-*`,
+    and `hack-7.4/967-39` (YT922x TX offload; it needs the YT922x DSA series, which 7.4 does not carry). `482` (GD25Q512) sets
+    its 4-byte opcodes in 7.4's SPI-NOR fixup table (7.4 moved `fixup_flags` out of `struct flash_info`).
   - main's MediaTek fixes of 2026-12-13 carried to 7.4: `tag_mtk` frees no skb twice after a failed padding (`705`); the
     upstream `mtk_wed` double free fix (`backport-7.4/738-v7.5`) replaces pending `798` and `799-01`, with main's `794`,
     `797-01` and `797-02`. Already in 7.4-rc7: the `mtk_eth_soc` RX DMA address fix, the MT7530 ATC/VTCR read errors, the

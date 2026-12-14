@@ -592,6 +592,38 @@ index 0000000000..ca2798fd83
 + 
 + handle_cmdline:
 + 	/*
+diff --git a/target/linux/generic/hack-7.4/967-39-fix-mtk-yt922x-tx-checksum-offload.patch b/target/linux/generic/hack-7.4/967-39-fix-mtk-yt922x-tx-checksum-offload.patch
+deleted file mode 100644
+index 043b15f0b3..0000000000
+--- a/target/linux/generic/hack-7.4/967-39-fix-mtk-yt922x-tx-checksum-offload.patch
++++ /dev/null
+@@ -1,26 +0,0 @@
+-From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+-From: Shi Jiayang <shi05275@163.com>
+-Subject: [PATCH] net: ethernet: mediatek: disable TX offload for YT922x tags
+-
+-The MTK hardware parser cannot handle the eight-byte YT922x CPU tag when
+-calculating transport checksums or performing TCP segmentation. Packets
+-with partial checksums can therefore be transmitted with invalid checksums.
+-
+-Extend the existing per-skb DSA feature check so the networking core
+-performs software segmentation and checksum completion for YT922x
+-conduits. Retain hardware offload for all other conduit protocols.
+-
+-Signed-off-by: Shi Jiayang <shi05275@163.com>
+----
+---- a/drivers/net/ethernet/mediatek/mtk_eth_soc.c
+-+++ b/drivers/net/ethernet/mediatek/mtk_eth_soc.c
+-@@ -5141,7 +5141,8 @@ static netdev_features_t mtk_features_ch
+- 		 * software before appending the tag, so ip_summed is no longer
+- 		 * CHECKSUM_PARTIAL by the time this driver sees it.
+- 		 */
+--		if (tag_ops->proto == DSA_TAG_PROTO_RTL8_4)
+-+		if (tag_ops->proto == DSA_TAG_PROTO_RTL8_4 ||
+-+		    tag_ops->proto == DSA_TAG_PROTO_YT922X)
+- 			features &= ~(NETIF_F_CSUM_MASK | NETIF_F_GSO_MASK);
+- 	}
+- 
 diff --git a/target/linux/generic/pending-6.18/675-01-netfilter-utils-nf_ip-6-_checksum-_partial-correct-d.patch b/target/linux/generic/pending-6.18/675-01-netfilter-utils-nf_ip-6-_checksum-_partial-correct-d.patch
 new file mode 100644
 index 0000000000..a49840a3a9
@@ -3192,6 +3224,43 @@ index fd7dc43372..715fe59222 100644
   	if (tcph)
   		flow_offload_ct_tcp(ct);
   
+diff --git a/target/linux/generic/pending-7.4/482-mtd-spi-nor-add-gd25q512.patch b/target/linux/generic/pending-7.4/482-mtd-spi-nor-add-gd25q512.patch
+index 2b34d145ee..61ba63e034 100644
+--- a/target/linux/generic/pending-7.4/482-mtd-spi-nor-add-gd25q512.patch
++++ b/target/linux/generic/pending-7.4/482-mtd-spi-nor-add-gd25q512.patch
+@@ -9,17 +9,25 @@ Subject: [PATCH] spi-nor/gigadevic: add gd25q512
+ 
+ --- a/drivers/mtd/spi-nor/gigadevice.c
+ +++ b/drivers/mtd/spi-nor/gigadevice.c
+-@@ -71,6 +71,13 @@ static const struct flash_info gigadevic
+- 		.fixups = &gd25q256_fixups,
+- 		.fixup_flags = SPI_NOR_4B_OPCODES,
+- 	}, {
++@@ -70,6 +70,12 @@ static const struct flash_info gigadevice_nor_parts[] = {
++ 		.id = SNOR_ID(0xc8, 0x40, 0x19),
++ 		.name = "gd25q256",
++ 		.flags = SPI_NOR_HAS_LOCK | SPI_NOR_HAS_TB | SPI_NOR_TB_SR_BIT6,
+++	}, {
+ +		.id = SNOR_ID(0xc8, 0x40, 0x20),
+ +		.name = "gd25q512",
+ +		.size = SZ_64M,
+ +		.flags = SPI_NOR_HAS_LOCK | SPI_NOR_HAS_TB,
+ +		.no_sfdp_flags = SECT_4K | SPI_NOR_DUAL_READ | SPI_NOR_QUAD_READ,
+-+		.fixup_flags = SPI_NOR_4B_OPCODES,
+-+	}, {
++ 	}, {
+  		.id = SNOR_ID(0xc8, 0x60, 0x16),
+  		.name = "gd25lq32",
+- 		.size = SZ_4M,
++@@ -94,6 +100,8 @@ static const struct flash_info gigadevice_nor_parts[] = {
++ static const struct spi_nor_fixup gigadevice_fixups[] = {
++ 	{ .id = SNOR_ID(0xc8, 0x40, 0x19), .fixups = &gd25q256_fixups,
++ 	  .fixup_flags = SPI_NOR_4B_OPCODES },
+++	{ .id = SNOR_ID(0xc8, 0x40, 0x20),
+++	  .fixup_flags = SPI_NOR_4B_OPCODES },
++ };
++ 
++ const struct spi_nor_manufacturer spi_nor_gigadevice = {
 diff --git a/target/linux/generic/pending-7.4/675-01-netfilter-utils-nf_ip-6-_checksum-_partial-correct-d.patch b/target/linux/generic/pending-7.4/675-01-netfilter-utils-nf_ip-6-_checksum-_partial-correct-d.patch
 new file mode 100644
 index 0000000000..a49840a3a9
