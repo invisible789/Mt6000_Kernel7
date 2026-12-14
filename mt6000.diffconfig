@@ -1,5 +1,5 @@
-# GL-MT6000 on Linux 7.3 (experimental): same package set as the 6.18 build, plus the testing kernel.
-# OpenWrt keeps KERNEL_PATCHVER 6.18 for mediatek and gets KERNEL_TESTING_PATCHVER 7.3 from patches/; this selects 7.3.
+# GL-MT6000 on Linux 7.4-rc (experimental): same package set as the 6.18 build, plus the testing kernel.
+# OpenWrt keeps KERNEL_PATCHVER 6.18 for mediatek and gets KERNEL_TESTING_PATCHVER 7.4 from patches/; this selects 7.4.
 CONFIG_TESTING_KERNEL=y
 CONFIG_TARGET_mediatek=y
 CONFIG_TARGET_mediatek_filogic=y

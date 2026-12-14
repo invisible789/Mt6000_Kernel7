@@ -1,3 +1,44 @@
+# Branch 7.4-rc: GL-MT6000 on Linux 7.4-rc7 with current OpenWrt main - experimental
+
+**Release candidate kernel.** Builds on `main` (Linux 7.3.8) stay the ones to run day to day; this branch moves the whole
+base forward. Logs go to `ci-logs-dry-7.4-rc` / `ci-logs-build-7.4-rc`, the artifact is
+`gl-mt6000-openwrt-linux74rc-bridge-offload`.
+
+**Base (2026-12-14):** OpenWrt main `158e6c0aec08730427ceafc92eb9182355c1f728` (2026-12-13), with:
+- `patches/01-openwrt-c3911ed-linux-7.4-rc7.patch`: the HP Z240 `7.4_Rc_Releases` patch, unchanged (Linux 7.3 + 7.4-rc7
+  generic support; Julius `kernel-7.3-generic-next` + the 7.4 port). It applies cleanly to `158e6c0`, which is 16 commits
+  past the `c3911ed` it was made for.
+- `patches/02-mt6000-bridge-offload-mediatek-7.4.patch`: everything else, as one tree diff:
+  - OpenWrt PR #24038 (L2 bridge offload, head `5df179eee9f`): its 10 commits picked onto the base; the last one only
+    refreshes 6.18 patches and its 3 conflicts were resolved to main.
+  - bridge offload on 7.4: `pending-7.4/675-01..12,14,15` and `hack-7.4/651` from the 7.3 port. `675-02` keeps the
+    upstream 7.4 bridge conntrack fix (a conntrack template is reset on invalid IP frames); `675-04` follows 7.4's
+    `READ_ONCE()` VLAN flag reads.
+  - generic MediaTek-side patches the x86 patch leaves out, restored from the 7.3 build: the phylink PCS series `737-01..13`
+    (`737-03` and `737-08` ported to 7.4's `phylink_destroy()`), `738-01`, the MxL862xx 802.1Q tagger `760-10..15` and
+    `795-08` (tag value 37: 7.4 took 36 for KS8995; `795-09` needs it to compile). Left out on 7.4 as not MT6000:
+    RTL8261 `721-01/02` `742` `743`, jffs2 `140/141`, `203-kallsyms_uncompressed`, SPI-NOR `485`, LED netdev `835-*`.
+  - main's MediaTek fixes of 2026-12-13 carried to 7.4: `tag_mtk` frees no skb twice after a failed padding (`705`); the
+    upstream `mtk_wed` double free fix (`backport-7.4/738-v7.5`) replaces pending `798` and `799-01`, with main's `794`,
+    `797-01` and `797-02`. Already in 7.4-rc7: the `mtk_eth_soc` RX DMA address fix, the MT7530 ATC/VTCR read errors, the
+    LynxI BPI-R3 SerDes fix.
+  - mediatek filogic 7.4: `patches-7.4`, `files-7.4`, `filogic/config-7.4` from the 7.3 port; `210`/`211` (mtk-cci
+    devfreq) and `752` (MT7987 2.5G PHY) follow 7.4's `devm_kzalloc_obj()`. `901` (ARM cmdline override) is dropped and
+    `hack-7.4/922` adds the generic `bootargs-override` as main did (`ef2bf4fa`). The whole kernel stack applies to
+    `v7.4-rc7` with 0 failures.
+  - Wi-Fi: what OpenWrt main ships: mt76 pending 2026-12-09 (`d51a5f8`) without our three 7.3-era reverts (main has the
+    `txq.uc` wifi-scripts and the mac80211 parts they needed), main's mac80211 and hostapd, plus
+    `mac80211/subsys/900` (repeated ADDBA request when the driver reorders, as in builds 2-6).
+  - `include/kernel-build.mk` without `FAIL_ON_UNCONFIGURED` (symbols new in 7.4 take their default, listed in
+    `new-kernel-symbols.txt`).
+- From main for free: dropbear 2026.95 (CVE-2026-146431) with the root `authorized_keys` check, dnsmasq security patches
+  016-027, busybox 1.38.0-r7, netifd 2026-12-12, openssl 3.5.10.
+
+The -rc tarball is a git.kernel.org snapshot (GitHub tag archive as fallback); CI computes its sha256 and writes it into
+`kernel-7.4` (logged in `sources.txt`). `check.sh` (pre/src/post) checks all of the above.
+
+---
+
 # GL-MT6000: OpenWrt with Linux 7.3 + L2 bridge offload - experimental
 
 GL-MT6000 (mediatek/filogic, MT7986) sysupgrade image on **Linux 7.3.7**, built the same way as the HP Z240 7.3 image
