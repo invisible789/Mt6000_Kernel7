@@ -309,6 +309,13 @@ jobs:
           set -o pipefail
           make target/linux/compile -j"$(nproc)" V=s 2>&1 | tee ../kernel-compile.log | tail -n 15
 
+      - name: Wi-Fi compile first - mac80211 backports and mt76 against the 7.4 kernel (fail fast)
+        if: ${{ !inputs.dry_run }}
+        working-directory: openwrt
+        run: |
+          set -o pipefail
+          make package/kernel/mac80211/compile package/kernel/mt76/compile -j"$(nproc)" V=s 2>&1 | tee ../wifi-compile.log | tail -n 25
+
       - name: Build
         if: ${{ !inputs.dry_run }}
         working-directory: openwrt

@@ -81,6 +81,8 @@ pre)
   chk "mt76 is the version OpenWrt main ships (pending 2026-12-09, d51a5f8)" grep -q 'PKG_SOURCE_VERSION:=d51a5f8f10cf69823c7a7711f8b856d868edade4' package/kernel/mt76/Makefile
   chk "mt76 local patches: only 001 hex.h (no reverts needed with main's mac80211)" bash -c '[ "$(cd package/kernel/mt76/patches && ls *.patch | tr "\n" " ")" = "001-mt7615-include-linux-hex.h-for-mac_pton.patch " ]'
   chk "mac80211 key/restart fixes from main (548, 552, 553)" bash -c '[ "$(ls package/kernel/mac80211/patches/subsys/54[8]-*.patch package/kernel/mac80211/patches/subsys/55[23]-*.patch 2>/dev/null | wc -l)" = 3 ]'
+  chk "mac80211 backports build on 7.4: netdev_hw_addr_list_count() (build/240)" test -f package/kernel/mac80211/patches/build/240-netdev_hw_addr_list_count_backport.patch
+  chk "filogic 7.4: new options for other SoCs switched off" bash -c 'grep -q "^# CONFIG_PINCTRL_MT6735 is not set" target/linux/mediatek/filogic/config-7.4 && grep -q "^# CONFIG_ARM_RMM_RSI is not set" target/linux/mediatek/filogic/config-7.4'
   chk "mac80211: repeated ADDBA request accepted when the driver reorders (subsys/900)" test -f package/kernel/mac80211/patches/subsys/900-wifi-mac80211-accept-a-repeated-ADDBA-request-when-the-driver-reorders.patch
   chk "dropbear 2026.95 (CVE-2026-146431)" grep -q '^PKG_VERSION:=2026.95' package/network/services/dropbear/Makefile
   chk "dnsmasq upstream security patches 016-027" bash -c '[ "$(ls package/network/services/dnsmasq/patches/0{1[6-9],2[0-7]}-*.patch 2>/dev/null | wc -l)" = 12 ]'

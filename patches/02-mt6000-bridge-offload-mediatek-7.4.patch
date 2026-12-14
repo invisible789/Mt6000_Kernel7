@@ -10,6 +10,47 @@ index a7d83c8a0d..a39e1f2e11 100644
    $(LINUX_DIR)/.modules: $(STAMP_CONFIGURED) $(LINUX_DIR)/.config FORCE
  	$(call BuildTimeLog,begin,compile)
  	$(Kernel/CompileModules)
+diff --git a/package/kernel/mac80211/patches/build/240-netdev_hw_addr_list_count_backport.patch b/package/kernel/mac80211/patches/build/240-netdev_hw_addr_list_count_backport.patch
+new file mode 100644
+index 0000000000..9f41e98eb3
+--- /dev/null
++++ b/package/kernel/mac80211/patches/build/240-netdev_hw_addr_list_count_backport.patch
+@@ -0,0 +1,35 @@
++From: Imran <invisible789@users.noreply.github.com>
++Subject: [PATCH] backports: use netdev_hw_addr_list_count() for Linux 7.4
++
++Linux 7.4 (778a262a6c69 "net: change netdev_hw_addr_list count through
++helpers") renamed struct netdev_hw_addr_list's count member to _count
++and added the netdev_hw_addr_list_count() accessor, which the in-tree
++mac80211 uses in drv_prepare_multicast(). backports-7.2 still reads
++mc_list->count and fails to build against 7.4 headers.
++
++Use the accessor, and define it for kernels that do not have it.
++
++---
++--- a/backport-include/linux/netdevice.h
+++++ b/backport-include/linux/netdevice.h
++@@ -274,4 +274,9 @@
++ struct net_device *alloc_netdev_dummy(int sizeof_priv);
++ #endif /* < 6.11.0 */
++ 
+++#ifndef netdev_hw_addr_list_count
+++/* 7.4 (778a262a6c69) renamed netdev_hw_addr_list.count to _count and added this accessor */
+++#define netdev_hw_addr_list_count(l) ((l)->count)
+++#endif
+++
++ #endif /* __BACKPORT_NETDEVICE_H */
++--- a/net/mac80211/driver-ops.h
+++++ b/net/mac80211/driver-ops.h
++@@ -187,7 +187,7 @@
++ {
++ 	u64 ret = 0;
++ 
++-	trace_drv_prepare_multicast(local, mc_list->count);
+++	trace_drv_prepare_multicast(local, netdev_hw_addr_list_count(mc_list));
++ 
++ 	if (local->ops->prepare_multicast)
++ 		ret = local->ops->prepare_multicast(&local->hw, mc_list);
 diff --git a/package/kernel/mac80211/patches/subsys/900-wifi-mac80211-accept-a-repeated-ADDBA-request-when-the-driver-reorders.patch b/package/kernel/mac80211/patches/subsys/900-wifi-mac80211-accept-a-repeated-ADDBA-request-when-the-driver-reorders.patch
 new file mode 100644
 index 0000000000..efb2b31a67
@@ -15844,10 +15885,10 @@ index 0000000000..1dfb64d456
 +};
 diff --git a/target/linux/mediatek/filogic/config-7.4 b/target/linux/mediatek/filogic/config-7.4
 new file mode 100644
-index 0000000000..5710de6bc6
+index 0000000000..72ab5db33f
 --- /dev/null
 +++ b/target/linux/mediatek/filogic/config-7.4
-@@ -0,0 +1,534 @@
+@@ -0,0 +1,542 @@
 +CONFIG_64BIT=y
 +# CONFIG_AHCI_MTK is not set
 +CONFIG_ARCH_BINFMT_ELF_EXTRA_PHDRS=y
@@ -15891,6 +15932,7 @@ index 0000000000..5710de6bc6
 +CONFIG_ARM_MEDIATEK_CCI_DEVFREQ=y
 +CONFIG_ARM_MEDIATEK_CPUFREQ=y
 +CONFIG_ARM_PSCI_FW=y
++# CONFIG_ARM_RMM_RSI is not set
 +CONFIG_ATA=y
 +CONFIG_AUDIT_ARCH_COMPAT_GENERIC=y
 +CONFIG_BLK_DEV_LOOP=y
@@ -16137,10 +16179,12 @@ index 0000000000..5710de6bc6
 +CONFIG_MTK_CPUX_TIMER=y
 +# CONFIG_MTK_CQDMA is not set
 +# CONFIG_MTK_DVFSRC is not set
++# CONFIG_MTK_GPUEB_MBOX is not set
 +CONFIG_MTK_HSDMA=y
 +CONFIG_MTK_INFRACFG=y
 +CONFIG_MTK_LVTS_THERMAL=y
 +CONFIG_MTK_LVTS_THERMAL_DEBUGFS=y
++# CONFIG_MTK_MFG_PM_DOMAIN is not set
 +CONFIG_MTK_NET_PHYLIB=y
 +CONFIG_MTK_PMIC_WRAP=y
 +CONFIG_MTK_REGULATOR_COUPLER=y
@@ -16171,6 +16215,7 @@ index 0000000000..5710de6bc6
 +CONFIG_NET_MEDIATEK_SOC_WED=y
 +CONFIG_NET_SELFTESTS=y
 +CONFIG_NET_VENDOR_MEDIATEK=y
++# CONFIG_NET_VENDOR_NEBULA_MATRIX is not set
 +CONFIG_NET_XGRESS=y
 +CONFIG_NLS=y
 +CONFIG_NO_HZ_COMMON=y
@@ -16184,6 +16229,7 @@ index 0000000000..5710de6bc6
 +CONFIG_NVMEM_LAYOUT_U_BOOT_ENV=y
 +CONFIG_NVMEM_MTK_EFUSE=y
 +CONFIG_NVMEM_SYSFS=y
++# CONFIG_NXP_IMX8QM_ERRATUM_ERR050104 is not set
 +CONFIG_OF=y
 +CONFIG_OF_ADDRESS=y
 +CONFIG_OF_DYNAMIC=y
@@ -16236,9 +16282,12 @@ index 0000000000..5710de6bc6
 +CONFIG_PINCTRL=y
 +# CONFIG_PINCTRL_AIROHA is not set
 +# CONFIG_PINCTRL_MT2712 is not set
++# CONFIG_PINCTRL_MT6735 is not set
 +# CONFIG_PINCTRL_MT6765 is not set
 +# CONFIG_PINCTRL_MT6795 is not set
 +# CONFIG_PINCTRL_MT6797 is not set
++# CONFIG_PINCTRL_MT6858 is not set
++# CONFIG_PINCTRL_MT6878 is not set
 +CONFIG_PINCTRL_MT6893=y
 +# CONFIG_PINCTRL_MT7622 is not set
 +CONFIG_PINCTRL_MT7981=y

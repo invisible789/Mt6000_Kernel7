@@ -31,6 +31,11 @@ base forward. Logs go to `ci-logs-dry-7.4-rc` / `ci-logs-build-7.4-rc`, the arti
   - Wi-Fi: what OpenWrt main ships: mt76 pending 2026-12-09 (`d51a5f8`) without our three 7.3-era reverts (main has the
     `txq.uc` wifi-scripts and the mac80211 parts they needed), main's mac80211 and hostapd, plus
     `mac80211/subsys/900` (repeated ADDBA request when the driver reorders, as in builds 2-6).
+  - `mac80211/build/240`: backports 7.2 reads `netdev_hw_addr_list.count`, which 7.4 renamed (`778a262a6c69`); it now uses
+    the `netdev_hw_addr_list_count()` accessor (defined for older kernels). The full build compiles mac80211 and mt76
+    right after the kernel, so a Wi-Fi compile error shows early (`wifi-compile-errors.log`).
+  - `filogic/config-7.4`: options new in 7.4 for other SoCs or platforms are switched off (`PINCTRL_MT6735/MT6858/MT6878`,
+    `MTK_GPUEB_MBOX`, `MTK_MFG_PM_DOMAIN`, `ARM_RMM_RSI`, `NXP_IMX8QM_ERRATUM_ERR050104`, `NET_VENDOR_NEBULA_MATRIX`).
   - `include/kernel-build.mk` without `FAIL_ON_UNCONFIGURED` (symbols new in 7.4 take their default, listed in
     `new-kernel-symbols.txt`).
 - From main for free: dropbear 2026.95 (CVE-2026-146431) with the root `authorized_keys` check, dnsmasq security patches
