@@ -4,10 +4,10 @@
 base forward. Logs go to `ci-logs-dry-7.4-rc` / `ci-logs-build-7.4-rc`, the artifact is
 `gl-mt6000-openwrt-linux74rc-bridge-offload`.
 
-**Base (2026-12-14):** OpenWrt main `158e6c0aec08730427ceafc92eb9182355c1f728` (2026-12-13), with:
+**Base (2026-12-17):** OpenWrt main `92233a14503ac4368f3dab1fca11305ea90ec588` (2026-12-17; first 7.4-rc7 build was on
+`158e6c0`, 2026-12-13), with:
 - `patches/01-openwrt-c3911ed-linux-7.4-rc7.patch`: the HP Z240 `7.4_Rc_Releases` patch, unchanged (Linux 7.3 + 7.4-rc7
-  generic support; Julius `kernel-7.3-generic-next` + the 7.4 port). It applies cleanly to `158e6c0`, which is 16 commits
-  past the `c3911ed` it was made for.
+  generic support; Julius `kernel-7.3-generic-next` + the 7.4 port). It applies cleanly to `92233a1`.
 - `patches/02-mt6000-bridge-offload-mediatek-7.4.patch`: everything else, as one tree diff:
   - OpenWrt PR #24038 (L2 bridge offload, head `5df179eee9f`): its 10 commits picked onto the base; the last one only
     refreshes 6.18 patches and its 3 conflicts were resolved to main.
@@ -28,7 +28,8 @@ base forward. Logs go to `ci-logs-dry-7.4-rc` / `ci-logs-build-7.4-rc`, the arti
     devfreq) and `752` (MT7987 2.5G PHY) follow 7.4's `devm_kzalloc_obj()`. `901` (ARM cmdline override) is dropped and
     `hack-7.4/922` adds the generic `bootargs-override` as main did (`ef2bf4fa`). The whole kernel stack applies to
     `v7.4-rc7` with 0 failures.
-  - Wi-Fi: what OpenWrt main ships: mt76 pending 2026-12-09 (`d51a5f8`) without our three 7.3-era reverts (main has the
+  - Wi-Fi: what OpenWrt main ships: mt76 pending 2026-12-17 (`8ff5a5a`; mt7915 station removal vs polling, TWT
+    stations kept on their entry, first fragment without a station dropped, bad-FCS frames kept out of station state) without our three 7.3-era reverts (main has the
     `txq.uc` wifi-scripts and the mac80211 parts they needed), main's mac80211 and hostapd, plus
     `mac80211/subsys/900` (repeated ADDBA request when the driver reorders, as in builds 2-6).
   - `mac80211/build/240`: backports 7.2 reads `netdev_hw_addr_list.count`, which 7.4 renamed (`778a262a6c69`); it now uses
@@ -38,8 +39,10 @@ base forward. Logs go to `ci-logs-dry-7.4-rc` / `ci-logs-build-7.4-rc`, the arti
     `MTK_GPUEB_MBOX`, `MTK_MFG_PM_DOMAIN`, `ARM_RMM_RSI`, `NXP_IMX8QM_ERRATUM_ERR050104`, `NET_VENDOR_NEBULA_MATRIX`).
   - `include/kernel-build.mk` without `FAIL_ON_UNCONFIGURED` (symbols new in 7.4 take their default, listed in
     `new-kernel-symbols.txt`).
-- From main for free: dropbear 2026.95 (CVE-2026-146431) with the root `authorized_keys` check, dnsmasq security patches
-  016-027, busybox 1.38.0-r7, netifd 2026-12-12, openssl 3.5.10.
+- From main for free: procd 2026-12-14 (hotplug takes kernel uevents only: GHSA-mj72-jhc6-x82j, GHSA-prm4-4v9v-r56r),
+  apk 3.0.10, libiwinfo and ustream-ssl 2026-12-16, uclient 2026-12-14, dropbear 2026.95 (CVE-2026-146431, root
+  `authorized_keys` check, P-521), dnsmasq security patches 016-036, ca-certificates 20261130, f2fs-tools 1.17.0,
+  busybox 1.38.0-r7, netifd 2026-12-12, openssl 3.5.10.
 
 The -rc tarball is a git.kernel.org snapshot (GitHub tag archive as fallback); CI computes its sha256 and writes it into
 `kernel-7.4` (logged in `sources.txt`). `check.sh` (pre/src/post) checks all of the above.

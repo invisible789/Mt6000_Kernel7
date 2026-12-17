@@ -78,14 +78,17 @@ pre)
   chk "mtk_wed: failed rx reset handling (799-02, 799-03)" bash -c '[ "$(ls target/linux/generic/pending-7.4/799-0[23]-*mtk_wed* 2>/dev/null | wc -l)" = 2 ]'
   chk "mtk_eth_soc: PPE reports the last use of offloaded flows (797-02, main's version)" has_glob 'target/linux/generic/pending-7.4/797-02-*report-the-last-use*'
   chk "GL-MT6000 device tree present" test -f target/linux/mediatek/dts/mt7986a-glinet-gl-mt6000.dts
-  chk "mt76 is the version OpenWrt main ships (pending 2026-12-09, d51a5f8)" grep -q 'PKG_SOURCE_VERSION:=d51a5f8f10cf69823c7a7711f8b856d868edade4' package/kernel/mt76/Makefile
+  chk "mt76 is the version OpenWrt main ships (pending 2026-12-17, 8ff5a5a)" grep -q 'PKG_SOURCE_VERSION:=8ff5a5a13ace9dc7156bd53644243b30d9ef7df9' package/kernel/mt76/Makefile
   chk "mt76 local patches: only 001 hex.h (no reverts needed with main's mac80211)" bash -c '[ "$(cd package/kernel/mt76/patches && ls *.patch | tr "\n" " ")" = "001-mt7615-include-linux-hex.h-for-mac_pton.patch " ]'
   chk "mac80211 key/restart fixes from main (548, 552, 553)" bash -c '[ "$(ls package/kernel/mac80211/patches/subsys/54[8]-*.patch package/kernel/mac80211/patches/subsys/55[23]-*.patch 2>/dev/null | wc -l)" = 3 ]'
   chk "mac80211 backports build on 7.4: netdev_hw_addr_list_count() (build/240)" test -f package/kernel/mac80211/patches/build/240-netdev_hw_addr_list_count_backport.patch
   chk "filogic 7.4: new options for other SoCs switched off" bash -c 'grep -q "^# CONFIG_PINCTRL_MT6735 is not set" target/linux/mediatek/filogic/config-7.4 && grep -q "^# CONFIG_ARM_RMM_RSI is not set" target/linux/mediatek/filogic/config-7.4'
   chk "mac80211: repeated ADDBA request accepted when the driver reorders (subsys/900)" test -f package/kernel/mac80211/patches/subsys/900-wifi-mac80211-accept-a-repeated-ADDBA-request-when-the-driver-reorders.patch
   chk "dropbear 2026.95 (CVE-2026-146431)" grep -q '^PKG_VERSION:=2026.95' package/network/services/dropbear/Makefile
-  chk "dnsmasq upstream security patches 016-027" bash -c '[ "$(ls package/network/services/dnsmasq/patches/0{1[6-9],2[0-7]}-*.patch 2>/dev/null | wc -l)" = 12 ]'
+  chk "dnsmasq upstream security patches 016-036" bash -c '[ "$(ls package/network/services/dnsmasq/patches/0{1[6-9],2[0-9],3[0-6]}-*.patch 2>/dev/null | wc -l)" = 21 ]'
+  chk "procd 2026-12-14 (hotplug: kernel uevents only, GHSA-mj72-jhc6-x82j, GHSA-prm4-4v9v-r56r)" grep -q '^PKG_SOURCE_DATE:=2026-12-14' package/system/procd/Makefile
+  chk "libiwinfo 2026-12-16 (nl80211 scan/IE bounds)" grep -q '^PKG_SOURCE_DATE:=2026-12-16' package/network/utils/iwinfo/Makefile
+  chk "ustream-ssl 2026-12-16" grep -q '^PKG_SOURCE_DATE:=2026-12-16' package/libs/ustream-ssl/Makefile
   chk "busybox udhcpc/tar/awk security backports (010-017, 101)" bash -c '[ "$(ls package/utils/busybox/patches/01[0-7]-*.patch package/utils/busybox/patches/101-*.patch 2>/dev/null | wc -l)" = 9 ]'
   chk "MediaTek eth/WED fixes 9916 9918 9920 9921 9923 9925 present" bash -c '[ "$(ls target/linux/mediatek/patches-7.4/999-99{16,18,20,21,23,25}-*.patch 2>/dev/null | wc -l)" = 6 ]'
   chk "device profile glinet_gl-mt6000 exists" grep -q 'Device/glinet_gl-mt6000' target/linux/mediatek/image/filogic.mk
@@ -129,7 +132,8 @@ post)
     done
     chk "manifest has no bridger" bash -c '! grep -q "^bridger - " "'"$man"'"'
     chk "kernel in manifest is 7.4" grep -q '^kernel - 7\.4' "$man"
-    chk "kmod-mt7915e built from mt76 2026-12-09" grep -qE '^kmod-mt7915e - .*2026\.12\.09' "$man"
+    chk "kmod-mt7915e built from mt76 2026-12-17" grep -qE '^kmod-mt7915e - .*2026\.12\.17' "$man"
+    chk "procd 2026.12.14 in the image" grep -qE '^procd - 2026\.12\.14' "$man"
     chk "dropbear 2026.95 in the image" grep -qE '^dropbear - 2026\.95' "$man"
   else
     bad "no manifest file found"

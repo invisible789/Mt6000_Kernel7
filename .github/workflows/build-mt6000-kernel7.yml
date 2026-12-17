@@ -24,7 +24,7 @@ on:
         type: boolean
       openwrt_ref:
         description: "OpenWrt commit to build; patches/ is made for the default, other commits may not apply"
-        default: 158e6c0aec08730427ceafc92eb9182355c1f728
+        default: 92233a14503ac4368f3dab1fca11305ea90ec588
         type: string
 
 jobs:
