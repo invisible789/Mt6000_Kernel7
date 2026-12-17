@@ -1,0 +1,16 @@
+run 50131529492 dry_run=false openwrt_ref=92233a14503ac4368f3dab1fca11305ea90ec588
+openwrt: 92233a14503ac4368f3dab1fca11305ea90ec588 2026-12-17 ipq806x: fap-421e: fix rgmii2 pinmux
+patch: 01-openwrt-c3911ed-linux-7.4-rc7.patch sha256 94684a9059cbeb94ca5099b0df36e37b5ed1bb9927adea37582327ca3a2aab92
+patch: 02-mt6000-bridge-offload-mediatek-7.4.patch sha256 55488d5306c55958377b2f320caccf8765c1d7fc327f834a6e671f04c19d9812
+kernel source: linux-7.4-rc7.tar.gz from https://git.kernel.org/torvalds/t/linux-7.4-rc7.tar.gz sha256 cd2dcf0b09e287d82d400897db820882f87e7a3b4824d8ea58513e0d41a0f0e4
+source commit: dc6d537d1e0633deeb6021ea497bcea75edbf594 L2 bridge offload + mediatek filogic Linux 7.4 port (vendored patch)
+LINUX_VERSION-7.4 = -rc7
+LINUX_KERNEL_HASH-7.4-rc7 = cd2dcf0b09e287d82d400897db820882f87e7a3b4824d8ea58513e0d41a0f0e4
+feed luci: eaef67d4d58af31a11921c70f887b542a2b7654e 2026-12-17
+feed packages: c1806e5bfb45808134a25bbbec9e19660ff8eb37 2026-12-16
+feed routing: ea8633da9c461a9bdc62a0323439d31180762e03 2026-10-25
+feed telephony: 06feffc2c154993f555b43756ef7db6dd7e58225 2026-10-27
+feed video: 55ed35b106afe87ce287fc5362509460d395a80f 2026-12-16
+temp-status: 6d127817d92d758e35617620f9567a1336f5f8a5 Merge pull request #29 from projectaccc/tr-translation
+CONFIG_LINUX_7_4=y
+CONFIG_TESTING_KERNEL=y

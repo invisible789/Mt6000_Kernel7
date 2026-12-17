@@ -1,0 +1,64 @@
+[pre] patch set is present in the source tree
+  ok    mediatek has the 7.4 testing kernel
+  ok    kernel-7.4 is 7.4-rc7
+  ok    kernel-7.4 has a real tarball hash (computed in CI)
+  ok    kernel build does not abort on unconfigured symbols (FAIL_ON_UNCONFIGURED removed)
+  ok    filogic has a 7.4 kernel config
+  ok    mediatek has patches-7.4 and files-7.4
+  ok    mediatek 901 cmdline override dropped (generic bootargs-override as on main)
+  ok    testing kernel selected in .config
+  ok    kmod-nft-bridge is defined
+  ok    kmod-nft-bridge packages nf_conntrack_bridge
+  ok    filogic installs kmod-nft-bridge by default
+  ok    firewall4 bridge flowtable patch
+  ok    firewall4 patch 002 (bridge offload lifecycle hardening)
+  ok    firewall4 patch ships the queued bridge-reload hotplug script
+  ok    firewall4 patch probes bridge hw offload (software fallback)
+  ok    no per-target copy of the hotplug script (would collide with the fw4 one)
+  ok    kernel patch: nft_flow_offload bridgeflow
+  ok    kernel patch: dev_fill_bridge_path
+  ok    kernel patch: dev_fill_bridge_path counts the bridge entry (675-15)
+  ok    kernel patch: bridge conntrack double-vlan/pppoe
+  ok    xt_FLOWOFFLOAD handles DEV_PATH_BR_VLAN_KEEP_HW
+  ok    generic MediaTek-side patches restored: 737-01..13, 738-01, 760-10..15, 795-08
+[pre] OpenWrt main state carried to 7.4
+  ok    mtk_wed double free fix backported (738-v7.5), replaced pending 798 and 799-01 (as on main)
+  ok    mtk_wed: failed rx reset handling (799-02, 799-03)
+  ok    mtk_eth_soc: PPE reports the last use of offloaded flows (797-02, main's version)
+  ok    GL-MT6000 device tree present
+  ok    mt76 is the version OpenWrt main ships (pending 2026-12-17, 8ff5a5a)
+  ok    mt76 local patches: only 001 hex.h (no reverts needed with main's mac80211)
+  ok    mac80211 key/restart fixes from main (548, 552, 553)
+  ok    mac80211 backports build on 7.4: netdev_hw_addr_list_count() (build/240)
+  ok    filogic 7.4: new options for other SoCs switched off
+  ok    mac80211: repeated ADDBA request accepted when the driver reorders (subsys/900)
+  ok    dropbear 2026.95 (CVE-2026-146431)
+  ok    dnsmasq upstream security patches 016-036
+  ok    procd 2026-12-14 (hotplug: kernel uevents only, GHSA-mj72-jhc6-x82j, GHSA-prm4-4v9v-r56r)
+  ok    libiwinfo 2026-12-16 (nl80211 scan/IE bounds)
+  ok    ustream-ssl 2026-12-16
+  ok    busybox udhcpc/tar/awk security backports (010-017, 101)
+  ok    MediaTek eth/WED fixes 9916 9918 9920 9921 9923 9925 present
+  ok    device profile glinet_gl-mt6000 exists
+  ok    mt7986 WED offload firmware is a device package
+[pre] feeds installed
+  ok    feed package luci
+  ok    feed package chrony
+  ok    feed package iperf3
+  ok    feed package vsftpd
+  ok    extra package luci-app-temp-status is in package/
+[pre] .config selects what we expect
+  ok    device glinet_gl-mt6000 selected
+  ok    package luci selected
+  ok    package chrony selected
+  ok    package iperf3 selected
+  ok    package ethtool selected
+  ok    package kmod-nft-bridge selected
+  ok    package kmod-nft-offload selected
+  ok    package nftables-json selected
+  ok    package firewall4 selected
+  ok    package vsftpd selected
+  ok    package luci-app-temp-status selected
+  ok    bridger is NOT selected
+
+ALL CHECKS PASSED (pre)

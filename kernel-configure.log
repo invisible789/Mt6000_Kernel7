@@ -1,0 +1,2000 @@
+  UPD     include/generated/uapi/linux/version.h
+  HDRINST usr/include/asm-generic/int-l64.h
+  HDRINST usr/include/asm-generic/termios.h
+  HDRINST usr/include/asm-generic/ioctl.h
+  HDRINST usr/include/asm-generic/swab.h
+  HDRINST usr/include/asm-generic/setup.h
+  HDRINST usr/include/asm-generic/stat.h
+  HDRINST usr/include/asm-generic/mman-common.h
+  HDRINST usr/include/asm-generic/termbits-common.h
+  HDRINST usr/include/asm-generic/mman.h
+  HDRINST usr/include/asm-generic/param.h
+  HDRINST usr/include/asm-generic/bpf_perf_event.h
+  HDRINST usr/include/asm-generic/sockios.h
+  HDRINST usr/include/asm-generic/int-ll64.h
+  HDRINST usr/include/asm-generic/bitsperlong.h
+  HDRINST usr/include/asm-generic/termbits.h
+  HDRINST usr/include/asm-generic/signal.h
+  HDRINST usr/include/asm-generic/statfs.h
+  HDRINST usr/include/asm-generic/errno-base.h
+  HDRINST usr/include/asm-generic/ucontext.h
+  HDRINST usr/include/asm-generic/msgbuf.h
+  HDRINST usr/include/asm-generic/siginfo.h
+  HDRINST usr/include/asm-generic/sembuf.h
+  HDRINST usr/include/asm-generic/ioctls.h
+  HDRINST usr/include/asm-generic/unistd.h
+  HDRINST usr/include/asm-generic/kvm_para.h
+  HDRINST usr/include/asm-generic/types.h
+  HDRINST usr/include/asm-generic/socket.h
+  HDRINST usr/include/asm-generic/auxvec.h
+  HDRINST usr/include/asm-generic/fcntl.h
+  HDRINST usr/include/asm-generic/signal-defs.h
+  HDRINST usr/include/asm-generic/shmbuf.h
+  HDRINST usr/include/asm-generic/poll.h
+  HDRINST usr/include/asm-generic/posix_types.h
+  HDRINST usr/include/asm-generic/resource.h
+  HDRINST usr/include/asm-generic/errno.h
+  HDRINST usr/include/asm-generic/ipcbuf.h
+  HDRINST usr/include/asm-generic/hugetlb_encode.h
+  HDRINST usr/include/cxl/features.h
+  HDRINST usr/include/drm/pvr_drm.h
+  HDRINST usr/include/drm/vgem_drm.h
+  HDRINST usr/include/drm/ethosu_accel.h
+  HDRINST usr/include/drm/nouveau_drm.h
+  HDRINST usr/include/drm/exynos_drm.h
+  HDRINST usr/include/drm/drm.h
+  HDRINST usr/include/drm/etnaviv_drm.h
+  HDRINST usr/include/drm/nova_drm.h
+  HDRINST usr/include/drm/amdgpu_drm.h
+  HDRINST usr/include/drm/vmwgfx_drm.h
+  HDRINST usr/include/drm/v3d_drm.h
+  HDRINST usr/include/drm/vc4_drm.h
+  HDRINST usr/include/drm/panthor_drm.h
+  HDRINST usr/include/drm/lima_drm.h
+  HDRINST usr/include/drm/habanalabs_accel.h
+  HDRINST usr/include/drm/xe_drm.h
+  HDRINST usr/include/drm/panfrost_drm.h
+  HDRINST usr/include/drm/drm_ras.h
+  HDRINST usr/include/drm/drm_fourcc.h
+  HDRINST usr/include/drm/drm_mode.h
+  HDRINST usr/include/drm/msm_drm.h
+  HDRINST usr/include/drm/qxl_drm.h
+  HDRINST usr/include/drm/omap_drm.h
+  HDRINST usr/include/drm/ivpu_accel.h
+  HDRINST usr/include/drm/drm_sarea.h
+  HDRINST usr/include/drm/amdxdna_accel.h
+  HDRINST usr/include/drm/radeon_drm.h
+  HDRINST usr/include/drm/i915_drm.h
+  HDRINST usr/include/drm/qaic_accel.h
+  HDRINST usr/include/drm/rocket_accel.h
+  HDRINST usr/include/drm/asahi_drm.h
+  HDRINST usr/include/drm/armada_drm.h
+  HDRINST usr/include/drm/virtgpu_drm.h
+  HDRINST usr/include/drm/tegra_drm.h
+  HDRINST usr/include/fwctl/cxl.h
+  HDRINST usr/include/fwctl/mlx5.h
+  HDRINST usr/include/fwctl/fwctl.h
+  HDRINST usr/include/fwctl/bnxt.h
+  HDRINST usr/include/fwctl/pds.h
+  HDRINST usr/include/linux/tee.h
+  HDRINST usr/include/linux/posix_acl_xattr.h
+  HDRINST usr/include/linux/nl80211-vnd-intel.h
+  HDRINST usr/include/linux/sound.h
+  HDRINST usr/include/linux/patchkey.h
+  HDRINST usr/include/linux/serial_reg.h
+  HDRINST usr/include/linux/dma-heap.h
+  HDRINST usr/include/linux/pci_regs.h
+  HDRINST usr/include/linux/ioam6_genl.h
+  HDRINST usr/include/linux/sem.h
+  HDRINST usr/include/linux/mctp.h
+  HDRINST usr/include/linux/mdio.h
+  HDRINST usr/include/linux/qrtr.h
+  HDRINST usr/include/linux/smc_diag.h
+  HDRINST usr/include/linux/ublk_cmd.h
+  HDRINST usr/include/linux/switchtec_ioctl.h
+  HDRINST usr/include/linux/exfat.h
+  HDRINST usr/include/linux/seg6_hmac.h
+  HDRINST usr/include/linux/virtio_pmem.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_meta.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_cmp.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_text.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_nbyte.h
+  HDRINST usr/include/linux/tc_ematch/tc_em_ipt.h
+  HDRINST usr/include/linux/termios.h
+  HDRINST usr/include/linux/uinput.h
+  HDRINST usr/include/linux/gpio.h
+  HDRINST usr/include/linux/amd-pmf.h
+  HDRINST usr/include/linux/radeonfb.h
+  HDRINST usr/include/linux/pidfd.h
+  HDRINST usr/include/linux/rfkill.h
+  HDRINST usr/include/linux/neighbour.h
+  HDRINST usr/include/linux/ioctl.h
+  HDRINST usr/include/linux/qemu_fw_cfg.h
+  HDRINST usr/include/linux/zorro_ids.h
+  HDRINST usr/include/linux/counter.h
+  HDRINST usr/include/linux/mptcp_pm.h
+  HDRINST usr/include/linux/if_macsec.h
+  HDRINST usr/include/linux/dlmconstants.h
+  HDRINST usr/include/linux/vm_sockets_diag.h
+  HDRINST usr/include/linux/virtio_balloon.h
+  HDRINST usr/include/linux/seg6_local.h
+  HDRINST usr/include/linux/veth.h
+  HDRINST usr/include/linux/psp-sev.h
+  HDRINST usr/include/linux/v4l2-controls.h
+  HDRINST usr/include/linux/mptcp.h
+  HDRINST usr/include/linux/in_route.h
+  HDRINST usr/include/linux/psci.h
+  HDRINST usr/include/linux/random.h
+  HDRINST usr/include/linux/ipmi_bmc.h
+  HDRINST usr/include/linux/magic.h
+  HDRINST usr/include/linux/pkt_cls.h
+  HDRINST usr/include/linux/minix_fs.h
+  HDRINST usr/include/linux/idxd.h
+  HDRINST usr/include/linux/ethtool.h
+  HDRINST usr/include/linux/fib_rules.h
+  HDRINST usr/include/linux/if_slip.h
+  HDRINST usr/include/linux/gsmmux.h
+  HDRINST usr/include/linux/mii.h
+  HDRINST usr/include/linux/arcfb.h
+  HDRINST usr/include/linux/packet_diag.h
+  HDRINST usr/include/linux/perf_event.h
+  HDRINST usr/include/linux/screen_info.h
+  HDRINST usr/include/linux/virtio_iommu.h
+  HDRINST usr/include/linux/coresight-stm.h
+  HDRINST usr/include/linux/serial.h
+  HDRINST usr/include/linux/lockd_netlink.h
+  HDRINST usr/include/linux/iso_fs.h
+  HDRINST usr/include/linux/sonet.h
+  HDRINST usr/include/linux/phonet.h
+  HDRINST usr/include/linux/bsg.h
+  HDRINST usr/include/linux/remoteproc_cdev.h
+  HDRINST usr/include/linux/ipmi_msgdefs.h
+  HDRINST usr/include/linux/if_fc.h
+  HDRINST usr/include/linux/uio.h
+  HDRINST usr/include/linux/vmclock-abi.h
+  HDRINST usr/include/linux/hw_breakpoint.h
+  HDRINST usr/include/linux/xattr.h
+  HDRINST usr/include/linux/serio.h
+  HDRINST usr/include/linux/if_fddi.h
+  HDRINST usr/include/linux/uleds.h
+  HDRINST usr/include/linux/lp.h
+  HDRINST usr/include/linux/netfilter_arp/arpt_mangle.h
+  HDRINST usr/include/linux/netfilter_arp/arp_tables.h
+  HDRINST usr/include/linux/gen_stats.h
+  HDRINST usr/include/linux/netfilter_arp.h
+  HDRINST usr/include/linux/pmu.h
+  HDRINST usr/include/linux/swab.h
+  HDRINST usr/include/linux/rpl_iptunnel.h
+  HDRINST usr/include/linux/genwqe/genwqe_card.h
+  HDRINST usr/include/linux/aspeed-lpc-ctrl.h
+  HDRINST usr/include/linux/igmp.h
+  HDRINST usr/include/linux/if_addrlabel.h
+  HDRINST usr/include/linux/elf-fdpic.h
+  HDRINST usr/include/linux/tdx-guest.h
+  HDRINST usr/include/linux/nsfs.h
+  HDRINST usr/include/linux/dw100.h
+  HDRINST usr/include/linux/vbox_vmmdev_types.h
+  HDRINST usr/include/linux/virtio_spi.h
+  HDRINST usr/include/linux/seg6_genl.h
+  HDRINST usr/include/linux/psample.h
+  HDRINST usr/include/linux/kernel.h
+  HDRINST usr/include/linux/ccs.h
+  HDRINST usr/include/linux/in.h
+  HDRINST usr/include/linux/tiocl.h
+  HDRINST usr/include/linux/virtio_scsi.h
+  HDRINST usr/include/linux/icmp.h
+  HDRINST usr/include/linux/psp-dbc.h
+  HDRINST usr/include/linux/hidraw.h
+  HDRINST usr/include/linux/if.h
+  HDRINST usr/include/linux/fpga-dfl.h
+  HDRINST usr/include/linux/virtio_i2c.h
+  HDRINST usr/include/linux/nubus.h
+  HDRINST usr/include/linux/raid/md_p.h
+  HDRINST usr/include/linux/raid/md_u.h
+  HDRINST usr/include/linux/dpll.h
+  HDRINST usr/include/linux/virtio_fs.h
+  HDRINST usr/include/linux/mpls_iptunnel.h
+  HDRINST usr/include/linux/eventpoll.h
+  HDRINST usr/include/linux/f2fs.h
+  HDRINST usr/include/linux/net.h
+  HDRINST usr/include/linux/cramfs_fs.h
+  HDRINST usr/include/linux/if_packet.h
+  HDRINST usr/include/linux/irqnr.h
+  HDRINST usr/include/linux/sev-guest.h
+  HDRINST usr/include/linux/mshv.h
+  HDRINST usr/include/linux/bpf_common.h
+  HDRINST usr/include/linux/ethtool_netlink.h
+  HDRINST usr/include/linux/stat.h
+  HDRINST usr/include/linux/hash_info.h
+  HDRINST usr/include/linux/nfs3.h
+  HDRINST usr/include/linux/x25.h
+  HDRINST usr/include/linux/sysctl.h
+  HDRINST usr/include/linux/netdevice.h
+  HDRINST usr/include/linux/keyctl.h
+  HDRINST usr/include/linux/acrn.h
+  HDRINST usr/include/linux/sync_file.h
+  HDRINST usr/include/linux/nitro_enclaves.h
+  HDRINST usr/include/linux/openat2.h
+  HDRINST usr/include/linux/acct.h
+  HDRINST usr/include/linux/hsr_netlink.h
+  HDRINST usr/include/linux/if_addr.h
+  HDRINST usr/include/linux/vfio_ccw.h
+  HDRINST usr/include/linux/fdreg.h
+  HDRINST usr/include/linux/vt.h
+  HDRINST usr/include/linux/psp.h
+  HDRINST usr/include/linux/ivtv.h
+  HDRINST usr/include/linux/hiddev.h
+  HDRINST usr/include/linux/nfs4.h
+  HDRINST usr/include/linux/suspend_ioctls.h
+  HDRINST usr/include/linux/target_core_user.h
+  HDRINST usr/include/linux/if_link.h
+  HDRINST usr/include/linux/bits.h
+  HDRINST usr/include/linux/connector.h
+  HDRINST usr/include/linux/uuid.h
+  HDRINST usr/include/linux/qnxtypes.h
+  HDRINST usr/include/linux/arm_sdei.h
+  HDRINST usr/include/linux/usbdevice_fs.h
+  HDRINST usr/include/linux/mqueue.h
+  HDRINST usr/include/linux/adfs_fs.h
+  HDRINST usr/include/linux/tps6594_pfsm.h
+  HDRINST usr/include/linux/oom.h
+  HDRINST usr/include/linux/mman.h
+  HDRINST usr/include/linux/mempolicy.h
+  HDRINST usr/include/linux/hyperv.h
+  HDRINST usr/include/linux/nvram.h
+  HDRINST usr/include/linux/pkt_sched.h
+  HDRINST usr/include/linux/mrp_bridge.h
+  HDRINST usr/include/linux/msg.h
+  HDRINST usr/include/linux/timex.h
+  HDRINST usr/include/linux/shm.h
+  HDRINST usr/include/linux/param.h
+  HDRINST usr/include/linux/kexec.h
+  HDRINST usr/include/linux/tcp.h
+  HDRINST usr/include/linux/dma-buf.h
+  HDRINST usr/include/linux/ntfs.h
+  HDRINST usr/include/linux/drbd_genl.h
+  HDRINST usr/include/linux/if_xdp.h
+  HDRINST usr/include/linux/sctp.h
+  HDRINST usr/include/linux/dns_resolver.h
+  HDRINST usr/include/linux/rkisp1-config.h
+  HDRINST usr/include/linux/eventfd.h
+  HDRINST usr/include/linux/if_ppp.h
+  HDRINST usr/include/linux/netfilter.h
+  HDRINST usr/include/linux/hdlc/ioctl.h
+  HDRINST usr/include/linux/virtio_vsock.h
+  HDRINST usr/include/linux/rpmsg_types.h
+  HDRINST usr/include/linux/bpf_perf_event.h
+  HDRINST usr/include/linux/securebits.h
+  HDRINST usr/include/linux/futex.h
+  HDRINST usr/include/linux/ethtool_netlink_generated.h
+  HDRINST usr/include/linux/l2tp.h
+  HDRINST usr/include/linux/module_signature.h
+  HDRINST usr/include/linux/userfaultfd.h
+  HDRINST usr/include/linux/sockios.h
+  HDRINST usr/include/linux/dcbnl.h
+  HDRINST usr/include/linux/nfsd_netlink.h
+  HDRINST usr/include/linux/mroute.h
+  HDRINST usr/include/linux/kd.h
+  HDRINST usr/include/linux/ip.h
+  HDRINST usr/include/linux/vboxguest.h
+  HDRINST usr/include/linux/fsmap.h
+  HDRINST usr/include/linux/can.h
+  HDRINST usr/include/linux/jffs2.h
+  HDRINST usr/include/linux/dm-ioctl.h
+  HDRINST usr/include/linux/mount.h
+  HDRINST usr/include/linux/pwm.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6t_ipv6header.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6t_srh.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6t_rt.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6t_HL.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6_tables.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6t_hl.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6t_LOG.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6t_ah.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6t_frag.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6t_REJECT.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6t_opts.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6t_NPT.h
+  HDRINST usr/include/linux/netfilter_ipv6/ip6t_mh.h
+  HDRINST usr/include/linux/ptrace.h
+  HDRINST usr/include/linux/nexthop.h
+  HDRINST usr/include/linux/amt.h
+  HDRINST usr/include/linux/firewire-constants.h
+  HDRINST usr/include/linux/dm-log-userspace.h
+  HDRINST usr/include/linux/fsl_mc.h
+  HDRINST usr/include/linux/input-event-codes.h
+  HDRINST usr/include/linux/btrfs_tree.h
+  HDRINST usr/include/linux/tipc.h
+  HDRINST usr/include/linux/pcitest.h
+  HDRINST usr/include/linux/ax25.h
+  HDRINST usr/include/linux/time_types.h
+  HDRINST usr/include/linux/cryptouser.h
+  HDRINST usr/include/linux/prctl.h
+  HDRINST usr/include/linux/if_phonet.h
+  HDRINST usr/include/linux/gfs2_ondisk.h
+  HDRINST usr/include/linux/llc.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_arpreply.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_limit.h
+  HDRINST usr/include/linux/netfilter_bridge/ebtables.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_nflog.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_pkttype.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_arp.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_mark_t.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_ip6.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_mark_m.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_802_3.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_log.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_among.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_redirect.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_vlan.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_nat.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_ip.h
+  HDRINST usr/include/linux/netfilter_bridge/ebt_stp.h
+  HDRINST usr/include/linux/binfmts.h
+  HDRINST usr/include/linux/liveupdate.h
+  HDRINST usr/include/linux/joystick.h
+  HDRINST usr/include/linux/thermal.h
+  HDRINST usr/include/linux/virtio_mem.h
+  HDRINST usr/include/linux/netdev.h
+  HDRINST usr/include/linux/signal.h
+  HDRINST usr/include/linux/userio.h
+  HDRINST usr/include/linux/omapfb.h
+  HDRINST usr/include/linux/nl80211.h
+  HDRINST usr/include/linux/am437x-vpfe.h
+  HDRINST usr/include/linux/fb.h
+  HDRINST usr/include/linux/auto_fs.h
+  HDRINST usr/include/linux/cn_proc.h
+  HDRINST usr/include/linux/dlm.h
+  HDRINST usr/include/linux/netfilter/xt_tcpmss.h
+  HDRINST usr/include/linux/netfilter/xt_addrtype.h
+  HDRINST usr/include/linux/netfilter/xt_ecn.h
+  HDRINST usr/include/linux/netfilter/xt_LED.h
+  HDRINST usr/include/linux/netfilter/xt_SYNPROXY.h
+  HDRINST usr/include/linux/netfilter/xt_pkttype.h
+  HDRINST usr/include/linux/netfilter/xt_l2tp.h
+  HDRINST usr/include/linux/netfilter/xt_realm.h
+  HDRINST usr/include/linux/netfilter/xt_set.h
+  HDRINST usr/include/linux/netfilter/xt_AUDIT.h
+  HDRINST usr/include/linux/netfilter/nf_log.h
+  HDRINST usr/include/linux/netfilter/xt_osf.h
+  HDRINST usr/include/linux/netfilter/xt_TCPOPTSTRIP.h
+  HDRINST usr/include/linux/netfilter/xt_physdev.h
+  HDRINST usr/include/linux/netfilter/xt_DSCP.h
+  HDRINST usr/include/linux/netfilter/xt_CONNMARK.h
+  HDRINST usr/include/linux/netfilter/xt_TCPMSS.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_conntrack.h
+  HDRINST usr/include/linux/netfilter/xt_iprange.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_acct.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_hook.h
+  HDRINST usr/include/linux/netfilter/nf_conntrack_common.h
+  HDRINST usr/include/linux/netfilter/xt_conntrack.h
+  HDRINST usr/include/linux/netfilter/xt_owner.h
+  HDRINST usr/include/linux/netfilter/xt_devgroup.h
+  HDRINST usr/include/linux/netfilter/xt_RATEEST.h
+  HDRINST usr/include/linux/netfilter/xt_connbytes.h
+  HDRINST usr/include/linux/netfilter/xt_connmark.h
+  HDRINST usr/include/linux/netfilter/xt_socket.h
+  HDRINST usr/include/linux/netfilter/xt_bpf.h
+  HDRINST usr/include/linux/netfilter/xt_quota.h
+  HDRINST usr/include/linux/netfilter/x_tables.h
+  HDRINST usr/include/linux/netfilter/xt_NFLOG.h
+  HDRINST usr/include/linux/netfilter/xt_u32.h
+  HDRINST usr/include/linux/netfilter/xt_cpu.h
+  HDRINST usr/include/linux/netfilter/nf_conntrack_ftp.h
+  HDRINST usr/include/linux/netfilter/xt_connlabel.h
+  HDRINST usr/include/linux/netfilter/nf_tables_compat.h
+  HDRINST usr/include/linux/netfilter/nf_nat.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_compat.h
+  HDRINST usr/include/linux/netfilter/xt_time.h
+  HDRINST usr/include/linux/netfilter/xt_dccp.h
+  HDRINST usr/include/linux/netfilter/xt_MARK.h
+  HDRINST usr/include/linux/netfilter/xt_comment.h
+  HDRINST usr/include/linux/netfilter/xt_NFQUEUE.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_cttimeout.h
+  HDRINST usr/include/linux/netfilter/xt_esp.h
+  HDRINST usr/include/linux/netfilter/xt_length.h
+  HDRINST usr/include/linux/netfilter/xt_limit.h
+  HDRINST usr/include/linux/netfilter/nf_synproxy.h
+  HDRINST usr/include/linux/netfilter/ipset/ip_set_hash.h
+  HDRINST usr/include/linux/netfilter/ipset/ip_set_bitmap.h
+  HDRINST usr/include/linux/netfilter/ipset/ip_set.h
+  HDRINST usr/include/linux/netfilter/ipset/ip_set_list.h
+  HDRINST usr/include/linux/netfilter/xt_rateest.h
+  HDRINST usr/include/linux/netfilter/xt_HMARK.h
+  HDRINST usr/include/linux/netfilter/nf_conntrack_tcp.h
+  HDRINST usr/include/linux/netfilter/xt_TEE.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_queue.h
+  HDRINST usr/include/linux/netfilter/xt_dscp.h
+  HDRINST usr/include/linux/netfilter/xt_CLASSIFY.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_osf.h
+  HDRINST usr/include/linux/netfilter/xt_state.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_cthelper.h
+  HDRINST usr/include/linux/netfilter/xt_cluster.h
+  HDRINST usr/include/linux/netfilter/xt_multiport.h
+  HDRINST usr/include/linux/netfilter/nf_conntrack_tuple_common.h
+  HDRINST usr/include/linux/netfilter/xt_nfacct.h
+  HDRINST usr/include/linux/netfilter/xt_ipvs.h
+  HDRINST usr/include/linux/netfilter/xt_LOG.h
+  HDRINST usr/include/linux/netfilter/xt_rpfilter.h
+  HDRINST usr/include/linux/netfilter/xt_helper.h
+  HDRINST usr/include/linux/netfilter/nfnetlink.h
+  HDRINST usr/include/linux/netfilter/xt_IDLETIMER.h
+  HDRINST usr/include/linux/netfilter/xt_mac.h
+  HDRINST usr/include/linux/netfilter/nfnetlink_log.h
+  HDRINST usr/include/linux/netfilter/xt_CHECKSUM.h
+  HDRINST usr/include/linux/netfilter/xt_statistic.h
+  HDRINST usr/include/linux/netfilter/xt_SECMARK.h
+  HDRINST usr/include/linux/netfilter/xt_CONNSECMARK.h
+  HDRINST usr/include/linux/netfilter/xt_tcpudp.h
+  HDRINST usr/include/linux/netfilter/nf_conntrack_sctp.h
+  HDRINST usr/include/linux/netfilter/xt_ipcomp.h
+  HDRINST usr/include/linux/netfilter/xt_connlimit.h
+  HDRINST usr/include/linux/netfilter/xt_FLOWOFFLOAD.h
+  HDRINST usr/include/linux/netfilter/xt_cgroup.h
+  HDRINST usr/include/linux/netfilter/xt_mark.h
+  HDRINST usr/include/linux/netfilter/xt_sctp.h
+  HDRINST usr/include/linux/netfilter/nf_tables.h
+  HDRINST usr/include/linux/netfilter/xt_policy.h
+  HDRINST usr/include/linux/netfilter/xt_recent.h
+  HDRINST usr/include/linux/netfilter/xt_hashlimit.h
+  HDRINST usr/include/linux/netfilter/xt_CT.h
+  HDRINST usr/include/linux/netfilter/xt_TPROXY.h
+  HDRINST usr/include/linux/netfilter/xt_string.h
+  HDRINST usr/include/linux/ioam6.h
+  HDRINST usr/include/linux/mmc/ioctl.h
+  HDRINST usr/include/linux/vhost_types.h
+  HDRINST usr/include/linux/vbox_err.h
+  HDRINST usr/include/linux/max2175.h
+  HDRINST usr/include/linux/input.h
+  HDRINST usr/include/linux/pps_gen.h
+  HDRINST usr/include/linux/typelimits.h
+  HDRINST usr/include/linux/if_plip.h
+  HDRINST usr/include/linux/pfrut.h
+  HDRINST usr/include/linux/rio_cm_cdev.h
+  HDRINST usr/include/linux/fanotify.h
+  HDRINST usr/include/linux/posix_acl.h
+  HDRINST usr/include/linux/kcmp.h
+  HDRINST usr/include/linux/ppp-ioctl.h
+  HDRINST usr/include/linux/um_timetravel.h
+  HDRINST usr/include/linux/taskstats.h
+  HDRINST usr/include/linux/v4l2-subdev.h
+  HDRINST usr/include/linux/nfsacl.h
+  HDRINST usr/include/linux/kdev_t.h
+  HDRINST usr/include/linux/route.h
+  HDRINST usr/include/linux/loop.h
+  HDRINST usr/include/linux/toshiba.h
+  HDRINST usr/include/linux/i2o-dev.h
+  HDRINST usr/include/linux/ndctl.h
+  HDRINST usr/include/linux/fitblk.h
+  HDRINST usr/include/linux/vesa.h
+  HDRINST usr/include/linux/cfm_bridge.h
+  HDRINST usr/include/linux/nfs_fs.h
+  HDRINST usr/include/linux/fuse.h
+  HDRINST usr/include/linux/virtio_crypto.h
+  HDRINST usr/include/linux/mroute6.h
+  HDRINST usr/include/linux/libc-compat.h
+  HDRINST usr/include/linux/net_shaper.h
+  HDRINST usr/include/linux/usb/charger.h
+  HDRINST usr/include/linux/usb/cdc-wdm.h
+  HDRINST usr/include/linux/usb/video.h
+  HDRINST usr/include/linux/usb/functionfs.h
+  HDRINST usr/include/linux/usb/gadgetfs.h
+  HDRINST usr/include/linux/usb/g_hid.h
+  HDRINST usr/include/linux/usb/g_printer.h
+  HDRINST usr/include/linux/usb/cdc.h
+  HDRINST usr/include/linux/usb/ch9.h
+  HDRINST usr/include/linux/usb/g_uvc.h
+  HDRINST usr/include/linux/usb/raw_gadget.h
+  HDRINST usr/include/linux/usb/tmc.h
+  HDRINST usr/include/linux/usb/ch11.h
+  HDRINST usr/include/linux/usb/audio.h
+  HDRINST usr/include/linux/usb/midi.h
+  HDRINST usr/include/linux/dlm_device.h
+  HDRINST usr/include/linux/nfs.h
+  HDRINST usr/include/linux/v4l2-common.h
+  HDRINST usr/include/linux/personality.h
+  HDRINST usr/include/linux/if_pppox.h
+  HDRINST usr/include/linux/aio_abi.h
+  HDRINST usr/include/linux/lirc.h
+  HDRINST usr/include/linux/close_range.h
+  HDRINST usr/include/linux/nilfs2_ondisk.h
+  HDRINST usr/include/linux/tipc_config.h
+  HDRINST usr/include/linux/virtio_console.h
+  HDRINST usr/include/linux/ipc.h
+  HDRINST usr/include/linux/atmsap.h
+  HDRINST usr/include/linux/kcov.h
+  HDRINST usr/include/linux/media/amlogic/c3-isp-config.h
+  HDRINST usr/include/linux/media/arm/mali-c55-config.h
+  HDRINST usr/include/linux/media/dreamchip/rppx1-config.h
+  HDRINST usr/include/linux/media/raspberrypi/pisp_be_config.h
+  HDRINST usr/include/linux/media/raspberrypi/pisp_common.h
+  HDRINST usr/include/linux/media/raspberrypi/pisp_fe_config.h
+  HDRINST usr/include/linux/media/raspberrypi/pisp_fe_statistics.h
+  HDRINST usr/include/linux/media/v4l2-isp.h
+  HDRINST usr/include/linux/media/st/dcmipp_config.h
+  HDRINST usr/include/linux/tipc_sockets_diag.h
+  HDRINST usr/include/linux/genetlink.h
+  HDRINST usr/include/linux/papr_pdsm.h
+  HDRINST usr/include/linux/hid.h
+  HDRINST usr/include/linux/openvswitch.h
+  HDRINST usr/include/linux/vfio.h
+  HDRINST usr/include/linux/seg6.h
+  HDRINST usr/include/linux/blkdev.h
+  HDRINST usr/include/linux/sunrpc/debug.h
+  HDRINST usr/include/linux/byteorder/little_endian.h
+  HDRINST usr/include/linux/byteorder/big_endian.h
+  HDRINST usr/include/linux/can/j1939.h
+  HDRINST usr/include/linux/can/vxcan.h
+  HDRINST usr/include/linux/can/gw.h
+  HDRINST usr/include/linux/can/bcm.h
+  HDRINST usr/include/linux/can/isotp.h
+  HDRINST usr/include/linux/can/raw.h
+  HDRINST usr/include/linux/can/error.h
+  HDRINST usr/include/linux/can/netlink.h
+  HDRINST usr/include/linux/mtio.h
+  HDRINST usr/include/linux/dlm_plock.h
+  HDRINST usr/include/linux/ipsec.h
+  HDRINST usr/include/linux/ioam6_iptunnel.h
+  HDRINST usr/include/linux/vfio_zdev.h
+  HDRINST usr/include/linux/wireguard.h
+  HDRINST usr/include/linux/mpls.h
+  HDRINST usr/include/linux/net_tstamp.h
+  HDRINST usr/include/linux/if_bonding.h
+  HDRINST usr/include/linux/virtio_types.h
+  HDRINST usr/include/linux/dvb/dmx.h
+  HDRINST usr/include/linux/dvb/net.h
+  HDRINST usr/include/linux/dvb/video.h
+  HDRINST usr/include/linux/dvb/version.h
+  HDRINST usr/include/linux/dvb/osd.h
+  HDRINST usr/include/linux/dvb/frontend.h
+  HDRINST usr/include/linux/dvb/audio.h
+  HDRINST usr/include/linux/dvb/ca.h
+  HDRINST usr/include/linux/if_arp.h
+  HDRINST usr/include/linux/media-bus-format.h
+  HDRINST usr/include/linux/parport.h
+  HDRINST usr/include/linux/isst_if.h
+  HDRINST usr/include/linux/nsm.h
+  HDRINST usr/include/linux/misc/bcm_vk.h
+  HDRINST usr/include/linux/seg6_iptunnel.h
+  HDRINST usr/include/linux/if_ltalk.h
+  HDRINST usr/include/linux/pfkeyv2.h
+  HDRINST usr/include/linux/ext4.h
+  HDRINST usr/include/linux/map_to_14segment.h
+  HDRINST usr/include/linux/kcm.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_ttl.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_ecn.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_ah.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_LOG.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_REJECT.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_ECN.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_TTL.h
+  HDRINST usr/include/linux/netfilter_ipv4/ipt_CLUSTERIP.h
+  HDRINST usr/include/linux/netfilter_ipv4/ip_tables.h
+  HDRINST usr/include/linux/vsockmon.h
+  HDRINST usr/include/linux/unistd.h
+  HDRINST usr/include/linux/tc_act/tc_gate.h
+  HDRINST usr/include/linux/tc_act/tc_pedit.h
+  HDRINST usr/include/linux/tc_act/tc_tunnel_key.h
+  HDRINST usr/include/linux/tc_act/tc_sample.h
+  HDRINST usr/include/linux/tc_act/tc_skbedit.h
+  HDRINST usr/include/linux/tc_act/tc_bpf.h
+  HDRINST usr/include/linux/tc_act/tc_csum.h
+  HDRINST usr/include/linux/tc_act/tc_mirred.h
+  HDRINST usr/include/linux/tc_act/tc_nat.h
+  HDRINST usr/include/linux/tc_act/tc_gact.h
+  HDRINST usr/include/linux/tc_act/tc_ct.h
+  HDRINST usr/include/linux/tc_act/tc_mpls.h
+  HDRINST usr/include/linux/tc_act/tc_vlan.h
+  HDRINST usr/include/linux/tc_act/tc_skbmod.h
+  HDRINST usr/include/linux/tc_act/tc_ctinfo.h
+  HDRINST usr/include/linux/tc_act/tc_connmark.h
+  HDRINST usr/include/linux/tc_act/tc_defact.h
+  HDRINST usr/include/linux/tc_act/tc_ife.h
+  HDRINST usr/include/linux/matroxfb.h
+  HDRINST usr/include/linux/ife.h
+  HDRINST usr/include/linux/auto_dev-ioctl.h
+  HDRINST usr/include/linux/errqueue.h
+  HDRINST usr/include/linux/zorro.h
+  HDRINST usr/include/linux/selinux_netlink.h
+  HDRINST usr/include/linux/uvcvideo.h
+  HDRINST usr/include/linux/udp.h
+  HDRINST usr/include/linux/fsi.h
+  HDRINST usr/include/linux/chio.h
+  HDRINST usr/include/linux/xdp_diag.h
+  HDRINST usr/include/linux/affs_hardblocks.h
+  HDRINST usr/include/linux/bt-bmc.h
+  HDRINST usr/include/linux/ncsi.h
+  HDRINST usr/include/linux/netfilter_bridge.h
+  HDRINST usr/include/linux/if_hippi.h
+  HDRINST usr/include/linux/timerfd.h
+  HDRINST usr/include/linux/bfs_fs.h
+  HDRINST usr/include/linux/hpet.h
+  HDRINST usr/include/linux/uhid.h
+  HDRINST usr/include/linux/kvm_para.h
+  HDRINST usr/include/linux/vm_sockets.h
+  HDRINST usr/include/linux/virtio_rng.h
+  HDRINST usr/include/linux/ppp-comp.h
+  HDRINST usr/include/linux/netlink_diag.h
+  HDRINST usr/include/linux/types.h
+  HDRINST usr/include/linux/gameport.h
+  HDRINST usr/include/linux/batadv_packet.h
+  HDRINST usr/include/linux/atmioc.h
+  HDRINST usr/include/linux/netfilter_ipv4.h
+  HDRINST usr/include/linux/signalfd.h
+  HDRINST usr/include/linux/cifs/cifs_netlink.h
+  HDRINST usr/include/linux/cifs/cifs_mount.h
+  HDRINST usr/include/linux/switch.h
+  HDRINST usr/include/linux/hdlc.h
+  HDRINST usr/include/linux/fiemap.h
+  HDRINST usr/include/linux/elf-em.h
+  HDRINST usr/include/linux/cciss_defs.h
+  HDRINST usr/include/linux/ipv6.h
+  HDRINST usr/include/linux/devlink.h
+  HDRINST usr/include/linux/coredump.h
+  HDRINST usr/include/linux/nfs_idmap.h
+  HDRINST usr/include/linux/gpib_ioctl.h
+  HDRINST usr/include/linux/membarrier.h
+  HDRINST usr/include/linux/fsl_hypervisor.h
+  HDRINST usr/include/linux/rpl.h
+  HDRINST usr/include/linux/pr.h
+  HDRINST usr/include/linux/utime.h
+  HDRINST usr/include/linux/atmapi.h
+  HDRINST usr/include/linux/string.h
+  HDRINST usr/include/linux/fsverity.h
+  HDRINST usr/include/linux/rtnetlink.h
+  HDRINST usr/include/linux/ntsync.h
+  HDRINST usr/include/linux/it6625.h
+  HDRINST usr/include/linux/soundcard.h
+  HDRINST usr/include/linux/kernel-page-flags.h
+  HDRINST usr/include/linux/stm.h
+  HDRINST usr/include/linux/ptp_clock.h
+  HDRINST usr/include/linux/socket.h
+  HDRINST usr/include/linux/auxvec.h
+  HDRINST usr/include/linux/wmi.h
+  HDRINST usr/include/linux/virtio_gpu.h
+  HDRINST usr/include/linux/dev_energymodel.h
+  HDRINST usr/include/linux/blkpg.h
+  HDRINST usr/include/linux/udmabuf.h
+  HDRINST usr/include/linux/if_infiniband.h
+  HDRINST usr/include/linux/coda.h
+  HDRINST usr/include/linux/fd.h
+  HDRINST usr/include/linux/if_arcnet.h
+  HDRINST usr/include/linux/spi/spi.h
+  HDRINST usr/include/linux/spi/spidev.h
+  HDRINST usr/include/linux/issei.h
+  HDRINST usr/include/linux/i8k.h
+  HDRINST usr/include/linux/udf_fs_i.h
+  HDRINST usr/include/linux/fscrypt.h
+  HDRINST usr/include/linux/nbd.h
+  HDRINST usr/include/linux/nfs4_mount.h
+  HDRINST usr/include/linux/falloc.h
+  HDRINST usr/include/linux/wwan.h
+  HDRINST usr/include/linux/drbd.h
+  HDRINST usr/include/linux/wireless.h
+  HDRINST usr/include/linux/watch_queue.h
+  HDRINST usr/include/linux/erspan.h
+  HDRINST usr/include/linux/atmbr2684.h
+  HDRINST usr/include/linux/phantom.h
+  HDRINST usr/include/linux/kfd_ioctl.h
+  HDRINST usr/include/linux/romfs_fs.h
+  HDRINST usr/include/linux/blkzoned.h
+  HDRINST usr/include/linux/ppp_defs.h
+  HDRINST usr/include/linux/sched.h
+  HDRINST usr/include/linux/dccp.h
+  HDRINST usr/include/linux/virtio_ids.h
+  HDRINST usr/include/linux/rtc.h
+  HDRINST usr/include/linux/virtio_input.h
+  HDRINST usr/include/linux/fcntl.h
+  HDRINST usr/include/linux/fou.h
+  HDRINST usr/include/linux/memfd.h
+  HDRINST usr/include/linux/vduse.h
+  HDRINST usr/include/linux/hdreg.h
+  HDRINST usr/include/linux/watchdog.h
+  HDRINST usr/include/linux/nvme_ioctl.h
+  HDRINST usr/include/linux/netconf.h
+  HDRINST usr/include/linux/map_benchmark.h
+  HDRINST usr/include/linux/if_pppol2tp.h
+  HDRINST usr/include/linux/rxrpc.h
+  HDRINST usr/include/linux/virtio_config.h
+  HDRINST usr/include/linux/net_namespace.h
+  HDRINST usr/include/linux/sed-opal.h
+  HDRINST usr/include/linux/virtio_gpio.h
+  HDRINST usr/include/linux/cycx_cfm.h
+  HDRINST usr/include/linux/virtio_pcidev.h
+  HDRINST usr/include/linux/atm.h
+  HDRINST usr/include/linux/ioprio.h
+  HDRINST usr/include/linux/ila.h
+  HDRINST usr/include/linux/counter/microchip-tcb-capture.h
+  HDRINST usr/include/linux/map_to_7segment.h
+  HDRINST usr/include/linux/ipmi.h
+  HDRINST usr/include/linux/virtio_net.h
+  HDRINST usr/include/linux/if_x25.h
+  HDRINST usr/include/linux/videodev2.h
+  HDRINST usr/include/linux/tipc_netlink.h
+  HDRINST usr/include/linux/net_dropmon.h
+  HDRINST usr/include/linux/virtio_rtc.h
+  HDRINST usr/include/linux/virtio_blk.h
+  HDRINST usr/include/linux/npcm-video.h
+  HDRINST usr/include/linux/psp-sfs.h
+  HDRINST usr/include/linux/keyboard.h
+  HDRINST usr/include/linux/mmtimer.h
+  HDRINST usr/include/linux/ipmi_ssif_bmc.h
+  HDRINST usr/include/linux/sysinfo.h
+  HDRINST usr/include/linux/nbd-netlink.h
+  HDRINST usr/include/linux/v4l2-mediabus.h
+  HDRINST usr/include/linux/iommufd.h
+  HDRINST usr/include/linux/fs.h
+  HDRINST usr/include/linux/smiapp.h
+  HDRINST usr/include/linux/in6.h
+  HDRINST usr/include/linux/utsname.h
+  HDRINST usr/include/linux/alloc_tag.h
+  HDRINST usr/include/linux/loadpin.h
+  HDRINST usr/include/linux/btrfs.h
+  HDRINST usr/include/linux/ultrasound.h
+  HDRINST usr/include/linux/landlock.h
+  HDRINST usr/include/linux/poll.h
+  HDRINST usr/include/linux/nfsd/stats.h
+  HDRINST usr/include/linux/nfsd/cld.h
+  HDRINST usr/include/linux/nfsd/export.h
+  HDRINST usr/include/linux/nfsd/debug.h
+  HDRINST usr/include/linux/ovpn.h
+  HDRINST usr/include/linux/time.h
+  HDRINST usr/include/linux/virtio_pci.h
+  HDRINST usr/include/linux/filter.h
+  HDRINST usr/include/linux/nfs_mount.h
+  HDRINST usr/include/linux/tty_flags.h
+  HDRINST usr/include/linux/drbd_limits.h
+  HDRINST usr/include/linux/posix_types.h
+  HDRINST usr/include/linux/const.h
+  HDRINST usr/include/linux/handshake.h
+  HDRINST usr/include/linux/mei_uuid.h
+  HDRINST usr/include/linux/cuda.h
+  HDRINST usr/include/linux/sunrpc_netlink.h
+  HDRINST usr/include/linux/if_bridge.h
+  HDRINST usr/include/linux/rio_mport_cdev.h
+  HDRINST usr/include/linux/trace_mmap.h
+  HDRINST usr/include/linux/seccomp.h
+  HDRINST usr/include/linux/media.h
+  HDRINST usr/include/linux/cgroupstats.h
+  HDRINST usr/include/linux/nilfs2_api.h
+  HDRINST usr/include/linux/bpqether.h
+  HDRINST usr/include/linux/atmppp.h
+  HDRINST usr/include/linux/adb.h
+  HDRINST usr/include/linux/apm_bios.h
+  HDRINST usr/include/linux/virtio_9p.h
+  HDRINST usr/include/linux/ppdev.h
+  HDRINST usr/include/linux/reboot.h
+  HDRINST usr/include/linux/netfilter_ipv6.h
+  HDRINST usr/include/linux/if_tun.h
+  HDRINST usr/include/linux/virtio_scmi.h
+  HDRINST usr/include/linux/scif_ioctl.h
+  HDRINST usr/include/linux/tls.h
+  HDRINST usr/include/linux/lsm.h
+  HDRINST usr/include/linux/inotify.h
+  HDRINST usr/include/linux/un.h
+  HDRINST usr/include/linux/tcp_metrics.h
+  HDRINST usr/include/linux/iio/events.h
+  HDRINST usr/include/linux/iio/buffer.h
+  HDRINST usr/include/linux/iio/types.h
+  HDRINST usr/include/linux/firewire-cdev.h
+  HDRINST usr/include/linux/edd.h
+  HDRINST usr/include/linux/times.h
+  HDRINST usr/include/linux/aspeed-video.h
+  HDRINST usr/include/linux/cec-funcs.h
+  HDRINST usr/include/linux/quota.h
+  HDRINST usr/include/linux/cec.h
+  HDRINST usr/include/linux/auto_fs4.h
+  HDRINST usr/include/linux/batman_adv.h
+  HDRINST usr/include/linux/virtio_ring.h
+  HDRINST usr/include/linux/sonypi.h
+  HDRINST usr/include/linux/ipv6_route.h
+  HDRINST usr/include/linux/agpgart.h
+  HDRINST usr/include/linux/v4l2-dv-timings.h
+  HDRINST usr/include/linux/serial_core.h
+  HDRINST usr/include/linux/comedi.h
+  HDRINST usr/include/linux/audit.h
+  HDRINST usr/include/linux/icmpv6.h
+  HDRINST usr/include/linux/ivtvfb.h
+  HDRINST usr/include/linux/kvm.h
+  HDRINST usr/include/linux/gpib.h
+  HDRINST usr/include/linux/capability.h
+  HDRINST usr/include/linux/if_alg.h
+  HDRINST usr/include/linux/major.h
+  HDRINST usr/include/linux/io_uring/bpf_filter.h
+  HDRINST usr/include/linux/io_uring/query.h
+  HDRINST usr/include/linux/io_uring/mock_file.h
+  HDRINST usr/include/linux/io_uring/zcrx.h
+  HDRINST usr/include/linux/hsi/hsi_char.h
+  HDRINST usr/include/linux/hsi/cs-protocol.h
+  HDRINST usr/include/linux/pktcdvd.h
+  HDRINST usr/include/linux/ip6_tunnel.h
+  HDRINST usr/include/linux/usbip.h
+  HDRINST usr/include/linux/cyclades.h
+  HDRINST usr/include/linux/omap3isp.h
+  HDRINST usr/include/linux/limits.h
+  HDRINST usr/include/linux/vdpa.h
+  HDRINST usr/include/linux/cciss_ioctl.h
+  HDRINST usr/include/linux/vhost.h
+  HDRINST usr/include/linux/bcm933xx_hcs.h
+  HDRINST usr/include/linux/i2c-dev.h
+  HDRINST usr/include/linux/thp7312.h
+  HDRINST usr/include/linux/wait.h
+  HDRINST usr/include/linux/coff.h
+  HDRINST usr/include/linux/rpmsg.h
+  HDRINST usr/include/linux/dqblk_xfs.h
+  HDRINST usr/include/linux/resource.h
+  HDRINST usr/include/linux/virtio_mmio.h
+  HDRINST usr/include/linux/snmp.h
+  HDRINST usr/include/linux/unix_diag.h
+  HDRINST usr/include/linux/virtio_can.h
+  HDRINST usr/include/linux/btf.h
+  HDRINST usr/include/linux/smc.h
+  HDRINST usr/include/linux/gtp.h
+  HDRINST usr/include/linux/bpf.h
+  HDRINST usr/include/linux/errno.h
+  HDRINST usr/include/linux/cxl_mem.h
+  HDRINST usr/include/linux/blktrace_api.h
+  HDRINST usr/include/linux/qnx4_fs.h
+  HDRINST usr/include/linux/cdrom.h
+  HDRINST usr/include/linux/rds.h
+  HDRINST usr/include/linux/fadvise.h
+  HDRINST usr/include/linux/stddef.h
+  HDRINST usr/include/linux/ip_vs.h
+  HDRINST usr/include/linux/if_tunnel.h
+  HDRINST usr/include/linux/virtio_bt.h
+  HDRINST usr/include/linux/surface_aggregator/dtx.h
+  HDRINST usr/include/linux/surface_aggregator/cdev.h
+  HDRINST usr/include/linux/rseq.h
+  HDRINST usr/include/linux/module.h
+  HDRINST usr/include/linux/aspeed-p2a-ctrl.h
+  HDRINST usr/include/linux/if_team.h
+  HDRINST usr/include/linux/lwtunnel.h
+  HDRINST usr/include/linux/kfd_sysfs.h
+  HDRINST usr/include/linux/user_events.h
+  HDRINST usr/include/linux/sock_diag.h
+  HDRINST usr/include/linux/atalk.h
+  HDRINST usr/include/linux/vtpm_proxy.h
+  HDRINST usr/include/linux/pg.h
+  HDRINST usr/include/linux/nfs2.h
+  HDRINST usr/include/linux/tty.h
+  HDRINST usr/include/linux/pps.h
+  HDRINST usr/include/linux/if_vlan.h
+  HDRINST usr/include/linux/pci.h
+  HDRINST usr/include/linux/msdos_fs.h
+  HDRINST usr/include/linux/io_uring.h
+  HDRINST usr/include/linux/vmcore.h
+  HDRINST usr/include/linux/elf.h
+  HDRINST usr/include/linux/android/binder.h
+  HDRINST usr/include/linux/android/binder_netlink.h
+  HDRINST usr/include/linux/android/binderfs.h
+  HDRINST usr/include/linux/xilinx-v4l2-controls.h
+  HDRINST usr/include/linux/blk-crypto.h
+  HDRINST usr/include/linux/atmdev.h
+  HDRINST usr/include/linux/xfrm.h
+  HDRINST usr/include/linux/nfc.h
+  HDRINST usr/include/linux/netlink.h
+  HDRINST usr/include/linux/inet_diag.h
+  HDRINST usr/include/linux/if_ether.h
+  HDRINST usr/include/linux/i2c.h
+  HDRINST usr/include/linux/virtio_snd.h
+  HDRINST usr/include/linux/mei.h
+  HDRINST usr/include/linux/sched/types.h
+  HDRINST usr/include/linux/if_eql.h
+  HDRINST usr/include/misc/fastrpc.h
+  HDRINST usr/include/misc/amd-apml.h
+  HDRINST usr/include/misc/pvpanic.h
+  HDRINST usr/include/misc/xilinx_sdfec.h
+  HDRINST usr/include/misc/mrvl_cn10k_dpi.h
+  HDRINST usr/include/misc/uacce/hisi_qm.h
+  HDRINST usr/include/misc/uacce/uacce.h
+  HDRINST usr/include/misc/ocxl.h
+  HDRINST usr/include/mtd/mtd-abi.h
+  HDRINST usr/include/mtd/inftl-user.h
+  HDRINST usr/include/mtd/mtd-user.h
+  HDRINST usr/include/mtd/ubi-user.h
+  HDRINST usr/include/mtd/nftl-user.h
+  HDRINST usr/include/rdma/rdma_user_rxe.h
+  HDRINST usr/include/rdma/erdma-abi.h
+  HDRINST usr/include/rdma/efa-abi.h
+  HDRINST usr/include/rdma/mlx5-abi.h
+  HDRINST usr/include/rdma/mlx5_user_ioctl_verbs.h
+  HDRINST usr/include/rdma/irdma-abi.h
+  HDRINST usr/include/rdma/bnxt_re-abi.h
+  HDRINST usr/include/rdma/qedr-abi.h
+  HDRINST usr/include/rdma/rdma_netlink.h
+  HDRINST usr/include/rdma/mlx5_user_ioctl_cmds.h
+  HDRINST usr/include/rdma/rdma_user_ioctl_cmds.h
+  HDRINST usr/include/rdma/ib_user_verbs.h
+  HDRINST usr/include/rdma/cxgb4-abi.h
+  HDRINST usr/include/rdma/mthca-abi.h
+  HDRINST usr/include/rdma/vmw_pvrdma-abi.h
+  HDRINST usr/include/rdma/ib_user_sa.h
+  HDRINST usr/include/rdma/rvt-abi.h
+  HDRINST usr/include/rdma/hns-abi.h
+  HDRINST usr/include/rdma/ib_user_mad.h
+  HDRINST usr/include/rdma/ocrdma-abi.h
+  HDRINST usr/include/rdma/ib_user_ioctl_verbs.h
+  HDRINST usr/include/rdma/ionic-abi.h
+  HDRINST usr/include/rdma/ib_user_ioctl_cmds.h
+  HDRINST usr/include/rdma/siw-abi.h
+  HDRINST usr/include/rdma/hfi/hfi1_ioctl.h
+  HDRINST usr/include/rdma/hfi/hfi1_user.h
+  HDRINST usr/include/rdma/rdma_user_ioctl.h
+  HDRINST usr/include/rdma/rdma_user_cm.h
+  HDRINST usr/include/rdma/mana-abi.h
+  HDRINST usr/include/rdma/mlx4-abi.h
+  HDRINST usr/include/regulator/regulator.h
+  HDRINST usr/include/scsi/scsi_netlink.h
+  HDRINST usr/include/scsi/scsi_bsg_fc.h
+  HDRINST usr/include/scsi/scsi_netlink_fc.h
+  HDRINST usr/include/scsi/fc/fc_els.h
+  HDRINST usr/include/scsi/fc/fc_ns.h
+  HDRINST usr/include/scsi/fc/fc_gs.h
+  HDRINST usr/include/scsi/fc/fc_fs.h
+  HDRINST usr/include/scsi/scsi_bsg_ufs.h
+  HDRINST usr/include/scsi/scsi_bsg_mpi3mr.h
+  HDRINST usr/include/sound/sb16_csp.h
+  HDRINST usr/include/sound/hdspm.h
+  HDRINST usr/include/sound/usb_stream.h
+  HDRINST usr/include/sound/tlv.h
+  HDRINST usr/include/sound/asequencer.h
+  HDRINST usr/include/sound/emu10k1.h
+  HDRINST usr/include/sound/fcp.h
+  HDRINST usr/include/sound/compress_params.h
+  HDRINST usr/include/sound/asoc.h
+  HDRINST usr/include/sound/sof/header.h
+  HDRINST usr/include/sound/sof/fw.h
+  HDRINST usr/include/sound/sof/abi.h
+  HDRINST usr/include/sound/sof/tokens.h
+  HDRINST usr/include/sound/scarlett2.h
+  HDRINST usr/include/sound/asound.h
+  HDRINST usr/include/sound/compress_offload.h
+  HDRINST usr/include/sound/hdsp.h
+  HDRINST usr/include/sound/sfnt_info.h
+  HDRINST usr/include/sound/asound_fm.h
+  HDRINST usr/include/sound/snd_ar_tokens.h
+  HDRINST usr/include/sound/intel/avs/tokens.h
+  HDRINST usr/include/sound/firewire.h
+  HDRINST usr/include/video/edid.h
+  HDRINST usr/include/video/sisfb.h
+  HDRINST usr/include/video/uvesafb.h
+  HDRINST usr/include/xen/gntalloc.h
+  HDRINST usr/include/xen/evtchn.h
+  HDRINST usr/include/xen/privcmd.h
+  HDRINST usr/include/xen/gntdev.h
+  HDRINST usr/include/linux/version.h
+  HDRINST usr/include/asm/byteorder.h
+  HDRINST usr/include/asm/sigcontext.h
+  HDRINST usr/include/asm/perf_regs.h
+  HDRINST usr/include/asm/setup.h
+  HDRINST usr/include/asm/mman.h
+  HDRINST usr/include/asm/param.h
+  HDRINST usr/include/asm/bpf_perf_event.h
+  HDRINST usr/include/asm/ptrace.h
+  HDRINST usr/include/asm/bitsperlong.h
+  HDRINST usr/include/asm/signal.h
+  HDRINST usr/include/asm/statfs.h
+  HDRINST usr/include/asm/ucontext.h
+  HDRINST usr/include/asm/sve_context.h
+  HDRINST usr/include/asm/unistd.h
+  HDRINST usr/include/asm/auxvec.h
+  HDRINST usr/include/asm/fcntl.h
+  HDRINST usr/include/asm/posix_types.h
+  HDRINST usr/include/asm/kvm.h
+  HDRINST usr/include/asm/hwcap.h
+  HDRINST usr/include/asm/termios.h
+  HDRINST usr/include/asm/ioctl.h
+  HDRINST usr/include/asm/swab.h
+  HDRINST usr/include/asm/stat.h
+  HDRINST usr/include/asm/sockios.h
+  HDRINST usr/include/asm/termbits.h
+  HDRINST usr/include/asm/msgbuf.h
+  HDRINST usr/include/asm/siginfo.h
+  HDRINST usr/include/asm/sembuf.h
+  HDRINST usr/include/asm/ioctls.h
+  HDRINST usr/include/asm/kvm_para.h
+  HDRINST usr/include/asm/types.h
+  HDRINST usr/include/asm/unistd_64.h
+  HDRINST usr/include/asm/socket.h
+  HDRINST usr/include/asm/shmbuf.h
+  HDRINST usr/include/asm/poll.h
+  HDRINST usr/include/asm/resource.h
+  HDRINST usr/include/asm/errno.h
+  HDRINST usr/include/asm/ipcbuf.h
+  INSTALL /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7/user_headers/include
+make[4]: Leaving directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7'
+grep '=[ym]' /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7/.config.set | LC_ALL=C sort | /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/staging_dir/host/bin/mkhash md5 > /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7/.vermagic
+touch /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7/.configured
+export MAKEFLAGS= ;make -C /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7 KCFLAGS="-fmacro-prefix-map=/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/staging_dir/target-aarch64_cortex-a53_musl=staging_dir/target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-15.3.0_musl=staging_dir/toolchain-aarch64_cortex-a53_gcc-15.3.0_musl -fno-caller-saves " KAFLAGS="-fmacro-prefix-map=/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/staging_dir/target-aarch64_cortex-a53_musl=staging_dir/target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-15.3.0_musl=staging_dir/toolchain-aarch64_cortex-a53_gcc-15.3.0_musl" HOSTCFLAGS="-O2 -I/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/staging_dir/host/include -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Thu Dec 17 18:56:32 2026" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/staging_dir/host/lib" CONFIG_SHELL="bash" V=''  cmd_syscalls=  CC="aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=7.4-rc7 scripts_dtc
+make[4]: Entering directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7'
+  SYNC    include/config/auto.conf.cmd
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTCC  scripts/kconfig/confdata.o
+  HOSTCC  scripts/kconfig/expr.o
+  LEX     scripts/kconfig/lexer.lex.c
+  YACC    scripts/kconfig/parser.tab.[ch]
+  HOSTCC  scripts/kconfig/lexer.lex.o
+  HOSTCC  scripts/kconfig/menu.o
+  HOSTCC  scripts/kconfig/parser.tab.o
+  HOSTCC  scripts/kconfig/preprocess.o
+  HOSTCC  scripts/kconfig/symbol.o
+  HOSTCC  scripts/kconfig/util.o
+  HOSTLD  scripts/kconfig/conf
+.config:4743:warning: symbol value 'm' invalid for NETFILTER_NETLINK
+.config:9283:warning: override: reassigning to symbol BLK_DEV_INITRD
+.config:9284:warning: override: reassigning to symbol RD_GZIP
+.config:9285:warning: override: reassigning to symbol RD_BZIP2
+.config:9286:warning: override: reassigning to symbol RD_LZMA
+.config:9287:warning: override: reassigning to symbol RD_LZO
+.config:9288:warning: override: reassigning to symbol RD_XZ
+.config:9289:warning: override: reassigning to symbol RD_LZ4
+.config:9290:warning: override: reassigning to symbol RD_ZSTD
+*
+* Restart config...
+*
+*
+* Platform selection
+*
+Actions Semi Platforms (ARCH_ACTIONS) [N/y/?] n
+Airoha SoC Support (ARCH_AIROHA) [N/y/?] n
+Allwinner sunxi 64-bit SoC Family (ARCH_SUNXI) [N/y/?] n
+Annapurna Labs Alpine platform (ARCH_ALPINE) [N/y/?] n
+Apple Silicon SoC family (ARCH_APPLE) [N/y/?] n
+Aspeed SoC family (ARCH_ASPEED) [N/y/?] n
+Axiado SoC Family (ARCH_AXIADO) [N/y/?] n
+Marvell Berlin SoC Family (ARCH_BERLIN) [N/y/?] n
+Bitmain SoC Platforms (ARCH_BITMAIN) [N/y/?] n
+Blaize SoC Platforms (ARCH_BLAIZE) [N/y/?] n
+Black Sesame Technologies SoC Family (ARCH_BST) [N/y/?] n
+Cixtech SoC family (ARCH_CIX) [N/y/?] n
+Samsung Exynos SoC family (ARCH_EXYNOS) [N/y/?] n
+Google-Designed SoC family (ARCH_GOOGLE) [N/y/?] (NEW) 
+Texas Instruments Inc. K3 multicore SoC architecture (ARCH_K3) [N/y/?] n
+LG Electronics LG1K SoC Family (ARCH_LG1K) [N/y/?] n
+Hisilicon SoC Family (ARCH_HISI) [N/y/?] n
+Keem Bay SoC (ARCH_KEEMBAY) [N/y/?] n
+MediaTek SoC Family (ARCH_MEDIATEK) [Y/n/?] y
+Amlogic Platforms (ARCH_MESON) [N/y/?] n
+Marvell MMP SoC Family (ARCH_MMP) [N/y/?] n
+Marvell EBU SoC Family (ARCH_MVEBU) [N/y/?] n
+Nuvoton MA35 Architecture (ARCH_MA35) [N/y/?] n
+Nuvoton NPCM Architecture (ARCH_NPCM) [N/y/?] n
+AMD Pensando Platforms (ARCH_PENSANDO) [N/y/?] n
+Qualcomm Platforms (ARCH_QCOM) [N/y/?] n
+Realtek Platforms (ARCH_REALTEK) [N/y/?] n
+Renesas SoC Platforms (ARCH_RENESAS) [N/y/?] n
+Rockchip Platforms (ARCH_ROCKCHIP) [N/y/?] n
+AMD Seattle SoC Family (ARCH_SEATTLE) [N/y/?] n
+Intel's SoCFPGA ARMv8 Families (ARCH_INTEL_SOCFPGA) [N/y/?] n
+Sophgo SoCs (ARCH_SOPHGO) [N/y/?] n
+STMicroelectronics STM32 SoC Family (ARCH_STM32) [N/y/?] n
+Socionext SynQuacer SoC Family (ARCH_SYNQUACER) [N/y/?] n
+NVIDIA Tegra SoC Family (ARCH_TEGRA) [N/y/?] n
+Spreadtrum SoC platform (ARCH_SPRD) [N/y/?] n
+Cavium Inc. Thunder SoC Family (ARCH_THUNDER) [N/y/?] n
+Cavium ThunderX2 Server Processors (ARCH_THUNDER2) [N/y/?] n
+Socionext UniPhier SoC Family (ARCH_UNIPHIER) [N/y/?] n
+ARM Ltd Platforms (ARCH_VEXPRESS) [N/y/?] n
+Toshiba Visconti SoC Family (ARCH_VISCONTI) [N/y/?] n
+AppliedMicro X-Gene SOC Family (ARCH_XGENE) [N/y/?] n
+Xilinx ZynqMP Family (ARCH_ZYNQMP) [N/y/?] n
+*
+* Memory Management options
+*
+Page allocator randomization (SHUFFLE_PAGE_ALLOCATOR) [N/y/?] n
+Disable heap randomization (COMPAT_BRK) [N/y/?] n
+Allow for memory compaction (COMPACTION) [Y/n/?] y
+Free page reporting (PAGE_REPORTING) [N/y/?] n
+Maximum scale factor of PCP (Per-CPU pageset) batch allocate/free (PCP_BATCH_SCALE_MAX) [5] 5
+Enable KSM for page merging (KSM) [N/y/?] n
+Low address space to protect from user allocation (DEFAULT_MMAP_MIN_ADDR) [4096] 4096
+Enable recovery from hardware memory errors (MEMORY_FAILURE) [N/y/?] n
+Contiguous Memory Allocator (CMA) [N/y/?] n
+Page Block Order Upper Limit (PAGE_BLOCK_MAX_ORDER) [10] 10
+Defer initialisation of struct pages to kthreads (DEFERRED_STRUCT_PAGE_INIT) [N/y/?] n
+Enable idle page tracking (IDLE_PAGE_TRACKING) [N/y/?] n
+Support DMA zone (ZONE_DMA) [Y/n/?] y
+Support DMA32 zone (ZONE_DMA32) [Y/n/?] y
+Enable VM event counters for /proc/vmstat (VM_EVENT_COUNTERS) [Y/?] y
+Collect percpu memory statistics (PERCPU_STATS) [N/y/?] n
+Enable infrastructure for get_user_pages()-related unit tests and benchmarks (GUP_TEST) [N/y/?] n
+Enable a module to run time tests on dma_pool (DMAPOOL_TEST) [N/m/y/?] n
+Enable memfd_create() system call (MEMFD_CREATE) [Y/?] y
+Enable memfd_secret() system call (SECRETMEM) [N/y/?] n
+Anonymous VMA name support (ANON_VMA_NAME) [N/y/?] n
+Multi-Gen LRU (LRU_GEN) [Y/n/?] y
+  Enable by default (LRU_GEN_ENABLED) [Y/n/?] y
+  Full stats for debugging (LRU_GEN_STATS) [N/y/?] n
+Warn on W+X mappings at boot (CHECK_WX) [Y/n/?] (NEW) 
+*
+* TCP: advanced congestion control
+*
+TCP: advanced congestion control (TCP_CONG_ADVANCED) [Y/n/?] y
+  Binary Increase Congestion (BIC) control (TCP_CONG_BIC) [N/m/y/?] n
+  CUBIC TCP (TCP_CONG_CUBIC) [Y/n/m/?] y
+  TCP Westwood+ (TCP_CONG_WESTWOOD) [N/m/y/?] n
+  H-TCP (TCP_CONG_HTCP) [N/m/y/?] n
+  High Speed TCP (TCP_CONG_HSTCP) [N/m/y/?] n
+  TCP-Hybla congestion control algorithm (TCP_CONG_HYBLA) [N/m/y/?] n
+  TCP Vegas (TCP_CONG_VEGAS) [N/m/y/?] n
+  TCP NV (TCP_CONG_NV) [N/m/y/?] n
+  Scalable TCP (TCP_CONG_SCALABLE) [N/m/y/?] n
+  TCP Low Priority (TCP_CONG_LP) [N/m/y/?] n
+  TCP Veno (TCP_CONG_VENO) [N/m/y/?] n
+  YeAH TCP (TCP_CONG_YEAH) [N/m/y/?] n
+  TCP Illinois (TCP_CONG_ILLINOIS) [N/m/y/?] n
+  DataCenter TCP (DCTCP) (TCP_CONG_DCTCP) [N/m/y/?] n
+  CAIA Delay-Gradient (CDG) (TCP_CONG_CDG) [N/m/y/?] n
+  ROCCET TCP (TCP_CONG_ROCCET) [N/m/y/?] (NEW) 
+  BBR TCP (TCP_CONG_BBR) [N/m/y/?] n
+  Default TCP congestion control
+  > 1. Cubic (DEFAULT_CUBIC)
+    2. Reno (DEFAULT_RENO)
+  choice[1-2?]: 1
+*
+* Distributed Switch Architecture
+*
+Distributed Switch Architecture (NET_DSA) [Y/n/m/?] y
+  No-op tag driver (NET_DSA_TAG_NONE) [N/m/y/?] n
+  Tag driver for Atheros AR9331 SoC with built-in switch (NET_DSA_TAG_AR9331) [N/m/y/?] n
+  Tag driver for Broadcom switches using in-frame headers (NET_DSA_TAG_BRCM) [N/m/y/?] n
+  Tag driver for BCM63xx legacy switches using in-frame headers (NET_DSA_TAG_BRCM_LEGACY) [N/m/y/?] n
+  Tag driver for BCM53xx legacy switches using in-frame headers (NET_DSA_TAG_BRCM_LEGACY_FCS) [N/m/y/?] n
+  Tag driver for Broadcom switches using prepended headers (NET_DSA_TAG_BRCM_PREPEND) [N/m/y/?] n
+  Tag driver for Hirschmann Hellcreek TSN switches (NET_DSA_TAG_HELLCREEK) [N/m/y/?] n
+  Tag driver for Lantiq / Intel GSWIP switches (NET_DSA_TAG_GSWIP) [N/m/y/?] n
+  Tag driver for Marvell switches using DSA headers (NET_DSA_TAG_DSA) [N/m/y/?] n
+  Tag driver for Marvell switches using EtherType DSA headers (NET_DSA_TAG_EDSA) [N/m/y/?] n
+  Tag driver for the MT7628 embedded switch (NET_DSA_TAG_MT7628) [N/m/y/?] n
+  Tag driver for Mediatek switches (NET_DSA_TAG_MTK) [Y/?] y
+  Tag driver for MaxLinear MxL862xx switches (NET_DSA_TAG_MXL_862XX) [N/m/y/?] n
+  Tag driver for MaxLinear MxL862xx switches, using VLAN (NET_DSA_TAG_MXL_862XX_8021Q) [N/m/y/?] n
+  Tag driver for MaxLinear GSW1xx switches (NET_DSA_TAG_MXL_GSW1XX) [N/m/y/?] n
+  Tag driver for Micrel KS8995 switch (NET_DSA_TAG_KS8995) [N/m/y/?] (NEW) 
+  Tag driver for Microchip 8795/937x/9477/9893 families of switches (NET_DSA_TAG_KSZ) [N/m/y/?] n
+  Tag driver for NXP NETC switches (NET_DSA_TAG_NETC) [N/m/y/?] n
+  Tag driver for Ocelot family of switches, using NPI port (NET_DSA_TAG_OCELOT) [N/m/y/?] n
+  Tag driver for Ocelot family of switches, using VLAN (NET_DSA_TAG_OCELOT_8021Q) [N/m/y/?] n
+  Tag driver for Qualcomm Atheros QCA8K switches (NET_DSA_TAG_QCA) [N/m/y/?] n
+  Tag driver for Realtek 4 byte protocol A tags (NET_DSA_TAG_RTL4_A) [N/m/y/?] n
+  Tag driver for Realtek 8 byte protocol 4 tags (NET_DSA_TAG_RTL8_4) [N/m/y/?] n
+  Tag driver for Renesas RZ/N1 A5PSW switch (NET_DSA_TAG_RZN1_A5PSW) [N/m/y/?] n
+  Tag driver for SMSC/Microchip LAN9303 family of switches (NET_DSA_TAG_LAN9303) [N/m/y/?] n
+  Tag driver for NXP SJA1105 switches (NET_DSA_TAG_SJA1105) [N/m/y/?] n
+  Tag driver for switches using a trailer tag (NET_DSA_TAG_TRAILER) [N/m/y/?] n
+  Tag driver for Microchip/Vitesse VSC73xx family of switches, using VLAN (NET_DSA_TAG_VSC73XX_8021Q) [N/m/y/?] n
+  Tag driver for XRS700x switches (NET_DSA_TAG_XRS700X) [N/m/y/?] n
+  Tag driver for Motorcomm YT921x switches (NET_DSA_TAG_YT921X) [Y/n/m/?] y
+*
+* Firmware Drivers
+*
+ARM Software Delegated Exception Interface (SDEI) (ARM_SDE_INTERFACE) [N/y/?] n
+Add firmware-provided memory map to sysfs (FIRMWARE_MEMMAP) [N/y/?] n
+QEMU fw_cfg device support in sysfs (FW_CFG_SYSFS) [N/m/y/?] n
+Arm Firmware Framework for Armv8-A (ARM_FFA_TRANSPORT) [N/m/y/?] n
+Realm Management Interface (RMI) Support (ARM_RMM_RMI) [N/y/?] (NEW) 
+Realm Service Interface (RSI) Support (ARM_RMM_RSI) [N/y/?] n
+SoC bus device for the ARM SMCCC SOC_ID (ARM_SMCCC_SOC_ID) [N/y/?] n
+*
+* Ethernet driver support
+*
+Ethernet driver support (ETHERNET) [Y/n/?] y
+  3Com devices (NET_VENDOR_3COM) [Y/n/?] y
+    3c590/3c900 series (592/595/597) "Vortex/Boomerang" support (VORTEX) [N/m/y/?] n
+    3cr990 series "Typhoon" support (TYPHOON) [N/m/y/?] n
+  Adaptec devices (NET_VENDOR_ADAPTEC) [Y/n/?] y
+    Adaptec Starfire/DuraLAN support (ADAPTEC_STARFIRE) [N/m/y/?] n
+  Agere devices (NET_VENDOR_AGERE) [Y/n/?] y
+    Agere ET-1310 Gigabit Ethernet support (ET131X) [N/m/y/?] n
+  Alacritech devices (NET_VENDOR_ALACRITECH) [Y/n/?] y
+    Alacritech Slicoss support (SLICOSS) [N/m/y/?] n
+  Alibaba Devices (NET_VENDOR_ALIBABA) [Y/n/?] y
+    Alibaba Elastic Ethernet Adapter support (ALIBABA_EEA) [N/m/y/?] n
+  Altera Triple-Speed Ethernet MAC support (ALTERA_TSE) [N/m/y/?] n
+  Amazon Devices (NET_VENDOR_AMAZON) [Y/n/?] y
+    Elastic Network Adapter (ENA) support (ENA_ETHERNET) [N/m/y/?] n
+  AMD devices (NET_VENDOR_AMD) [Y/n/?] y
+    AMD 8111 (new PCI LANCE) support (AMD8111_ETH) [N/m/y/?] n
+    AMD PCnet32 PCI support (PCNET32) [N/m/y/?] n
+    AMD 10GbE Ethernet driver (AMD_XGBE) [N/m/y/?] n
+    AMD/Pensando Data Systems Core Device Support (PDS_CORE) [N/m/y/?] n
+  aQuantia devices (NET_VENDOR_AQUANTIA) [Y/n/?] y
+    aQuantia AQtion(tm) Support (AQTION) [N/m/y/?] n
+  ARC devices (NET_VENDOR_ARC) [Y/n/?] y
+  Asix devices (NET_VENDOR_ASIX) [N/y/?] n
+  Atheros devices (NET_VENDOR_ATHEROS) [Y/n/?] y
+    Atheros L2 Fast Ethernet support (ATL2) [N/m/y/?] n
+    Atheros/Attansic L1 Gigabit Ethernet support (ATL1) [N/m/y/?] n
+    Atheros L1E Gigabit Ethernet support (ATL1E) [N/m/y/?] n
+    Atheros L1C Gigabit Ethernet support (ATL1C) [N/m/y/?] n
+    Qualcomm Atheros AR816x/AR817x support (ALX) [N/m/y/?] n
+  Broadcom devices (NET_VENDOR_BROADCOM) [Y/n/?] y
+    Broadcom 440x/47xx ethernet support (B44) [N/m/y/?] n
+    Broadcom GENET internal MAC support (BCMGENET) [N/m/y/?] n
+    QLogic bnx2 support (BNX2) [N/m/y/?] n
+    QLogic CNIC support (CNIC) [N/m/y/?] n
+    Broadcom Tigon3 support (TIGON3) [N/m/y/?] n
+    Broadcom NetXtremeII 10Gb support (BNX2X) [N/m/y/?] n
+    Broadcom SYSTEMPORT internal MAC support (SYSTEMPORT) [N/m/y/?] n
+    Broadcom NetXtreme-C/E support (BNXT) [N/m/y/?] n
+    Broadcom ThorUltra Ethernet device support (BNGE) [N/m/y/?] n
+  Cadence devices (NET_VENDOR_CADENCE) [Y/n/?] y
+    Cadence MACB/GEM support (MACB) [N/m/y/?] n
+  Cavium ethernet drivers (NET_VENDOR_CAVIUM) [Y/n/?] y
+    Thunder Physical function driver (THUNDER_NIC_PF) [N/m/y/?] n
+    Thunder Virtual function driver (THUNDER_NIC_VF) [N/m/y/?] n
+    Thunder MAC interface driver (BGX) (THUNDER_NIC_BGX) [N/m/y/?] n
+    Thunder MAC interface driver (RGX) (THUNDER_NIC_RGX) [N/m/y/?] n
+    Cavium LiquidIO support (LIQUIDIO) [N/m/y/?] n
+    Cavium LiquidIO VF support (LIQUIDIO_VF) [N/m/y/?] n
+  Chelsio devices (NET_VENDOR_CHELSIO) [Y/n/?] y
+    Chelsio 10Gb Ethernet support (CHELSIO_T1) [N/m/y/?] n
+    Chelsio Communications T3 10Gb Ethernet support (CHELSIO_T3) [N/m/y/?] n
+    Chelsio Communications T4/T5/T6 Ethernet support (CHELSIO_T4) [N/m/y/?] n
+    Chelsio Communications T4/T5/T6 Virtual Function Ethernet support (CHELSIO_T4VF) [N/m/y/?] n
+  Cisco devices (NET_VENDOR_CISCO) [Y/n/?] y
+    Cisco VIC Ethernet NIC Support (ENIC) [N/m/y/?] n
+  Cortina Gemini devices (NET_VENDOR_CORTINA) [Y/n/?] y
+    Gemini Gigabit Ethernet support (GEMINI_ETHERNET) [N/m/y/?] n
+  Davicom devices (NET_VENDOR_DAVICOM) [Y/n/?] y
+    DM9051 SPI support (DM9051) [N/m/y/?] n
+  Digital Equipment devices (NET_VENDOR_DEC) [Y/n/?] y
+    DEC - Tulip devices (NET_TULIP) [N/y/?] n
+  D-Link devices (NET_VENDOR_DLINK) [Y/n/?] y
+    DL2000/TC902x/IP1000A-based Gigabit Ethernet support (DL2K) [N/m/y/?] n
+    Sundance Alta support (SUNDANCE) [N/m/y/?] n
+  Emulex devices (NET_VENDOR_EMULEX) [Y/n/?] y
+    ServerEngines' 10Gbps NIC - BladeEngine (BE2NET) [N/m/y/?] n
+  Engleder devices (NET_VENDOR_ENGLEDER) [N/y/?] n
+  EZchip devices (NET_VENDOR_EZCHIP) [Y/n/?] y
+    EZchip NPS management enet support (EZCHIP_NPS_MANAGEMENT_ENET) [N/m/y/?] n
+  Fungible devices (NET_VENDOR_FUNGIBLE) [N/y/?] n
+  Google Devices (NET_VENDOR_GOOGLE) [Y/n/?] y
+    Google Virtual NIC (gVNIC) support (GVE) [N/m/y/?] n
+  Hisilicon devices (NET_VENDOR_HISILICON) [Y/n/?] y
+    Hisilicon HIX5HD2 Family Network Device Support (HIX5HD2_GMAC) [N/m/y/?] n
+    Hisilicon Fast Ethernet MAC device support (HISI_FEMAC) [N/m/y/?] n
+    HISILICON P04 Ethernet support (HIP04_ETH) [N/m/y/?] n
+    Hisilicon HNS DSAF device Support (HNS_DSAF) [N/m/y/?] n
+    Hisilicon HNS Ethernet Device Support (HNS_ENET) [N/m/y/?] n
+    Hisilicon Network Subsystem Support HNS3 (Framework) (HNS3) [N/m/y/?] n
+    Hisilicon BMC Gigabit Ethernet Device Support (HIBMCGE) [N/m/y/?] n
+  Huawei devices (NET_VENDOR_HUAWEI) [Y/n/?] y
+    Huawei Intelligent PCIE Network Interface Card (HINIC) [N/m/y/?] n
+    Huawei 3rd generation network adapters (HINIC3) support (HINIC3) [N/m/y/?] n
+  Intel (82586/82593/82596) devices (NET_VENDOR_I825XX) [Y/n/?] y
+  Intel devices (NET_VENDOR_INTEL) [Y/n/?] y
+    Intel(R) PRO/100+ support (E100) [N/m/y/?] n
+    Intel(R) PRO/1000 Gigabit Ethernet support (E1000) [N/m/y/?] n
+    Intel(R) PRO/1000 PCI-Express Gigabit Ethernet support (E1000E) [N/m/y/?] n
+    Intel(R) 82575/82576 PCI-Express Gigabit Ethernet support (IGB) [N/m/y/?] n
+    Intel(R) 82576 Virtual Function Ethernet support (IGBVF) [N/m/y/?] n
+    Intel(R) 10GbE PCI Express adapters support (IXGBE) [N/m/y/?] n
+    Intel(R) 10GbE PCI Express Virtual Function Ethernet support (IXGBEVF) [N/m/y/?] n
+    Intel(R) Ethernet Controller XL710 Family support (I40E) [N/m/y/?] n
+    Intel(R) Ethernet Adaptive Virtual Function support (I40EVF) [N/m/y/?] n
+    Intel(R) Ethernet Connection E800 Series Support (ICE) [N/m/y/?] n
+    Intel(R) FM10000 Ethernet Switch Host Interface Support (FM10K) [N/m/y/?] n
+    Intel(R) Ethernet Controller I225-LM/I225-V support (IGC) [N/m/y/?] n
+    Intel(R) Infrastructure Data Path Function Support (IDPF) [N/m/y/?] n
+    Intel(R) Control Plane Function Support (IXD) [N/m/y/?] n
+  JMicron(R) PCI-Express Gigabit Ethernet support (JME) [N/m/y/?] n
+  Analog Devices devices (NET_VENDOR_ADI) [Y/n/?] y
+    Analog Devices ADIN1110 MAC-PHY (ADIN1110) [N/m/y/?] n
+    Analog Devices ADIN1140 MAC-PHY (ADIN1140) [N/m/y/?] n
+  LiteX devices (NET_VENDOR_LITEX) [N/y/?] n
+  Marvell devices (NET_VENDOR_MARVELL) [Y/n/?] y
+    Marvell MDIO interface support (MVMDIO) [N/m/y/?] n
+    Marvell Yukon Gigabit Ethernet support (SKGE) [N/m/y/?] n
+    Marvell Yukon 2 support (SKY2) [N/m/y/?] n
+    Marvell OcteonTX2 RVU Admin Function driver (OCTEONTX2_AF) [N/m/y/?] n
+    Marvell OcteonTX2 NIC Physical Function driver (OCTEONTX2_PF) [N/m/y/?] n
+    Marvell Octeon PCI Endpoint NIC Driver (OCTEON_EP) [N/m/y/?] n
+    Marvell Octeon PCI Endpoint NIC VF Driver (OCTEON_EP_VF) [N/m/y/?] n
+    Marvell Prestera Switch ASICs support (PRESTERA) [N/m/y/?] n
+  MediaTek devices (NET_VENDOR_MEDIATEK) [Y/n/?] y
+    MediaTek SoC Gigabit Ethernet support (NET_MEDIATEK_SOC) [Y/n/m/?] y
+    MediaTek STAR Ethernet MAC support (NET_MEDIATEK_STAR_EMAC) [N/m/y/?] n
+  Mellanox devices (NET_VENDOR_MELLANOX) [Y/n/?] y
+    Mellanox Technologies 1/10/40Gbit Ethernet support (MLX4_EN) [N/m/y/?] n
+    Mellanox 5th generation network adapters (ConnectX series) core driver (MLX5_CORE) [N/m/y/?] n
+    Mellanox Technologies Switch ASICs support (MLXSW_CORE) [N/m/y/?] n
+    Mellanox Technologies firmware flash module (MLXFW) [N/m/y/?] n
+  Meta Platforms devices (NET_VENDOR_META) [Y/n/?] y
+    Meta Platforms Host Network Interface (FBNIC) [N/m/y/?] n
+    Meta Platforms Network Interface Controller (MPNIC) [N/m/y/?] (NEW) 
+  Micrel devices (NET_VENDOR_MICREL) [Y/n/?] y
+    Micrel KSZ8841/42 with generic bus interface (KS8842) [N/m/y/?] n
+    Micrel KS8851 SPI (KS8851) [N/m/y/?] n
+    Micrel KS8851 MLL (KS8851_MLL) [N/m/y/?] n
+    Micrel KSZ8841/2 PCI (KSZ884X_PCI) [N/m/y/?] n
+  Microchip devices (NET_VENDOR_MICROCHIP) [Y/n/?] y
+    ENC28J60 support (ENC28J60) [N/m/y/?] n
+    ENCX24J600 support (ENCX24J600) [N/m/y/?] n
+    LAN743x support (LAN743X) [N/m/y/?] n
+    LAN865x support (LAN865X) [N/m/y/?] n
+    Lan966x switch driver (LAN966X_SWITCH) [N/m/y/?] n
+    VCAP (Versatile Content-Aware Processor) library (VCAP) [N/y/?] n
+  Microsemi devices (NET_VENDOR_MICROSEMI) [Y/n/?] y
+    Ocelot switch driver (MSCC_OCELOT_SWITCH) [N/m/y/?] n
+  Microsoft Network Devices (NET_VENDOR_MICROSOFT) [N/y/?] n
+  Mucse devices (NET_VENDOR_MUCSE) [Y/n/?] y
+    Mucse(R) 1GbE PCI Express adapters support (MGBE) [N/m/y/?] n
+  Myricom devices (NET_VENDOR_MYRI) [Y/n/?] y
+    Myricom Myri-10G Ethernet support (MYRI10GE) [N/m/y/?] n
+  Myson MTD-8xx PCI Ethernet support (FEALNX) [N/m/y/?] n
+  National Instruments Devices (NET_VENDOR_NI) [Y/n/?] y
+    National Instruments XGE management enet support (NI_XGE_MANAGEMENT_ENET) [N/m/y/?] n
+  National Semiconductor devices (NET_VENDOR_NATSEMI) [Y/n/?] y
+    National Semiconductor DP8381x series PCI Ethernet support (NATSEMI) [N/m/y/?] n
+    National Semiconductor DP83820 support (NS83820) [N/m/y/?] n
+  Nebula-matrix devices (NET_VENDOR_NEBULA_MATRIX) [N/y/?] n
+  Netronome(R) devices (NET_VENDOR_NETRONOME) [Y/n/?] y
+    Netronome(R) NFP4000/NFP6000 NIC driver (NFP) [N/m/y/?] n
+  National Semiconductor 8390 devices (NET_VENDOR_8390) [Y/n/?] y
+    PCI NE2000 and clones support (see help) (NE2K_PCI) [N/m/y/?] n
+  NVIDIA devices (NET_VENDOR_NVIDIA) [Y/n/?] y
+    nForce Ethernet support (FORCEDETH) [N/m/y/?] n
+  OKI Semiconductor devices (NET_VENDOR_OKI) [Y/n/?] y
+  OpenCores 10/100 Mbps Ethernet MAC support (ETHOC) [N/m/y/?] n
+  Pensando devices (NET_VENDOR_PENSANDO) [Y/n/?] y
+    Pensando Ethernet IONIC Support (IONIC) [N/m/y/?] n
+  QLogic devices (NET_VENDOR_QLOGIC) [Y/n/?] y
+    QLogic QLA3XXX Network Driver Support (QLA3XXX) [N/m/y/?] n
+    QLOGIC QLCNIC 1/10Gb Converged Ethernet NIC Support (QLCNIC) [N/m/y/?] n
+    NetXen Multi port (1/10) Gigabit Ethernet NIC (NETXEN_NIC) [N/m/y/?] n
+    QLogic QED 25/40/100Gb core driver (QED) [N/m/y/?] n
+  QLogic BR-series devices (NET_VENDOR_BROCADE) [Y/n/?] y
+    QLogic BR-series 1010/1020/1860 10Gb Ethernet Driver support (BNA) [N/m/y/?] n
+  Qualcomm devices (NET_VENDOR_QUALCOMM) [Y/n/?] y
+    Qualcomm Atheros QCA7000 SPI support (QCA7000_SPI) [N/m/y/?] n
+    Qualcomm Atheros QCA7000 UART support (QCA7000_UART) [N/m/y/?] n
+    Qualcomm EMAC Gigabit Ethernet support (QCOM_EMAC) [N/m/y/?] n
+  RDC devices (NET_VENDOR_RDC) [Y/n/?] y
+    RDC R6040 Fast Ethernet Adapter support (R6040) [N/m/y/?] n
+  Realtek devices (NET_VENDOR_REALTEK) [Y/n/?] y
+    RealTek RTL-8139 C+ PCI Fast Ethernet Adapter support (8139CP) [N/m/y/?] n
+    RealTek RTL-8129/8130/8139 PCI Fast Ethernet Adapter support (8139TOO) [N/m/y/?] n
+    Realtek 8169/8168/8101/8125 ethernet support (R8169) [N/m/y/?] n
+    Realtek Automotive Switch 9054/9068/9072/9075/9068/9071 PCIe Interface support (RTASE) [N/m/y/?] n
+  Renesas devices (NET_VENDOR_RENESAS) [Y/n/?] y
+  Rocker devices (NET_VENDOR_ROCKER) [Y/n/?] y
+    Rocker switch driver (EXPERIMENTAL) (ROCKER) [N/m/y/?] n
+  Samsung Ethernet devices (NET_VENDOR_SAMSUNG) [Y/n/?] y
+    Samsung 10G/2.5G/1G SXGBE Ethernet driver (SXGBE_ETH) [N/m/y/?] n
+  SEEQ devices (NET_VENDOR_SEEQ) [Y/n/?] y
+  Silan devices (NET_VENDOR_SILAN) [Y/n/?] y
+    Silan SC92031 PCI Fast Ethernet Adapter driver (SC92031) [N/m/y/?] n
+  Silicon Integrated Systems (SiS) devices (NET_VENDOR_SIS) [Y/n/?] y
+    SiS 900/7016 PCI Fast Ethernet Adapter support (SIS900) [N/m/y/?] n
+    SiS190/SiS191 gigabit ethernet support (SIS190) [N/m/y/?] n
+  Solarflare devices (NET_VENDOR_SOLARFLARE) [Y/n/?] y
+    Solarflare SFC9100/EF100-family support (SFC) [N/m/y/?] n
+    Solarflare SFC4000 support (SFC_FALCON) [N/m/y/?] n
+  SMC (SMSC)/Western Digital devices (NET_VENDOR_SMSC) [Y/n/?] y
+    SMC 91C9x/91C1xxx support (SMC91X) [N/m/y/?] n
+    SMC EtherPower II (EPIC100) [N/m/y/?] n
+    SMSC LAN911x/LAN921x families embedded ethernet support (SMSC911X) [N/m/y/?] n
+    SMSC LAN9420 PCI ethernet adapter support (SMSC9420) [N/m/y/?] n
+  Socionext ethernet drivers (NET_VENDOR_SOCIONEXT) [Y/n/?] y
+  STMicroelectronics devices (NET_VENDOR_STMICRO) [Y/n/?] y
+    STMicroelectronics Multi-Gigabit Ethernet driver (STMMAC_ETH) [N/m/y/?] n
+  Sun devices (NET_VENDOR_SUN) [Y/n/?] y
+    Sun Happy Meal 10/100baseT support (HAPPYMEAL) [N/m/y/?] n
+    Sun GEM support (SUNGEM) [N/m/y/?] n
+    Sun Cassini support (CASSINI) [N/m/y/?] n
+    Sun Neptune 10Gbit Ethernet support (NIU) [N/m/y/?] n
+  Synopsys devices (NET_VENDOR_SYNOPSYS) [Y/n/?] y
+    Synopsys DWC Enterprise Ethernet (XLGMAC) driver support (DWC_XLGMAC) [N/m/y/?] n
+  Tehuti devices (NET_VENDOR_TEHUTI) [Y/n/?] y
+    Tehuti Networks 10G Ethernet (TEHUTI) [N/m/y/?] n
+    Tehuti Networks TN40xx 10G Ethernet adapters (TEHUTI_TN40) [N/m/y/?] n
+  Texas Instruments (TI) devices (NET_VENDOR_TI) [Y/n/?] y
+    TI CPSW Phy mode Selection (DEPRECATED) (TI_CPSW_PHY_SEL) [N/y/?] n
+    TI ThunderLAN support (TLAN) [N/m/y/?] n
+  Vertexcom devices (NET_VENDOR_VERTEXCOM) [N/y/?] n
+  VIA devices (NET_VENDOR_VIA) [Y/n/?] y
+    VIA Rhine support (VIA_RHINE) [N/m/y/?] n
+    VIA Velocity support (VIA_VELOCITY) [N/m/y/?] n
+  Wangxun devices (NET_VENDOR_WANGXUN) [N/y/?] n
+  WIZnet devices (NET_VENDOR_WIZNET) [Y/n/?] y
+    WIZnet W5100/W5200/W5500 Ethernet support for SPI mode (WIZNET_W5100) [N/m/y/?] n
+  Xilinx devices (NET_VENDOR_XILINX) [Y/n/?] y
+    Xilinx 10/100 Ethernet Lite support (XILINX_EMACLITE) [N/m/y/?] n
+    Xilinx LL TEMAC (LocalLink Tri-mode Ethernet MAC) driver (XILINX_LL_TEMAC) [N/m/y/?] n
+  ZTE devices (NET_VENDOR_ZTE) [Y/n/?] y
+    ZTE DingHai Ethernet driver (DINGHAI) [N/y/?] n
+*
+* PHY Device support and infrastructure
+*
+PHY Device support and infrastructure (PHYLIB) [Y/?] y
+  Support LED triggers for tracking link state (LED_TRIGGER_PHY) [N/y/?] n
+  MDIO Bus/PHY emulation with fixed speed/link PHYs (FIXED_PHY) [Y/?] y
+  SFP cage support (SFP) [N/m/y/?] n
+  *
+  * Switch configuration API + drivers
+  *
+  Switch configuration API (SWCONFIG) [N/m/y/?] n
+  Driver for ADM6996 switches (ADM6996_PHY) [N/m/y/?] n
+  Driver for Atheros AR8216/8327 switches (AR8216_PHY) [N/m/y/?] n
+  Driver for IC+ IP17xx switches (IP17XX_PHY) [N/m/y/?] n
+  Lantiq XWAY Tantos (PSB6970) Ethernet switch (PSB6970_PHY) [N/m/y/?] n
+  Driver for Realtek RTL8306S switches (RTL8306_PHY) [N/m/y/?] n
+  Driver for the RTL8366 SMI interface (RTL8366_SMI) [N/m/y/?] n
+  *
+  * MII PHY device drivers
+  *
+  Aeonsemi AS21xxx PHYs (AS21XXX_PHY) [N/m/y/?] n
+  Airoha AN8801 Gigabit PHY (AIR_AN8801_PHY) [N/m/y/?] n
+  Airoha EN8811H 2.5 Gigabit PHY (AIR_EN8811H_PHY) [N/m/y/?] n
+  AMD and Altima PHYs (AMD_PHY) [N/m/y/?] n
+  Analog Devices Industrial Ethernet PHYs (ADIN_PHY) [N/m/y/?] n
+  Analog Devices Industrial Ethernet T1L PHYs (ADIN1100_PHY) [N/m/y/?] n
+  Analog Devices ADIN1140 10BASE-T1S PHY (ADIN1140_PHY) [N/m/y/?] n
+  Aquantia PHYs (AQUANTIA_PHY) [N/m/y/?] n
+  Asix PHYs (AX88796B_PHY) [N/m/y/?] n
+  Broadcom 54XX PHYs (BROADCOM_PHY) [N/m/y/?] n
+  Broadcom BCM54140 PHY (BCM54140_PHY) [N/m/y/?] n
+  Broadcom 7xxx SOCs internal PHYs (BCM7XXX_PHY) [N/m/y/?] n
+  Broadcom BCM84881 PHY (BCM84881_PHY) [N/m/y/?] n
+  Broadcom BCM8706 and BCM8727 PHYs (BCM87XX_PHY) [N/m/y/?] n
+  Cicada PHYs (CICADA_PHY) [N/m/y/?] n
+  Cortina EDC CDR 10G Ethernet PHY (CORTINA_PHY) [N/m/y/?] n
+  DAPU Telecom DAP8211R(I) Gigabit Ethernet PHY (DAP8211R_PHY) [N/m/y/?] n
+  Davicom PHYs (DAVICOM_PHY) [N/m/y/?] n
+  ICPlus PHYs (ICPLUS_PHY) [Y/n/m/?] y
+  Intel LXT PHYs (LXT_PHY) [N/m/y/?] n
+  Intel XWAY PHYs (INTEL_XWAY_PHY) [N/m/y/?] n
+  LSI ET1011C PHY (LSI_ET1011C_PHY) [N/m/y/?] n
+  Marvell Alaska PHYs (MARVELL_PHY) [N/m/y/?] n
+  Marvell Alaska 10Gbit PHYs (MARVELL_10G_PHY) [N/m/y/?] n
+  Marvell 88Q2XXX PHY (MARVELL_88Q2XXX_PHY) [N/m/y/?] n
+  Marvell 88X2222 PHY (MARVELL_88X2222_PHY) [N/m/y/?] n
+  Maxlinear Ethernet PHYs (MAXLINEAR_GPHY) [Y/n/m/?] y
+  MaxLinear MXL86110 PHY support (MAXLINEAR_86110_PHY) [N/m/y/?] n
+  MediaTek 2.5Gb Ethernet PHYs (MEDIATEK_2P5GE_PHY) [N/m/y/?] n
+  MediaTek Gigabit Ethernet PHYs (MEDIATEK_GE_PHY) [Y/?] y
+  MediaTek SoC Gigabit Ethernet PHYs (MEDIATEK_GE_SOC_PHY) [Y/n/m/?] y
+  Micrel PHYs (MICREL_PHY) [N/m/y/?] n
+  Microchip 10BASE-T1S Ethernet PHYs (MICROCHIP_T1S_PHY) [N/m/y/?] n
+  Microchip PHYs (MICROCHIP_PHY) [N/m/y/?] n
+  Microchip T1 PHYs (MICROCHIP_T1_PHY) [N/m/y/?] n
+  Microsemi PHYs (MICROSEMI_PHY) [N/m/y/?] n
+  Motorcomm PHYs (MOTORCOMM_PHY) [Y/n/m/?] y
+  National Semiconductor PHYs (NATIONAL_PHY) [N/m/y/?] n
+  NXP 100BASE-TX PHYs (NXP_CBTX_PHY) [N/m/y/?] n
+  NXP C45 TJA11XX PHYs (NXP_C45_TJA11XX_PHY) [N/m/y/?] n
+  NXP TJA11xx PHYs support (NXP_TJA11XX_PHY) [N/m/y/?] n
+  Onsemi 10BASE-T1S Ethernet PHY (NCN26000_PHY) [N/m/y/?] n
+  Qualcomm Atheros AR803X PHYs (AT803X_PHY) [N/m/y/?] n
+  Qualcomm Atheros QCA833x PHYs (QCA83XX_PHY) [N/m/y/?] n
+  Qualcomm QCA808x PHYs (QCA808X_PHY) [N/m/y/?] n
+  Qualcomm QCA807x PHYs (QCA807X_PHY) [N/m/y/?] n
+  Quality Semiconductor PHYs (QSEMI_PHY) [N/m/y/?] n
+  Realtek PHYs (REALTEK_PHY) [Y/n/m/?] y
+    HWMON support for Realtek PHYs (REALTEK_PHY_HWMON) [Y/n/?] y
+  Renesas PHYs (RENESAS_PHY) [N/m/y/?] n
+  Rockchip Ethernet PHYs (ROCKCHIP_PHY) [N/m/y/?] n
+  SMSC PHYs (SMSC_PHY) [N/m/y/?] n
+  STMicroelectronics STe10Xp PHYs (STE10XP) [N/m/y/?] n
+  Teranetics PHYs (TERANETICS_PHY) [N/m/y/?] n
+  Texas Instruments DP83822/825/826 PHYs (DP83822_PHY) [N/m/y/?] n
+  Texas Instruments DP83TC811 PHY (DP83TC811_PHY) [N/m/y/?] n
+  Texas Instruments DP83848 PHY (DP83848_PHY) [N/m/y/?] n
+  Texas Instruments DP83867 Gigabit PHY (DP83867_PHY) [N/m/y/?] n
+  Texas Instruments DP83869 Gigabit PHY (DP83869_PHY) [N/m/y/?] n
+  Texas Instruments DP83TD510 Ethernet 10Base-T1L PHY (DP83TD510_PHY) [N/m/y/?] n
+  Texas Instruments DP83TG720 Ethernet 1000Base-T1 PHY (DP83TG720_PHY) [N/m/y/?] n
+  Vitesse PHYs (VITESSE_PHY) [N/m/y/?] n
+  X-Powers AC200/AC300 Ethernet PHY (XPOWERS_ACX00_PHY) [N/m/y/?] (NEW) 
+  Xilinx GMII2RGMII converter driver (XILINX_GMII2RGMII) [N/m/y/?] n
+*
+* I2C Hardware Bus support
+*
+*
+* PC SMBus host controller drivers
+*
+ALI 1535 (I2C_ALI1535) [N/m/y/?] n
+ALI 1563 (I2C_ALI1563) [N/m/y/?] n
+ALI 15x3 (I2C_ALI15X3) [N/m/y/?] n
+AMD 756/766/768/8111 and nVidia nForce (I2C_AMD756) [N/m/y/?] n
+AMD 8111 (I2C_AMD8111) [N/m/y/?] n
+Intel 82801 (ICH/PCH) (I2C_I801) [N/m/y/?] n
+Intel SCH SMBus 1.0 (I2C_ISCH) [N/m/y/?] n
+Intel PIIX4 and compatible (ATI/AMD/Serverworks/Broadcom/SMSC) (I2C_PIIX4) [N/m/y/?] n
+Nvidia nForce2, nForce3 and nForce4 (I2C_NFORCE2) [N/m/y/?] n
+NVIDIA GPU I2C controller (I2C_NVIDIA_GPU) [N/m/y/?] n
+SiS 5595 (I2C_SIS5595) [N/m/y/?] n
+SiS 630/730/964 (I2C_SIS630) [N/m/y/?] n
+SiS 96x (I2C_SIS96X) [N/m/y/?] n
+VIA VT82C586B (I2C_VIA) [N/m/y/?] n
+VIA VT82C596/82C686/82xx and CX700/VX8xx/VX900 (I2C_VIAPRO) [N/m/y/?] n
+*
+* I2C system bus drivers (mostly embedded / system-on-chip)
+*
+Cadence I2C Controller (I2C_CADENCE) [N/m/y/?] n
+CBUS I2C driver (I2C_CBUS_GPIO) [N/m/y/?] n
+Synopsys DesignWare I2C adapter (I2C_DESIGNWARE_CORE) [N/m/y/?] n
+EMMA Mobile series I2C adapter (I2C_EMEV2) [N/m/y/?] n
+GPIO-based bitbanging I2C (I2C_GPIO) [N/m/y/?] n
+HiSilicon I2C controller (I2C_HISI) [N/m/y/?] n
+MediaTek I2C adapter (I2C_MT65XX) [Y/n/m/?] y
+ST-Ericsson Nomadik/Ux500 I2C Controller (I2C_NOMADIK) [N/m/y/?] n
+Novatek NT72676 I2C controller (I2C_NT72676) [N/m/y/?] (NEW) 
+OpenCores I2C Controller (I2C_OCORES) [N/m/y/?] n
+PCA9564/PCA9665 as platform device (I2C_PCA_PLATFORM) [N/m/y/?] n
+Rockchip RK3xxx I2C adapter (I2C_RK3X) [N/m/y/?] n
+Simtec Generic I2C interface (I2C_SIMTEC) [N/m/y/?] n
+Cavium ThunderX I2C bus support (I2C_THUNDERX) [N/m/y/?] n
+Xilinx I2C Controller (I2C_XILINX) [N/m/y/?] n
+*
+* External I2C/SMBus adapter drivers
+*
+Diolan U2C-12 USB adapter (I2C_DIOLAN_U2C) [N/m/?] n
+Silicon Labs CP2615 USB sound card and I2C adapter (I2C_CP2615) [N/m/?] n
+PCI1XXXX I2C Host Adapter (I2C_PCI1XXXX) [N/m/y/?] n
+RobotFuzz Open Source InterFace USB adapter (I2C_ROBOTFUZZ_OSIF) [N/m/?] n
+TAOS evaluation module (I2C_TAOS_EVM) [N/m/y/?] n
+Tiny-USB adapter (I2C_TINY_USB) [N/m/?] n
+*
+* Other I2C/SMBus bus drivers
+*
+Virtio I2C Adapter (I2C_VIRTIO) [N/m/y/?] n
+*
+* I2C support
+*
+I2C support (I2C) [Y/n/m/?] y
+  I2C device interface (I2C_CHARDEV) [Y/n/m/?] y
+  I2C bus multiplexing support (I2C_MUX) [N/m/y/?] n
+  Autoselect pertinent helper modules (I2C_HELPER_AUTO) [N/y/?] n
+  SMBus-specific protocols (I2C_SMBUS) [N/m/y/?] n
+  I2C/SMBus Test Stub (I2C_STUB) [N/m/?] n
+  I2C slave support (I2C_SLAVE) [N/y/?] n
+  Dynamic per-transfer timeout based on message length (I2C_DYNAMIC_TIMEOUT) [N/y/?] (NEW) 
+  I2C Core debugging messages (I2C_DEBUG_CORE) [N/y/?] n
+  I2C Algorithm debugging messages (I2C_DEBUG_ALGO) [N/y/?] n
+  I2C Bus debugging messages (I2C_DEBUG_BUS) [N/y/?] n
+*
+* Power Sequencing support
+*
+Power Sequencing support (POWER_SEQUENCING) [Y/?] y
+  Qualcomm WCN family PMU driver (POWER_SEQUENCING_QCOM_WCN) [N/m/y/?] n
+  PCIe M.2 connector power sequencing driver (POWER_SEQUENCING_PCIE_M2) [N/m/y/?] (NEW) 
+*
+* Watchdog Timer Support
+*
+Watchdog Timer Support (WATCHDOG) [Y/n/?] y
+  WatchDog Timer Driver Core (WATCHDOG_CORE) [Y/?] y
+  Disable watchdog shutdown on close (WATCHDOG_NOWAYOUT) [N/y/?] n
+  Update boot-enabled watchdog until userspace takes over (WATCHDOG_HANDLE_BOOT_ENABLED) [Y/n/?] y
+  Timeout value for opening watchdog device (WATCHDOG_OPEN_TIMEOUT) [0] 0
+  Read different watchdog information through sysfs (WATCHDOG_SYSFS) [Y/n/?] y
+  Enable watchdog hrtimer-based pretimeouts (WATCHDOG_HRTIMER_PRETIMEOUT) [N/y/?] n
+  *
+  * Watchdog Pretimeout Governors
+  *
+  Enable watchdog pretimeout governors (WATCHDOG_PRETIMEOUT_GOV) [Y/n/?] y
+    Dump watchdog pretimeout governor (WATCHDOG_PRETIMEOUT_GOV_DUMP) [Y/n/m/?] (NEW) 
+    Noop watchdog pretimeout governor (WATCHDOG_PRETIMEOUT_GOV_NOOP) [N/m/y/?] n
+    Panic watchdog pretimeout governor (WATCHDOG_PRETIMEOUT_GOV_PANIC) [Y/n/m/?] y
+    Default Watchdog Pretimeout Governor
+      1. dump (WATCHDOG_PRETIMEOUT_DEFAULT_GOV_DUMP) (NEW)
+    > 2. panic (WATCHDOG_PRETIMEOUT_DEFAULT_GOV_PANIC)
+    choice[1-2?]: 
+  *
+  * Watchdog Device Drivers
+  *
+  Software watchdog (SOFT_WATCHDOG) [N/m/y/?] n
+  Watchdog device controlled through GPIO-line (GPIO_WATCHDOG) [Y/n/m/?] y
+    Register the watchdog as early as possible (GPIO_WATCHDOG_ARCH_INITCALL) [Y/n/?] y
+  Xilinx Watchdog timer (XILINX_WATCHDOG) [N/m/y/?] n
+  Xilinx window watchdog timer (XILINX_WINDOW_WATCHDOG) [N/m/y/?] n
+  Zodiac RAVE Watchdog Timer (ZIIRAVE_WATCHDOG) [N/m/y/?] n
+  ARM SP805 Watchdog (ARM_SP805_WATCHDOG) [N/m/y/?] n
+  ARM SBSA Generic Watchdog (ARM_SBSA_WATCHDOG) [N/m/y/?] n
+  Cadence Watchdog Timer (CADENCE_WATCHDOG) [N/m/y/?] n
+  Synopsys DesignWare watchdog (DW_WATCHDOG) [N/m/y/?] n
+  Max63xx watchdog (MAX63XX_WATCHDOG) [N/m/y/?] n
+  Mediatek SoCs watchdog support (MEDIATEK_WATCHDOG) [Y/n/m/?] y
+  ARM Secure Monitor Call based watchdog support (ARM_SMC_WATCHDOG) [N/m/y/?] n
+  ALi M7101 PMU Computer Watchdog (ALIM7101_WDT) [N/m/y/?] n
+  Intel 6300ESB Timer/Watchdog (I6300ESB_WDT) [N/m/y/?] n
+  HP ProLiant iLO2+ Hardware Watchdog Timer (HP_WATCHDOG) [N/m/y/?] n
+  MEN A21 VME CPU Carrier Board Watchdog Timer (MEN_A21_WDT) [N/m/y/?] n
+  *
+  * PCI-based Watchdog Cards
+  *
+  Berkshire Products PCI-PC Watchdog (PCIPCWATCHDOG) [N/m/y/?] n
+  ICS PCI-WDT500/501 Watchdog timer (WDTPCI) [N/m/y/?] n
+  *
+  * USB-based Watchdog Cards
+  *
+  Berkshire Products USB-PC Watchdog (USBPCWATCHDOG) [N/m/?] n
+*
+* Multifunction device drivers
+*
+Analog Devices ADP5585 keypad decoder and I/O expander driver (MFD_ADP5585) [N/m/y/?] n
+Active-semi ACT8945A (MFD_ACT8945A) [N/m/y/?] n
+AMS AS3711 (MFD_AS3711) [N/y/?] n
+Ampere Computing SMpro core driver (MFD_SMPRO) [N/m/y/?] n
+ams AS3722 Power Management IC (MFD_AS3722) [N/m/y/?] n
+Analog Devices ADP5520/01 MFD PMIC Core Support (PMIC_ADP5520) [N/y/?] n
+AnalogicTech AAT2870 (MFD_AAT2870_CORE) [N/y/?] n
+Atmel Flexcom (Flexible Serial Communication Unit) (MFD_ATMEL_FLEXCOM) [N/m/y/?] n
+Atmel HLCDC (High-end LCD Controller) (MFD_ATMEL_HLCDC) [N/m/y/?] n
+Broadcom BCM590xx PMUs (MFD_BCM590XX) [N/m/y/?] n
+ROHM BD9571MWV PMIC (MFD_BD9571MWV) [N/m/y/?] n
+X-Powers AC200 (MFD_AC200) [N/m/y/?] (NEW) 
+X-Powers AXP series PMICs with I2C (MFD_AXP20X_I2C) [N/m/y/?] n
+Cirrus Logic CS40L50 (I2C) (MFD_CS40L50_I2C) [N/m/y/?] n
+Cirrus Logic CS40L50 (SPI) (MFD_CS40L50_SPI) [N/m/y/?] n
+Cirrus Logic CS42L43 (I2C) (MFD_CS42L43_I2C) [N/m/y/?] n
+Cirrus Logic Lochnagar Audio Development Board (MFD_LOCHNAGAR) [N/y/?] n
+Cirrus Logic Madera codecs (MFD_MADERA) [N/m/y/?] n
+Dialog Semiconductor DA9030/DA9034 PMIC Support (PMIC_DA903X) [N/y/?] n
+Dialog Semiconductor DA9052/53 PMIC variants with SPI (MFD_DA9052_SPI) [N/y/?] n
+Dialog Semiconductor DA9052/53 PMIC variants with I2C (MFD_DA9052_I2C) [N/y/?] n
+Dialog Semiconductor DA9055 PMIC Support (MFD_DA9055) [N/y/?] n
+Dialog Semiconductor DA9062/61 PMIC Support (MFD_DA9062) [N/m/y/?] n
+Dialog Semiconductor DA9063 PMIC Support (MFD_DA9063) [N/m/y/?] n
+Dialog Semiconductor DA9150 Charger Fuel-Gauge chip (MFD_DA9150) [N/m/y/?] n
+Diolan DLN2 support (MFD_DLN2) [N/m/?] n
+Gateworks System Controller (MFD_GATEWORKS_GSC) [N/m/y/?] n
+Freescale MC13783 and MC13892 SPI interface (MFD_MC13XXX_SPI) [N/m/y/?] n
+Freescale MC13892 I2C interface (MFD_MC13XXX_I2C) [N/m/y/?] n
+Monolithic Power Systems MP2629 ADC and Battery charger (MFD_MP2629) [N/m/y/?] n
+NXP PF1550 PMIC Support (MFD_PF1550) [N/m/y/?] n
+HiSilicon Hi6421 PMU/Codec IC (MFD_HI6421_PMIC) [N/m/y/?] n
+Intel ICH LPC (LPC_ICH) [N/m/y/?] n
+Intel SCH LPC (LPC_SCH) [N/m/y/?] n
+Azoteq IQS620A/621/622/624/625 core support (MFD_IQS62X) [N/m/y/?] n
+Janz CMOD-IO PCI MODULbus Carrier Board (MFD_JANZ_CMODIO) [N/m/y/?] n
+Kontron module PLD device (MFD_KEMPLD) [N/m/y/?] n
+Marvell 88PM800 (MFD_88PM800) [N/m/y/?] n
+Marvell 88PM805 (MFD_88PM805) [N/m/y/?] n
+Marvell 88PM8606/88PM8607 (MFD_88PM860X) [N/y/?] n
+Marvell 88PM886 PMIC (MFD_88PM886_PMIC) [N/y/?] n
+Maxim 5970/5978 power switch and monitor (MFD_MAX5970) [N/m/y/?] n
+Maxim Semiconductor MAX14577/77836 MUIC + Charger Support (MFD_MAX14577) [N/m/y/?] n
+Analog Devices MAX77541/77540 PMIC Support (MFD_MAX77541) [N/m/y/?] n
+Maxim Semiconductor MAX77620 and MAX20024 PMIC Support (MFD_MAX77620) [N/m/y/?] n
+Maxim MAX77650/77651 PMIC Support (MFD_MAX77650) [N/m/y/?] n
+Maxim Semiconductor MAX77686/802 PMIC Support (MFD_MAX77686) [N/m/y/?] n
+Maxim Semiconductor MAX77693 PMIC Support (MFD_MAX77693) [N/m/y/?] n
+Maxim MAX77705 PMIC Support (MFD_MAX77705) [N/m/y/?] n
+Maxim Semiconductor MAX77714 PMIC Support (MFD_MAX77714) [N/m/y/?] n
+Maxim Integrated MAX77759 PMIC (MFD_MAX77759) [N/m/y/?] n
+Maxim Semiconductor MAX77843 PMIC Support (MFD_MAX77843) [N/y/?] n
+Maxim Semiconductor MAX8907 PMIC Support (MFD_MAX8907) [N/m/y/?] n
+Maxim Semiconductor MAX8925 PMIC Support (MFD_MAX8925) [N/y/?] n
+Maxim Semiconductor MAX8997/8966 PMIC Support (MFD_MAX8997) [N/y/?] n
+Maxim Semiconductor MAX8998/National LP3974 PMIC Support (MFD_MAX8998) [N/y/?] n
+Mediatek MT6360 SubPMIC (MFD_MT6360) [N/m/y/?] n
+MediaTek MT6370 SubPMIC (MFD_MT6370) [N/m/y/?] n
+MediaTek MT6397 PMIC Support (MFD_MT6397) [N/m/y/?] n
+MEN 14F021P00 Board Management Controller Support (MFD_MENF21BMC) [N/m/y/?] n
+Nuvoton NCT6694 support (MFD_NCT6694) [N/m/?] n
+Microsemi Ocelot External Control Support (MFD_OCELOT) [N/m/y/?] n
+Support for Motorola CPCAP (MFD_CPCAP) [N/m/y/?] n
+Nano River Technologies Viperboard (MFD_VIPERBOARD) [N/m/?] n
+Netronix embedded controller (EC) (MFD_NTXEC) [N/m/y/?] n
+Nokia Retu and Tahvo multi-function device (MFD_RETU) [N/m/y/?] n
+Silergy SY7636A voltage regulator (MFD_SY7636A) [N/m/y/?] n
+RDC R-321x southbridge (MFD_RDC321X) [N/m/y/?] n
+Richtek RT4831 four channel WLED and Display Bias Voltage (MFD_RT4831) [N/m/y/?] n
+Richtek RT5033 Power Management IC (MFD_RT5033) [N/m/y/?] n
+Richtek RT5120 Power Management IC (MFD_RT5120) [N/m/y/?] n
+Ricoh RC5T583 Power Management system device (MFD_RC5T583) [N/y/?] n
+Rockchip RK8xx Power Management Chips (MFD_RK8XX_I2C) [N/m/y/?] n
+Rockchip RK806 Power Management Chip (MFD_RK8XX_SPI) [N/m/y/?] n
+Ricoh RN5T567/618 PMIC (MFD_RN5T618) [N/m/y/?] n
+Samsung Electronics S2MPA/S2MPS1X/S2MPU/S5M series PMICs (MFD_SEC_I2C) [N/m/y/?] n
+Silicon Laboratories 4761/64/68 AM/FM radio. (MFD_SI476X_CORE) [N/m/y/?] n
+Silicon Motion SM501 (MFD_SM501) [N/m/y/?] n
+Skyworks Solutions SKY81452 (MFD_SKY81452) [N/m/y/?] n
+STMicroelectronics STMPE (MFD_STMPE) [N/m/y/?] n
+System Controller Register R/W Based on Regmap (MFD_SYSCON) [Y/?] y
+TI/National Semiconductor LP3943 MFD Driver (MFD_LP3943) [N/m/y/?] n
+TI LP8788 Power Management Unit Driver (MFD_LP8788) [N/y/?] n
+TI Lighting Management Unit driver (MFD_TI_LMU) [N/m/y/?] n
+TI BQ257XX Buck/Boost Charge Controller (MFD_BQ257XX) [N/m/y/?] n
+TI Palmas series chips (MFD_PALMAS) [N/m/y/?] n
+TI TPS61050/61052 Boost Converters (TPS6105X) [N/m/y/?] n
+TI TPS6501x Power Management chips (TPS65010) [N/m/y/?] n
+TI TPS6507x Power Management / Touch Screen chips (TPS6507X) [N/m/y/?] n
+TI TPS65086 Power Management Integrated Chips (PMICs) (MFD_TPS65086) [N/m/y/?] n
+TI TPS65090 Power Management chips (MFD_TPS65090) [N/y/?] n
+TI TPS65217 Power Management / White LED chips (MFD_TPS65217) [N/m/y/?] n
+TI LP873X Power Management IC (MFD_TI_LP873X) [N/m/y/?] n
+TI LP87565 Power Management IC (MFD_TI_LP87565) [N/m/y/?] n
+TI TPS65218 Power Management chips (MFD_TPS65218) [N/m/y/?] n
+TI TPS65219 Power Management IC (MFD_TPS65219) [N/m/y/?] n
+TI TPS6586x Power Management chips (MFD_TPS6586X) [N/y/?] n
+TI TPS65910 Power Management chip (MFD_TPS65910) [N/y/?] n
+TI TPS65912 Power Management chip with I2C (MFD_TPS65912_I2C) [N/m/y/?] n
+TI TPS65912 Power Management chip with SPI (MFD_TPS65912_SPI) [N/m/y/?] n
+TI TPS6594 Power Management chip with I2C (MFD_TPS6594_I2C) [N/m/y/?] n
+TI TPS6594 Power Management chip with SPI (MFD_TPS6594_SPI) [N/m/y/?] n
+TI TWL4030/TWL5030/TWL6030/TPS659x0 Support (TWL4030_CORE) [N/y/?] n
+TI TWL6040 audio codec (TWL6040_CORE) [N/y/?] n
+TI/National Semiconductor LM3533 Lighting Power chip (MFD_LM3533) [N/m/y/?] n
+Toshiba TC35892 and variants (MFD_TC3589X) [N/y/?] n
+TQ-Systems IO controller TQMX86 (MFD_TQMX86) [N/m/y/?] n
+VIA VX855/VX875 integrated south bridge (MFD_VX855) [N/m/y/?] n
+Cirrus Logic/Wolfson Microelectronics Arizona platform with I2C (MFD_ARIZONA_I2C) [N/m/y/?] n
+Cirrus Logic/Wolfson Microelectronics Arizona platform with SPI (MFD_ARIZONA_SPI) [N/m/y/?] n
+Wolfson Microelectronics WM8400 (MFD_WM8400) [N/y/?] n
+Wolfson Microelectronics WM831x/2x PMICs with I2C (MFD_WM831X_I2C) [N/y/?] n
+Wolfson Microelectronics WM831x/2x PMICs with SPI (MFD_WM831X_SPI) [N/y/?] n
+Wolfson Microelectronics WM8350 with I2C (MFD_WM8350_I2C) [N/y/?] n
+Wolfson Microelectronics WM8994 (MFD_WM8994) [N/m/y/?] n
+ROHM BD71837 Power Management IC (MFD_ROHM_BD718XX) [N/m/y/?] n
+ROHM BD718[15/28/79], BD72720 and BD73[8/9]00 PMICs (MFD_ROHM_BD71828) [N/m/y/?] n
+ROHM BD9576MUF and BD9573MUF Power Management ICs (MFD_ROHM_BD957XMUF) [N/m/y/?] n
+ROHM BD96801 Power Management IC (MFD_ROHM_BD96801) [N/m/y/?] n
+Support for STPMIC1 PMIC (MFD_STPMIC1) [N/m/y/?] n
+Support for STMicroelectronics Multi-Function eXpander (STMFX) (MFD_STMFX) [N/m/y/?] n
+Actions Semi ATC260x PMICs with I2C (MFD_ATC260X_I2C) [N/m/y/?] n
+Qualcomm PM8008 Power Management IC (MFD_QCOM_PM8008) [N/m/y/?] n
+RAVE SP MCU core driver (RAVE_SP_CORE) [N/m/y/?] n
+Intel MAX 10 Board Management Controller with SPI (MFD_INTEL_M10_BMC_SPI) [N/m/y/?] n
+QNAP microcontroller unit core driver (MFD_QNAP_MCU) [N/m/y/?] n
+Renesas Synchronization Management Unit with I2C (MFD_RSMU_I2C) [N/m/y/?] n
+Renesas Synchronization Management Unit with SPI (MFD_RSMU_SPI) [N/m/y/?] n
+Maxim MAX7360 I2C IO Expander (MFD_MAX7360) [N/m/y/?] n
+*
+* Voltage and Current Regulator Support
+*
+Voltage and Current Regulator Support (REGULATOR) [Y/?] y
+  Regulator debug support (REGULATOR_DEBUG) [N/y/?] n
+  Fixed voltage regulator support (REGULATOR_FIXED_VOLTAGE) [Y/n/m/?] y
+  Virtual regulator consumer support (REGULATOR_VIRTUAL_CONSUMER) [N/m/y/?] n
+  Userspace regulator consumer support (REGULATOR_USERSPACE_CONSUMER) [N/m/y/?] n
+  Enable support for receiving regulator events via netlink (REGULATOR_NETLINK_EVENTS) [N/y/?] n
+  Marvell 88PG86X voltage regulators (REGULATOR_88PG86X) [N/m/y/?] n
+  Active-semi act8865 voltage regulator (REGULATOR_ACT8865) [N/m/y/?] n
+  Analog Devices AD5398/AD5821 regulators (REGULATOR_AD5398) [N/m/y/?] n
+  Analog Devices ADP5055 Triple Buck Regulator (REGULATOR_ADP5055) [N/m/y/?] n
+  Awinic AW37503 Dual Output Power regulators (REGULATOR_AW37503) [N/m/y/?] n
+  Dialog Semiconductor DA9121/DA9122/DA9220/DA9217/DA9130/DA9131/DA9132 regulator (REGULATOR_DA9121) [N/m/y/?] n
+  Dialog Semiconductor DA9210 regulator (REGULATOR_DA9210) [N/m/y/?] n
+  Dialog Semiconductor DA9211/DA9212/DA9213/DA9223/DA9214/DA9224/DA9215/DA9225 regulator (REGULATOR_DA9211) [N/m/y/?] n
+  Fairchild FAN53555 Regulator (REGULATOR_FAN53555) [N/m/y/?] n
+  Fairchild FAN53880 Regulator (REGULATOR_FAN53880) [N/m/y/?] n
+  GPIO regulator support (REGULATOR_GPIO) [N/m/y/?] n
+  Intersil ISL9305 regulator (REGULATOR_ISL9305) [N/m/y/?] n
+  Intersil ISL6271A Power regulator (REGULATOR_ISL6271A) [N/m/y/?] n
+  FitiPower FP9931/JD9930 EPD regulator (REGULATOR_FP9931) [N/m/y/?] n
+  National Semiconductors LP3971 PMIC regulator driver (REGULATOR_LP3971) [N/m/y/?] n
+  National Semiconductors LP3972 PMIC regulator driver (REGULATOR_LP3972) [N/m/y/?] n
+  TI/National Semiconductor LP8720/LP8725 voltage regulators (REGULATOR_LP872X) [N/m/y/?] n
+  TI LP8755 High Performance PMU driver (REGULATOR_LP8755) [N/m/y/?] n
+  LTC3589 8-output voltage regulator (REGULATOR_LTC3589) [N/m/y/?] n
+  LTC3676 8-output voltage regulator (REGULATOR_LTC3676) [N/m/y/?] n
+  Maxim 1586/1587 voltage regulator (REGULATOR_MAX1586) [N/m/y/?] n
+  Analog Devices MAX77503 Regulator (REGULATOR_MAX77503) [N/m/y/?] n
+  Maxim MAX77675 regulator driver (REGULATOR_MAX77675) [N/m/y/?] n
+  ADI MAX77857/MAX77831 regulator support (REGULATOR_MAX77857) [N/m/y/?] n
+  Maxim 8649 voltage regulator (REGULATOR_MAX8649) [N/m/y/?] n
+  Maxim 8660/8661 voltage regulator (REGULATOR_MAX8660) [N/m/y/?] n
+  Maxim 8893 voltage regulator (REGULATOR_MAX8893) [N/m/y/?] n
+  Maxim MAX8952 Power Management IC (REGULATOR_MAX8952) [N/m/y/?] n
+  Maxim MAX8973A voltage regulator (REGULATOR_MAX8973) [N/m/y/?] n
+  Maxim MAX20086-MAX20089 Camera Power Protectors (REGULATOR_MAX20086) [N/m/y/?] n
+  Maxim MAX20411 High-Efficiency Single Step-Down Converter (REGULATOR_MAX20411) [N/m/y/?] n
+  Maxim 77826 regulator (REGULATOR_MAX77826) [N/m/y/?] n
+  Maxim 77838 regulator (REGULATOR_MAX77838) [N/m/y/?] n
+  Microchip MCP16502 PMIC (REGULATOR_MCP16502) [N/m/y/?] n
+  Monolithic MP5416 PMIC (REGULATOR_MP5416) [N/m/y/?] n
+  MPS MP8859 regulator driver (REGULATOR_MP8859) [N/m/y/?] n
+  MPS MP8864/MP8867/MP8869 regulator driver (REGULATOR_MP886X) [N/m/y/?] n
+  MPS MPQ4210 regulator driver (REGULATOR_MPQ4210) [N/m/y/?] (NEW) 
+  Monolithic MPQ7920 PMIC (REGULATOR_MPQ7920) [N/m/y/?] n
+  MediaTek MT6311 PMIC (REGULATOR_MT6311) [N/m/y/?] n
+  MediaTek MT6380 PMIC (REGULATOR_MT6380) [Y/n/m/?] y
+  Nexperia NEX10000UB Dual Output Power regulators (REGULATOR_NEX10000UB) [N/m/y/?] (NEW) 
+  NXP PCA9450A/PCA9450B/PCA9450C regulator driver (REGULATOR_PCA9450) [N/m/y/?] n
+  NXP PF9453 regulator driver (REGULATOR_PF9453) [N/m/y/?] n
+  NXP PF0900/PF0901/PF09XX regulator driver (REGULATOR_PF0900) [N/m/y/?] n
+  NXP PF5300/PF5301/PF5302 regulator driver (REGULATOR_PF530X) [N/m/y/?] n
+  NXP PF8100/PF8121A/PF8200 regulator driver (REGULATOR_PF8X00) [N/m/y/?] n
+  Freescale PFUZE100/200/3000/3001 regulator driver (REGULATOR_PFUZE100) [N/m/y/?] n
+  Powerventure Semiconductor PV88060 regulator (REGULATOR_PV88060) [N/m/y/?] n
+  Powerventure Semiconductor PV88080 regulator (REGULATOR_PV88080) [N/m/y/?] n
+  Powerventure Semiconductor PV88090 regulator (REGULATOR_PV88090) [N/m/y/?] n
+  PWM voltage regulator (REGULATOR_PWM) [N/m/y/?] n
+  Renesas RAA215300 driver (REGULATOR_RAA215300) [N/m/y/?] n
+  Raspberry Pi 7-inch touchscreen panel V2 regulator (REGULATOR_RASPBERRYPI_TOUCHSCREEN_V2) [N/m/y/?] n
+  Richtek RT4801 Regulators (REGULATOR_RT4801) [N/m/y/?] n
+  Richtek RT4803 boost regulator (REGULATOR_RT4803) [N/m/y/?] n
+  Richtek RT5133 PMIC Regulators (REGULATOR_RT5133) [N/m/y/?] n
+  Richtek RT5190A PMIC (REGULATOR_RT5190A) [Y/n/m/?] y
+  Richtek RT5739 Regulator (REGULATOR_RT5739) [N/m/y/?] n
+  Richtek RT5759 Regulator (REGULATOR_RT5759) [N/m/y/?] n
+  Richtek RT6160 BuckBoost voltage regulator (REGULATOR_RT6160) [N/m/y/?] n
+  Richtek RT6190 4-Switch BuckBoost controller (REGULATOR_RT6190) [N/m/y/?] n
+  Richtek RT6245 voltage regulator (REGULATOR_RT6245) [N/m/y/?] n
+  Richtek RT8092 voltage regulator (REGULATOR_RT8092) [N/m/y/?] n
+  Richtek RTQ2134 SubPMIC Regulator (REGULATOR_RTQ2134) [N/m/y/?] n
+  Richtek RTMV20 Laser Diode Regulator (REGULATOR_RTMV20) [N/m/y/?] n
+  Richtek RTQ6752 TFT LCD voltage regulator (REGULATOR_RTQ6752) [N/m/y/?] n
+  Richtek RTQ2208 SubPMIC Regulator (REGULATOR_RTQ2208) [N/m/y/?] n
+  SGMicro SGM3804 voltage regulator (REGULATOR_SGM3804) [N/m/y/?] n
+  Dialog Semiconductor SLG51000 regulators (REGULATOR_SLG51000) [N/m/y/?] n
+  Silergy SY8106A regulator (REGULATOR_SY8106A) [N/m/y/?] n
+  Silergy SY8824C/SY8824E regulator (REGULATOR_SY8824X) [N/m/y/?] n
+  Silergy SY8827N regulator (REGULATOR_SY8827N) [N/m/y/?] n
+  TI TPS51632 Power Regulator (REGULATOR_TPS51632) [N/m/y/?] n
+  TI TPS6236x Power Regulator (REGULATOR_TPS62360) [N/m/y/?] n
+  TI TPS6286x Power Regulator (REGULATOR_TPS6286X) [N/m/y/?] n
+  TI TPS6287x Power Regulator (REGULATOR_TPS6287X) [N/m/y/?] n
+  TI TPS65023 Power regulators (REGULATOR_TPS65023) [N/m/y/?] n
+  TI TPS6507X Power regulators (REGULATOR_TPS6507X) [N/m/y/?] n
+  TI TPS65132 Dual Output Power regulators (REGULATOR_TPS65132) [N/m/y/?] n
+  TI TPS65185 EPD regulator (REGULATOR_TPS65185) [N/m/y/?] n
+  TI TPS6524X Power regulators (REGULATOR_TPS6524X) [N/m/y/?] n
+  Voltage controlled regulators (REGULATOR_VCTRL) [N/m/y/?] n
+*
+* LED Support
+*
+LED Support (NEW_LEDS) [Y/n/?] y
+  LED Class Support (LEDS_CLASS) [Y/n/m/?] y
+    LED Flash Class Support (LEDS_CLASS_FLASH) [N/m/y/?] n
+    LED Multicolor Class Support (LEDS_CLASS_MULTICOLOR) [Y/n/m/?] y
+    LED Class brightness_hw_changed attribute support (LEDS_BRIGHTNESS_HW_CHANGED) [Y/n/?] y
+  *
+  * LED drivers
+  *
+  LED support for Panasonic AN30259A (LEDS_AN30259A) [N/m/y/?] n
+  LED support for Osram AMS AS3668 (LEDS_OSRAM_AMS_AS3668) [N/m/y/?] n
+  LED support for Awinic AW20036/AW20054/AW20072/AW20108 (LEDS_AW200XX) [N/m/y/?] n
+  LED support for Awinic AW2013 (LEDS_AW2013) [N/m/y/?] n
+  LED Support for Broadcom BCM6328 (LEDS_BCM6328) [N/m/y/?] n
+  LED Support for Broadcom BCM6358 (LEDS_BCM6358) [N/m/y/?] n
+  LED Support for Crane CR0014114 (LEDS_CR0014114) [N/m/y/?] n
+  LED Support for Crane EL15203000 (LEDS_EL15203000) [N/m/y/?] n
+  LCD Backlight driver for LM3530 (LEDS_LM3530) [N/m/y/?] n
+  LCD Backlight driver for LM3532 (LEDS_LM3532) [N/m/y/?] n
+  LED support for LM3642 Chip (LEDS_LM3642) [N/m/y/?] n
+  LED support for LM3692x Chips (LEDS_LM3692X) [N/m/y/?] n
+  LED Support for GPIO connected LEDs (LEDS_GPIO) [M/n/y/?] m
+  LED Support for N.S. LP3944 (Fun Light) I2C chip (LEDS_LP3944) [N/m/y/?] n
+  LED Support for TI LP3952 2 channel LED driver (LEDS_LP3952) [N/m/y/?] n
+  LED Support for TI LP5036/30/24/18/12/09 LED driver chip (LEDS_LP50XX) [N/m/y/?] n
+  Common Driver for TI/National LP5521/5523/55231/5562/5569/8501 (LEDS_LP55XX_COMMON) [N/m/y/?] n
+  LED support for the TI LP8860 4 channel LED driver (LEDS_LP8860) [N/m/y/?] n
+  LED support for the TI LP8864/LP8866 4/6 channel LED drivers (LEDS_LP8864) [N/m/y/?] n
+  LED Support for PCA955x I2C chips (LEDS_PCA955X) [N/m/y/?] n
+  LED support for PCA963x I2C chip (LEDS_PCA963X) [N/m/y/?] n
+  LED Support for PCA995x I2C chips (LEDS_PCA995X) [N/m/y/?] n
+  LED Support for DAC124S085 SPI DAC (LEDS_DAC124S085) [N/m/y/?] n
+  PWM driven LED Support (LEDS_PWM) [Y/n/m/?] y
+  REGULATOR driven LED support (LEDS_REGULATOR) [N/m/y/?] n
+  LED driver for BD2606MVV (LEDS_BD2606MVV) [N/m/y/?] n
+  LED driver for BD2802 RGB LED (LEDS_BD2802) [N/m/y/?] n
+  LED driver for LT3593 controllers (LEDS_LT3593) [N/m/y/?] n
+  LED Support for TCA6507 I2C chip (LEDS_TCA6507) [N/m/y/?] n
+  LED driver for TLC59108 and TLC59116 controllers (LEDS_TLC591XX) [N/m/y/?] n
+  LED support for LM3554 and LM3556 chips (LEDS_LM355x) [N/m/y/?] n
+  LED Support for ISSI IS31FL319x I2C LED controller family (LEDS_IS31FL319X) [N/m/y/?] n
+  LED support for ISSI IS31FL32XX I2C LED controller family (LEDS_IS31FL32XX) [N/m/y/?] n
+  *
+  * LED driver for blink(1) USB RGB LED is under Special HID drivers (HID_THINGM)
+  *
+  LED support for the BlinkM I2C RGB LED (LEDS_BLINKM) [N/m/y/?] n
+  LED support for LEDs on system controllers (LEDS_SYSCON) [N/y/?] n
+  LED support for the Mellanox switches management control (LEDS_MLXREG) [N/m/y/?] n
+  Userspace LED support (LEDS_USER) [N/m/y/?] n
+  LED support for SPI LED controller with a single byte (LEDS_SPI_BYTE) [N/m/y/?] n
+  LED driver for LM3697 (LEDS_LM3697) [N/m/y/?] n
+  LED Support for STMicroelectronics LED1202 I2C chips (LEDS_ST1202) [N/m/y/?] n
+  LED Driver for Analog Devices Inc. LTC3220 (LEDS_LTC3220) [N/m/y/?] n
+  LED Driver for Analog Devices LTC3208 (LEDS_LTC3208) [N/m/y/?] (NEW) 
+  *
+  * Flash and Torch LED drivers
+  *
+  *
+  * RGB LED drivers
+  *
+  LEDs group multi-color support (LEDS_GROUP_MULTICOLOR) [N/m/y/?] n
+  LED support for KTD202x Chips (LEDS_KTD202X) [N/m/y/?] n
+  LED support for Texas Instruments LP5812 (LEDS_LP5812) [N/m/y/?] n
+  Core Driver for TI LP5860 (LEDS_LP5860_CORE) [N/m/y/?] n
+  LED Support for TI LP5860 SPI LED driver chip (LEDS_LP5860_SPI) [N/m/y/?] n
+  LED support for NCP5623 (LEDS_NCP5623) [N/m/y/?] n
+  PWM driven multi-color LED Support (LEDS_PWM_MULTICOLOR) [N/m/y/?] n
+  LED support for Adtran SmartRG (LEDS_SMARTRG_LED) [Y/n/m/?] y
+  *
+  * LED Triggers
+  *
+  *
+  * LED Trigger support
+  *
+  LED Trigger support (LEDS_TRIGGERS) [Y/n/?] y
+    LED hardware-initiated trigger transition support (LEDS_TRIGGERS_HW_CHANGED) [Y/n/?] (NEW) 
+    LED Timer Trigger (LEDS_TRIGGER_TIMER) [Y/n/m/?] y
+    LED One-shot Trigger (LEDS_TRIGGER_ONESHOT) [N/m/y/?] n
+    LED Disk Trigger (LEDS_TRIGGER_DISK) [N/y/?] n
+    LED MTD (NAND/NOR) Trigger (LEDS_TRIGGER_MTD) [N/y/?] n
+    LED Heartbeat Trigger (LEDS_TRIGGER_HEARTBEAT) [Y/n/m/?] y
+    LED backlight Trigger (LEDS_TRIGGER_BACKLIGHT) [N/m/y/?] n
+    LED CPU Trigger (LEDS_TRIGGER_CPU) [N/y/?] n
+    LED activity Trigger (LEDS_TRIGGER_ACTIVITY) [N/m/y/?] n
+    LED GPIO Trigger (LEDS_TRIGGER_GPIO) [N/m/y/?] n
+    LED Default ON Trigger (LEDS_TRIGGER_DEFAULT_ON) [Y/n/m/?] y
+    *
+    * iptables trigger is under Netfilter config (LED target)
+    *
+    LED Transient Trigger (LEDS_TRIGGER_TRANSIENT) [N/m/y/?] n
+    LED Camera Flash/Torch Trigger (LEDS_TRIGGER_CAMERA) [N/m/y/?] n
+    LED Panic Trigger (LEDS_TRIGGER_PANIC) [N/y/?] n
+    LED Netdev Trigger (LEDS_TRIGGER_NETDEV) [Y/n/m/?] y
+    LED trigger for network interfaces (LEDS_TRIGGER_NETWORK) [N/m/y/?] n
+    LED Pattern Trigger (LEDS_TRIGGER_PATTERN) [Y/n/m/?] y
+    LED Trigger for TTY devices (LEDS_TRIGGER_TTY) [N/m/y/?] n
+  *
+  * Simatic LED drivers
+  *
+*
+* PHY Subsystem
+*
+PHY Core (GENERIC_PHY) [Y/?] y
+CAN transceiver PHY (PHY_CAN_TRANSCEIVER) [N/m/y/?] n
+NXP PTN3222 1-port eUSB2 to USB2 redriver (PHY_NXP_PTN3222) [N/m/y/?] n
+NXP TJA1145 CAN transceiver PHY (PHY_NXP_TJA1145) [N/m/y/?] n
+Cadence Torrent PHY driver (PHY_CADENCE_TORRENT) [N/m/y/?] n
+Cadence D-PHY Support (PHY_CADENCE_DPHY) [N/m/y/?] n
+Cadence D-PHY Rx Support (PHY_CADENCE_DPHY_RX) [N/m/y/?] n
+Cadence Sierra PHY Driver (PHY_CADENCE_SIERRA) [N/m/y/?] n
+Cadence Salvo PHY Driver (PHY_CADENCE_SALVO) [N/m/y/?] n
+Marvell USB HSIC 28nm PHY Driver (PHY_PXA_28NM_HSIC) [N/m/y/?] n
+Marvell USB 2.0 28nm PHY Driver (PHY_PXA_28NM_USB2) [N/m/y/?] n
+MediaTek PCIe-PHY Driver (PHY_MTK_PCIE) [N/m/y/?] n
+MediaTek PCIe S-PHY Driver (PHY_MTK_PCIE_SPHY) [N/m/y/?] (NEW) 
+MediaTek 10GE SerDes XFI T-PHY driver (PHY_MTK_XFI_TPHY) [Y/n/m/?] y
+MediaTek T-PHY Driver (PHY_MTK_TPHY) [Y/n/m/?] y
+MediaTek UFS M-PHY driver (PHY_MTK_UFS) [N/m/y/?] n
+MediaTek XS-PHY Driver (PHY_MTK_XSPHY) [Y/n/m/?] y
+MediaTek HDMI-PHY Driver (PHY_MTK_HDMI) [N/m/y/?] n
+MediaTek MIPI CSI CD-PHY v0.5 Driver (PHY_MTK_MIPI_CSI_0_5) [N/m/y/?] n
+MediaTek MIPI-DSI Driver (PHY_MTK_MIPI_DSI) [N/m/y/?] n
+MediaTek DP-PHY Driver (PHY_MTK_DP) [N/m/y/?] n
+Motorola Mapphone MDM6600 modem USB PHY driver (PHY_MAPPHONE_MDM6600) [N/m/y/?] n
+SerDes PHY driver for Microsemi Ocelot (PHY_OCELOT_SERDES) [N/m/y/?] n
+TI DS125DF111 2-Channel Retimer Driver (PHY_TI_DS125DF111) [N/m/y/?] n
+  HOSTCC  scripts/dtc/dtc.o
+  HOSTCC  scripts/dtc/flattree.o
+  HOSTCC  scripts/dtc/fstree.o
+  HOSTCC  scripts/dtc/data.o
+  HOSTCC  scripts/dtc/livetree.o
+  HOSTCC  scripts/dtc/treesource.o
+  HOSTCC  scripts/dtc/srcpos.o
+  HOSTCC  scripts/dtc/checks.o
+  HOSTCC  scripts/dtc/util.o
+  LEX     scripts/dtc/dtc-lexer.lex.c
+  YACC    scripts/dtc/dtc-parser.tab.[ch]
+  HOSTCC  scripts/dtc/dtc-lexer.lex.o
+  HOSTCC  scripts/dtc/dtc-parser.tab.o
+  HOSTLD  scripts/dtc/dtc
+  HOSTCC  scripts/dtc/libfdt/fdt.o
+  HOSTCC  scripts/dtc/libfdt/fdt_ro.o
+  HOSTCC  scripts/dtc/libfdt/fdt_wip.o
+  HOSTCC  scripts/dtc/libfdt/fdt_sw.o
+  HOSTCC  scripts/dtc/libfdt/fdt_rw.o
+  HOSTCC  scripts/dtc/libfdt/fdt_strerror.o
+  HOSTCC  scripts/dtc/libfdt/fdt_empty_tree.o
+  HOSTCC  scripts/dtc/libfdt/fdt_addresses.o
+  HOSTCC  scripts/dtc/libfdt/fdt_overlay.o
+  HOSTCC  scripts/dtc/fdtoverlay.o
+  HOSTLD  scripts/dtc/fdtoverlay
+make[4]: Leaving directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7'
+make -C image compile-dtb TARGET_BUILD=
+make[4]: Entering directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/target/linux/mediatek/image'
+aarch64-openwrt-linux-musl-cpp -nostdinc -x assembler-with-cpp  -I/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7/arch/arm64/boot/dts/mediatek -I/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7/arch/arm64/boot/dts/mediatek/include -I/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7/include/ -I/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7/scripts/dtc/include-prefixes -undef -D__DTS__  -o /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/image-mt7986a-glinet-gl-mt6000.dtb.tmp ../dts/mt7986a-glinet-gl-mt6000.dts
+/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/linux-7.4-rc7/scripts/dtc/dtc -O dtb -i../dts/ -Wno-interrupt_provider -Wno-unique_unit_address -Wno-unit_address_vs_reg -Wno-avoid_unnecessary_addr_size -Wno-alias_paths  -Wno-simple_bus_reg   -@ -o /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/image-mt7986a-glinet-gl-mt6000.dtb /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/image-mt7986a-glinet-gl-mt6000.dtb.tmp
+rm -f /home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-mediatek_filogic/image-mt7986a-glinet-gl-mt6000.dtb.tmp
+make[4]: Leaving directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/target/linux/mediatek/image'
+make[3]: Leaving directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/target/linux/mediatek'
+make[2]: Leaving directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt/target/linux'
+time: target/linux/dtb#12.50#14.79#26.08
+make[1]: Leaving directory '/home/runner/work/Mt6000_Kernel7/Mt6000_Kernel7/openwrt'
